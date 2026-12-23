@@ -6,12 +6,12 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const es = lang === 'es';
 const strings = es ? {
-  tejoScore: 'Puntos', throws: 'Lanzamientos', bocin: '¡MECHA! ¡Al bocín! +100', ring: '¡Buen tiro! +', miss: 'Casi… apunta al círculo rojo del centro.', done: 'Fin del juego. Puntos:', again: 'Jugar otra vez',
+  tejoScore: 'Puntos', throws: 'Lanzamientos', bocin: '¡MECHA! ¡Al bocín! +100', ring: '¡Buen tiro! +', miss: 'Casi… apunta al círculo rojo del centro.', done: 'Fin del juego. Puntos:', again: 'Jugar otra vez', aimHint: 'Arrastra hacia arriba para apuntar: más arrastre, más fuerza; de lado, la dirección. Suelta para lanzar.', power: 'Fuerza', mute: 'Silencio',
   ranaScore: 'Puntos', tokens: 'Fichas', frog: '¡A la boca de la rana! +100', hole: '¡Entró! +', ranaMiss: 'Rebotó. Busca los huecos dorados.', ranaDone: 'Fin del juego. Puntos:',
   mapProgress: 'Departamentos ubicados', mapPick: 'Elige un departamento y toca su lugar en el mapa.', mapRight: '¡Correcto! Capital:', mapWrong: 'Ahí no. Ese lugar es de otro departamento; sigue buscando.', mapDone: '¡Mapa completo! Los 32 departamentos de Colombia.',
   animalQ: '¿En qué departamento vive?', animalRight: '¡Correcto!', animalWrong: 'Ahí no vive. Vive en:', next: 'Siguiente animal', round: 'Animal', animalDone: 'Fin. Aciertos:', of: 'de',
 } : {
-  tejoScore: 'Score', throws: 'Throws', bocin: 'MECHA! Right on the bocín! +100', ring: 'Good throw! +', miss: 'Close… aim for the red circle in the middle.', done: 'Game over. Score:', again: 'Play again',
+  tejoScore: 'Score', throws: 'Throws', bocin: 'MECHA! Right on the bocín! +100', ring: 'Good throw! +', miss: 'Close… aim for the red circle in the middle.', done: 'Game over. Score:', again: 'Play again', aimHint: 'Drag up to aim: longer drag, more strength; sideways sets direction. Release to throw.', power: 'Power', mute: 'Mute',
   ranaScore: 'Score', tokens: 'Tokens', frog: "Into the frog's mouth! +100", hole: 'In! +', ranaMiss: 'It bounced off. Look for the golden holes.', ranaDone: 'Game over. Score:',
   mapProgress: 'Departments placed', mapPick: 'Pick a department, then tap its place on the map.', mapRight: 'Correct! Capital:', mapWrong: 'Not there. That spot belongs to another department — keep looking.', mapDone: 'Map complete! All 32 departments of Colombia.',
   animalQ: 'Which department does it live in?', animalRight: 'Correct!', animalWrong: 'It does not live there. It lives in:', next: 'Next animal', round: 'Animal', animalDone: 'Done. Correct:', of: 'of',
@@ -30,11 +30,12 @@ const deptNames = departments.map((d) => d.name);
 <section class="game" id="tejo">
   <h2>🎯 Tejo</h2>
   <p class="sub">{es
-    ? 'El tejo es el deporte nacional: se lanza un disco de metal a una caja de arcilla buscando el bocín, el círculo rojo con mechas que explotan. Aquí: toca donde quieres lanzar. Cinco lanzamientos.'
-    : 'Tejo is the national sport: you throw a metal disc at a clay box, aiming for the bocín, the red circle with little gunpowder packets that bang. Here: tap where you want to throw. Five throws.'}</p>
-  <div class="hud"><span>{strings.tejoScore}: <span id="tejo-score">0</span></span><span>{strings.throws}: <span id="tejo-left">5</span></span></div>
-  <div class="tejo-field" id="tejo-field" role="button" tabindex="0" aria-label={es ? 'Campo de tejo: toca para lanzar' : 'Tejo field: tap to throw'}>
-    <div class="tejo-target"><div class="tejo-bocin">🧨</div></div>
+    ? 'El tejo es el deporte nacional: se lanza un disco de metal a una caja de arcilla buscando el bocín, el círculo rojo con mechas que explotan. Tú decides la dirección y la fuerza: arrastra hacia arriba para apuntar y suelta para lanzar. Seis lanzamientos.'
+    : 'Tejo is the national sport: you throw a metal disc at a clay box, aiming for the bocín, the red circle with little gunpowder packets that bang. You decide direction and strength: drag up to aim, release to throw. Six throws.'}</p>
+  <div class="hud"><span>{strings.tejoScore}: <span id="tejo-score">0</span></span><span>{strings.throws}: <span id="tejo-left">6</span></span><span class="aim-readout" id="tejo-aim">↑ 58%</span><button class="mute-btn" id="tejo-mute" type="button" aria-pressed="false" aria-label={strings.mute}>🔊</button></div>
+  <div class="power-meter" role="meter" aria-label={strings.power} aria-valuemin="0" aria-valuemax="100" aria-valuenow="58"><div class="power-fill" id="tejo-power-fill"></div><span>{strings.power}</span></div>
+  <div class="tejo-field aim-field" id="tejo-field" role="application" tabindex="0" aria-label={es ? 'Campo de tejo: arrastra para apuntar, suelta para lanzar. Flechas y espacio con teclado.' : 'Tejo field: drag to aim, release to throw. Arrow keys and space on keyboard.'}>
+    <canvas></canvas>
   </div>
   <p class="feedback" id="tejo-feedback" aria-live="polite"></p>
   <button class="btn ghost" id="tejo-again" type="button" hidden>{strings.again}</button>
@@ -43,11 +44,12 @@ const deptNames = departments.map((d) => d.name);
 <section class="game" id="rana">
   <h2>🐸 {es ? 'La rana' : 'Rana (the frog game)'}</h2>
   <p class="sub">{es
-    ? 'Se lanzan fichas de metal a una mesa con huecos; el premio mayor es la boca de la rana de bronce. Toca donde quieres lanzar la ficha. Seis fichas.'
-    : 'You toss metal tokens at a table of holes; the jackpot is the mouth of the bronze frog. Tap where you want to toss. Six tokens.'}</p>
-  <div class="hud"><span>{strings.ranaScore}: <span id="rana-score">0</span></span><span>{strings.tokens}: <span id="rana-left">6</span></span></div>
-  <div class="rana-board" id="rana-board" role="button" tabindex="0" aria-label={es ? 'Mesa de rana: toca para lanzar' : 'Rana board: tap to toss'}>
-    <div class="rana-frog" aria-hidden="true">🐸</div>
+    ? 'Se lanzan argollas de metal a una mesa con huecos; el premio mayor es la boca de la rana de bronce. Tú decides la dirección y la fuerza: arrastra hacia arriba para apuntar y suelta para lanzar. Seis argollas.'
+    : 'You toss metal rings at a table of holes; the jackpot is the mouth of the bronze frog. You decide direction and strength: drag up to aim, release to throw. Six rings.'}</p>
+  <div class="hud"><span>{strings.ranaScore}: <span id="rana-score">0</span></span><span>{strings.tokens}: <span id="rana-left">6</span></span><span class="aim-readout" id="rana-aim">↑ 58%</span><button class="mute-btn" id="rana-mute" type="button" aria-pressed="false" aria-label={strings.mute}>🔊</button></div>
+  <div class="power-meter" role="meter" aria-label={strings.power} aria-valuemin="0" aria-valuemax="100" aria-valuenow="58"><div class="power-fill" id="rana-power-fill"></div><span>{strings.power}</span></div>
+  <div class="rana-board aim-field" id="rana-board" role="application" tabindex="0" aria-label={es ? 'Mesa de rana: arrastra para apuntar, suelta para lanzar. Flechas y espacio con teclado.' : 'Rana board: drag to aim, release to throw. Arrow keys and space on keyboard.'}>
+    <canvas></canvas>
   </div>
   <p class="feedback" id="rana-feedback" aria-live="polite"></p>
   <button class="btn ghost" id="rana-again" type="button" hidden>{strings.again}</button>
@@ -88,4 +90,5 @@ const deptNames = departments.map((d) => d.name);
 
 <script type="application/json" id="games-data" set:html={JSON.stringify({ strings, animals: animalClient, deptNames })} />
 <script>import '../scripts/games.ts';
+import '../scripts/aim-games.ts';
 import '../scripts/fullscreen.ts';</script>

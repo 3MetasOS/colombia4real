@@ -578,3 +578,16 @@ body.game-fs-lock{overflow:hidden;overscroll-behavior:none}
 .bike-wrap.fs-active .climb-select .chip{flex:0 0 auto}
 .bike-wrap.fs-active .hud{margin:.4rem 0;font-size:.95rem}
 .bike-wrap.fs-active .feedback{margin:.4rem 0 0}
+
+/* Aim games (tejo/rana): drag direction+strength, simulated hit */
+.aim-field{height:430px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;overscroll-behavior:contain}
+.aim-field:active{cursor:grabbing}
+.aim-field:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
+.aim-field canvas{display:block;width:100%;height:100%}
+.power-meter{position:relative;height:26px;border:2px solid var(--ink);border-radius:999px;overflow:hidden;background:#fff;margin:.4rem 0 .8rem}
+.power-fill{height:100%;width:58%;background:linear-gradient(90deg,#00755A,#F5C518 60%,#CE1126);transition:width .05s linear}
+.power-meter span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);text-shadow:0 1px 0 rgba(255,255,255,.7)}
+.aim-readout{font-variant-numeric:tabular-nums;background:var(--ink);color:var(--paper);border-radius:999px;padding:.15rem .7rem}
+.mute-btn{min-width:48px;min-height:48px;border:2px solid var(--ink);border-radius:999px;background:#fff;font-size:1.1rem;cursor:pointer}
+.game.fs-active .aim-field{flex:1 1 auto;min-height:300px;height:auto}
+@media(max-width:640px){.aim-field{height:400px}}
