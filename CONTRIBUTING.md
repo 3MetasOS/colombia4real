@@ -1,12 +1,15 @@
 # Contributing to Colombia4real / Cómo contribuir
 
 Colombia4real promotes a real view of Colombia in the world, countering the
-narco series and movies. Content contributions are the whole point — phrases
-from your region, iconic people, fun facts, screen corrections, quick
-turnarounds. / Colombia4real promueve una visión real de Colombia en el
-mundo, contra las series y películas de narcos. Las contribuciones de
-contenido son el punto: frases de tu región, gente icónica, datos curiosos,
-correcciones de pantalla, respuestas rápidas.
+narco series and movies. **The whole site is open source** — not just the
+sayings. Contribute content (phrases, people, facts, corrections,
+turnarounds, gallery images), code, design, accessibility, translations
+(French next), or a whole new section. If it helps show the real Colombia,
+it belongs here. / Colombia4real promueve una visión real de Colombia en el
+mundo, contra las series y películas de narcos. **Todo el sitio es código
+abierto**, no solo los dichos. Contribuye contenido (frases, gente, datos,
+correcciones, respuestas, imágenes), código, diseño, accesibilidad,
+traducciones (francés sigue) o una sección nueva completa.
 
 ## Two ways in / Dos caminos
 

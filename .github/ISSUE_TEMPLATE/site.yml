@@ -1,0 +1,14 @@
+name: Site, code, design or translation
+description: Anything about the site itself — code, design, accessibility, translations, new sections
+labels: [site]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "What kind? / ¿Qué tipo?"
+      options: [Bug / Error, Design / Diseño, Code / Código, Translation / Traducción, New section idea / Idea de sección nueva, Accessibility / Accesibilidad]
+    validations: {required: true}
+  - type: textarea
+    id: body
+    attributes: {label: "Describe it / Descríbelo", description: "What you saw, what you propose, and why it helps the mission: a real view of Colombia."}
+    validations: {required: true}

@@ -76,8 +76,10 @@ next to the English in the same JSON file.
 
 ## Open source / contributions
 
-Public repo: people add content by issue (templates for phrases, facts,
-people, corrections, turnarounds) or pull request against `data/*.json`.
+Public repo: the **whole site** is open source — content, code, design,
+translations, new sections. People contribute by issue (templates for
+phrases, facts, people, corrections, turnarounds, and site/code/design)
+or pull request against any file in the repo.
 See `CONTRIBUTING.md`. Dual licence: code MIT, content CC BY-SA 4.0.
 Contributors are credited on the site and in `CONTRIBUTORS.md`, generated
 from GitHub by `tools/update_contributors.py`; we check the repo
