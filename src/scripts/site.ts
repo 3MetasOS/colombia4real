@@ -95,6 +95,8 @@ if (dataEl) {
   };
   const KEYWORDS: [string, string[]][] = [
     ['escobar-cousin', ['escobar', 'pablo', 'cousin', 'cartel boss', 'primo']],
+    ['cartagena-friend', ['cartagena friend', 'friend in cartagena', 'friend there', 'went to cartagena', 'amigo de cartagena', 'amigo en cartagena', 'fui a cartagena', 'amigo de allá', 'amigo de alla']],
+    ['know-shakira', ['shakira', 'juanes', 'karol g', 'maluma', 'know him', 'know her', 'colombian friend', 'friend', 'amigo colombiano', 'amigo', 'conoce', 'conoces']],
     ['live-in-trees', ['tree', 'jungle', 'hut', 'árbol', 'arbol', 'selva']],
     ['buildings-highways', ['building', 'highway', 'road', 'city', 'internet', 'wifi', 'edificio', 'autopista']],
     ['get-me-cocaine', ['cocaine', 'coke', 'drugs', 'get me', 'score', 'cocaína', 'cocaina']],

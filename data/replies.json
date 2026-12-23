@@ -118,5 +118,29 @@
   "funny_es": "Gracias. Tu colombiano también avanza: empieza con ¿qué más?",
   "firm_es": "Millones de colombianos trabajan, estudian y crean empresas en inglés. La sorpresa dice más del estereotipo que de nosotros.",
   "fact_es": "Los colombianos dirigen empresas de tecnología, laboratorios y universidades en las Américas y Europa, en varios idiomas."
+ },
+ {
+  "fact": "Colombia has about 52 million people across 32 departments, and its famous musicians come from different cities — Shakira from Barranquilla on the Caribbean coast, Juanes and Karol G from Medellín. Asking a Colombian if they know them is a bit like asking a Texan if they know Beyoncé.",
+  "firm": "Shakira is from Barranquilla, Juanes and Karol G from Medellín — different cities, millions of neighbours in between. Ask me about my city instead; that one I actually know.",
+  "fr": "Nous sommes 52 millions — Shakira et moi, on se rate toujours à la tienda. Mais donnez-moi le nom et la ville de votre ami : s'il est de mon quartier, ça devient intéressant.",
+  "funny": "Colombia has 52 million people — Shakira and I keep missing each other at the tienda. But tell me your friend's name and city: if he's from my barrio, the odds get interesting.",
+  "slug": "know-shakira",
+  "they": "Oh, you're Colombian? Do you know Shakira? I have a Colombian friend — do you know him?",
+  "they_es": "¿Usted conoce a Shakira? ¿Y a Juanes? Tengo un amigo colombiano, ¿lo conoce?",
+  "funny_es": "Somos 52 millones; con Shakira siempre nos desencontramos en la tienda. Pero dígame el nombre y la ciudad de su amigo: si es de mi barrio, la cosa se pone interesante.",
+  "firm_es": "Shakira es de Barranquilla, Juanes y Karol G de Medellín: ciudades distintas y millones de vecinos en el medio. Pregúnteme por mi ciudad; esa sí la conozco.",
+  "fact_es": "Colombia tiene unos 52 millones de personas en 32 departamentos, y sus músicos famosos vienen de ciudades distintas: Shakira de Barranquilla, en la costa Caribe; Juanes y Karol G de Medellín. Preguntarle a un colombiano si los conoce es como preguntarle a un tejano si conoce a Beyoncé."
+ },
+ {
+  "fact": "Cartagena has about a million people, and Colombia about 52 million. But the old town and Getsemaní run on a small world of guides, musicians, hat sellers and neighbours who really do all know each other.",
+  "firm": "One trip to one city doesn't make us mutual friends — Colombia has 32 departments. Tell me your friend's name and barrio, though, and I'll happily try the Colombian network.",
+  "fr": "Carthagène compte environ un million d'habitants — mais s'il vend des chapeaux à Getsemaní ou joue de la champeta, nos chances montent. Son nom et son quartier ?",
+  "funny": "Cartagena has about a million people, so probably not — but if your friend sells hats in Getsemaní or plays champeta, the odds improve fast. What's his name and barrio?",
+  "slug": "cartagena-friend",
+  "they": "I went to Cartagena once — do you know my friend there?",
+  "they_es": "Yo fui a Cartagena una vez, ¿conoce a mi amigo de allá?",
+  "funny_es": "Cartagena tiene como un millón de personas, así que probablemente no; pero si su amigo vende sombreros en Getsemaní o toca champeta, las probabilidades suben rápido. ¿Cómo se llama y de qué barrio es?",
+  "firm_es": "Un viaje a una ciudad no nos hace amigos en común: Colombia tiene 32 departamentos. Pero dígame el nombre y el barrio de su amigo y con gusto pruebo la red colombiana.",
+  "fact_es": "Cartagena tiene cerca de un millón de habitantes y Colombia unos 52 millones. Pero el centro histórico y Getsemaní funcionan como un mundo pequeño de guías, músicos, vendedores de sombreros y vecinos que de verdad se conocen entre sí."
  }
 ]
