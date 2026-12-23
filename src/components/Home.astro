@@ -8,6 +8,7 @@ import gallery from '../../data/gallery.json';
 import corrections from '../../data/corrections.json';
 import replies from '../../data/replies.json';
 import contributors from '../../data/contributors.json';
+import AdSlot from './AdSlot.astro';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -90,6 +91,8 @@ const stickersWa = t(lang, 'stickersWa').replace('<span id="pack-count"></span>'
     ))}
   </div>
 </section>
+
+<AdSlot lang={lang} section="home" slot="home-1" />
 
 <section id="frases">
   <div class="section-head">
@@ -175,6 +178,8 @@ const stickersWa = t(lang, 'stickersWa').replace('<span id="pack-count"></span>'
   </div>
 </section>
 
+<AdSlot lang={lang} section="phrases" slot="home-2" />
+
 <section id="gallery" class="gallery">
   <p class="kicker">{t(lang, 'galleryKicker')}</p>
   <h2>{t(lang, 'galleryTitle')}</h2>
@@ -237,6 +242,8 @@ const stickersWa = t(lang, 'stickersWa').replace('<span id="pack-count"></span>'
   </div>
 </section>
 
+<AdSlot lang={lang} section="gallery" slot="home-3" />
+
 <section id="replies" class="replies">
   <p class="kicker">{t(lang, 'repliesKicker')}</p>
   <h2>{t(lang, 'repliesTitle')}</h2>
@@ -287,6 +294,17 @@ const stickersWa = t(lang, 'stickersWa').replace('<span id="pack-count"></span>'
       <p>{lang === 'es' ? 'Pequeños que tocan animales, niños que juegan tejo y rana, jóvenes que suben el Alto de Letras en bici.' : 'Toddlers tapping animals, kids playing tejo and rana, teenagers riding Alto de Letras.'}</p>
     </a>
   </div>
+</section>
+
+<AdSlot lang={lang} section="replies" slot="home-4" />
+
+<section id="support" class="mission">
+  <p class="kicker">{lang === 'es' ? 'Apoya a los mantenedores' : 'Support the maintainers'}</p>
+  <h2>{lang === 'es' ? 'Invítanos un tinto ☕' : 'Buy the maintainers a tinto ☕'}</h2>
+  <p>{lang === 'es'
+    ? 'El sitio es gratis y de código abierto. Un tinto ($5), una arepa ($10) o una bandeja paisa ($25) pagan el dominio, la investigación y los stickers para eventos.'
+    : 'The site is free and open source. A tinto ($5), an arepa ($10) or a bandeja paisa ($25) pays for the domain, the research and the event stickers.'}</p>
+  <p><a class="btn" href={lang === 'es' ? '/es/apoya/' : '/support/'}>{lang === 'es' ? 'Ver cómo apoyar' : 'See how to support'}</a></p>
 </section>
 
 <section class="contributors">

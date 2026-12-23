@@ -1,0 +1,29 @@
+name: Advertise / Anunciar
+description: I want to advertise on Colombia4real — services for Colombians abroad or into Colombia
+labels: [advertising]
+body:
+  - type: input
+    id: business
+    attributes: {label: "Business / Negocio"}
+    validations: {required: true}
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Category / Categoría"
+      options: [Remittances & money, Immigration lawyers, Shipping / envíos, Restaurants & stores abroad, Real estate in Colombia, Health & dental tourism, Education, Travel, Events, Other]
+    validations: {required: true}
+  - type: input
+    id: target
+    attributes: {label: "Target country / city / País o ciudad objetivo", placeholder: "US — Florida / Worldwide"}
+    validations: {required: true}
+  - type: textarea
+    id: offer
+    attributes: {label: "What do you offer, and where should the ad link? / ¿Qué ofreces y a dónde enlaza?"}
+    validations: {required: true}
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: "Rules / Reglas"
+      options:
+        - label: "My service is legal in the target country and this is not a scam, fake documents, or narco glorification. / Mi servicio es legal en el país objetivo; no es estafa, documentos falsos ni glorificación narca."
+          required: true

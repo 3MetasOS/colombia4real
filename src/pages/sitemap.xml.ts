@@ -12,6 +12,8 @@ const pairs: [string, string][] = [
   ['/kids/games/', '/es/ninos/juegos/'],
   ['/kids/bike/', '/es/ninos/bicicleta/'],
   ['/share/', '/es/comparte/'],
+  ['/support/', '/es/apoya/'],
+  ['/advertise/', '/es/anuncia/'],
   ...phrases.map((p): [string, string] => [`/phrases/${p.slug}/`, `/es/frases/${p.slug}/`]),
 ];
 export function GET() {

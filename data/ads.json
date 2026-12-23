@@ -1,0 +1,33 @@
+{
+  "contact_email": "",
+  "ads": [
+    {
+      "id": "house-en",
+      "house": true,
+      "active": true,
+      "lang": "en",
+      "sections": [],
+      "countries": [],
+      "category": "house",
+      "headline": "Advertise here — reach Colombians abroad",
+      "body": "Remittances, envíos, lawyers, restaurants, real estate back home. Your ad, targeted by country and language.",
+      "cta": "See advertising options",
+      "url": "/advertise/",
+      "image": ""
+    },
+    {
+      "id": "house-es",
+      "house": true,
+      "active": true,
+      "lang": "es",
+      "sections": [],
+      "countries": [],
+      "category": "house",
+      "headline": "Anuncia aquí — llega a los colombianos en el exterior",
+      "body": "Remesas, envíos, abogados, restaurantes, finca raíz en Colombia. Tu anuncio, por país e idioma.",
+      "cta": "Ver opciones de publicidad",
+      "url": "/es/anuncia/",
+      "image": ""
+    }
+  ]
+}

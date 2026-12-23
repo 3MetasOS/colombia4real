@@ -90,3 +90,12 @@ investigate second.
   víctimas y colombianos comunes primero.
 - Reclamos de derechos: abrimos el issue, retiramos primero e investigamos
   después.
+
+## Advertising / Publicidad
+
+Ads are manually approved; maintainers decide. No narco glorification, scams,
+get-rich crypto or fake documents. Advertised services must be legal in the
+target country. Every ad is labelled Ad/Publicidad. Commercial model:
+`docs/ads-model.md`. / Los anuncios se aprueban manualmente; sin
+glorificación narca, estafas ni documentos falsos; el servicio debe ser
+legal en el país objetivo; todo anuncio se marca como Publicidad.

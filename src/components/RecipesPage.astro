@@ -1,4 +1,5 @@
 ---
+import AdSlot from './AdSlot.astro';
 import { pick, type Lang } from '../i18n';
 import recipes from '../../data/recipes.json';
 interface Props { lang: Lang }
@@ -44,3 +45,5 @@ const types = ['All', ...new Set(recipes.map((r) => r.type))];
   : "Your grandmother does it differently? Perfect — that is the recipe we want. Contribute yours on GitHub, in your own words."}
   {' '}<a href="https://github.com/3MetasOS/colombia4real" target="_blank" rel="noopener">GitHub</a></p>
 <script>import '../scripts/site.ts';</script>
+
+<AdSlot lang={lang} section="recipes" slot="recipes-1" />

@@ -1,4 +1,5 @@
 ---
+import AdSlot from './AdSlot.astro';
 import { pick, type Lang } from '../i18n';
 import animals from '../../data/animals.json';
 interface Props { lang: Lang }
@@ -41,3 +42,5 @@ const kidsPath = es ? '/es/ninos/juegos/' : '/kids/games/';
 <p class="sub" style="margin-top:2rem">{es ? '¿Ya los conoces? Pon cada animal en su departamento en el juego de niños.' : 'Know them now? Put each animal in its department in the kids game.'}
   {' '}<a href={kidsPath + '#animal-game'}>{es ? 'Jugar' : 'Play'}</a></p>
 <script>import '../scripts/site.ts';</script>
+
+<AdSlot lang={lang} section="animals" slot="animals-1" />

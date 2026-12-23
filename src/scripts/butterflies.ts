@@ -37,12 +37,16 @@ if (!reduced && spots.length) {
   };
 
   const start = () => {
+    const layer = document.createElement('div');
+    layer.className = 'butterfly-layer';
+    layer.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(layer);
     spots.forEach((el, i) => {
       const b = document.createElement('div');
       b.className = 'butterfly';
       b.setAttribute('aria-hidden', 'true');
       b.innerHTML = svg;
-      document.body.appendChild(b);
+      layer.appendChild(b);
       const wingsL = b.querySelector('.wing-l');
       const wingsR = b.querySelector('.wing-r');
       const flap = (dur: number, repeat: number) => {

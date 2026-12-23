@@ -30,8 +30,8 @@ const nav = [
   ['#replies', t(lang, 'navReplies')],
 ];
 const pageNav: [string, string][] = lang === 'es'
-  ? [['/es/recetas/', 'Recetas'], ['/es/animales/', 'Animales'], ['/es/ninos/', 'Niños'], ['/es/comparte/', 'Comparte']]
-  : [['/recipes/', 'Recipes'], ['/animals/', 'Animals'], ['/kids/', 'Kids'], ['/share/', 'Share']];
+  ? [['/es/recetas/', 'Recetas'], ['/es/animales/', 'Animales'], ['/es/ninos/', 'Niños'], ['/es/comparte/', 'Comparte'], ['/es/apoya/', 'Apoya ☕'], ['/es/anuncia/', 'Anuncia']]
+  : [['/recipes/', 'Recipes'], ['/animals/', 'Animals'], ['/kids/', 'Kids'], ['/share/', 'Share'], ['/support/', 'Support ☕'], ['/advertise/', 'Advertise']];
 ---
 <!doctype html>
 <html lang={lang}>
@@ -70,15 +70,50 @@ const pageNav: [string, string][] = lang === 'es'
   <a class="skip" href="#main">{lang === 'es' ? 'Saltar al contenido' : 'Skip to content'}</a>
   <header class="top">
     <a class="brand" href={home} aria-label="Colombia4real — home">Colombia<span>4real</span></a>
-    <nav aria-label={lang === 'es' ? 'Secciones' : 'Sections'}>
+    <div class="top-actions">
+      <a class="lang-toggle" href={altPath} hreflang={lang === 'en' ? 'es' : 'en'}
+         aria-label={lang === 'en' ? 'EN | ES — Cambiar a español' : 'EN | ES — Switch to English'}>
+        🌐 <strong style={lang === 'en' ? 'font-weight:900' : 'font-weight:400'}>EN</strong><span>|</span><strong style={lang === 'es' ? 'font-weight:900' : 'font-weight:400'}>ES</strong>
+      </a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"
+        aria-label={lang === 'es' ? 'Abrir menú' : 'Open menu'}>
+        <span class="menu-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="menu-label">{lang === 'es' ? 'Menú' : 'Menu'}</span>
+      </button>
+    </div>
+    <nav class="site-nav" id="site-nav" aria-label={lang === 'es' ? 'Secciones' : 'Sections'}>
       {nav.map(([href, label]) => <a href={home + href}>{label}</a>)}
       {pageNav.map(([href, label]) => <a href={href}>{label}</a>)}
     </nav>
-    <a class="lang-toggle" href={altPath} hreflang={lang === 'en' ? 'es' : 'en'}
-       aria-label={lang === 'en' ? 'EN | ES — Cambiar a español' : 'EN | ES — Switch to English'}>
-      🌐 <strong style={lang === 'en' ? 'font-weight:900' : 'font-weight:400'}>EN</strong><span>|</span><strong style={lang === 'es' ? 'font-weight:900' : 'font-weight:400'}>ES</strong>
-    </a>
   </header>
+  <noscript><style>.menu-btn{display:none!important}.site-nav{display:flex!important}</style></noscript>
+  <script is:inline>
+    (() => {
+      const btn = document.getElementById('menu-btn');
+      const nav = document.getElementById('site-nav');
+      if (!btn || !nav) return;
+      const setOpen = (open, focus) => {
+        nav.classList.toggle('open', open);
+        btn.setAttribute('aria-expanded', String(open));
+        btn.setAttribute('aria-label', open
+          ? (document.documentElement.lang === 'es' ? 'Cerrar menú' : 'Close menu')
+          : (document.documentElement.lang === 'es' ? 'Abrir menú' : 'Open menu'));
+        if (focus === 'first') nav.querySelector('a')?.focus();
+        if (focus === 'btn') btn.focus();
+      };
+      btn.addEventListener('click', () => {
+        const open = !nav.classList.contains('open');
+        setOpen(open, open ? 'first' : 'btn');
+      });
+      nav.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && nav.classList.contains('open')) setOpen(false, 'btn');
+      });
+      document.addEventListener('click', (e) => {
+        if (nav.classList.contains('open') && !e.target.closest('.top')) setOpen(false);
+      });
+    })();
+  </script>
   <main id="main">
     <slot />
   </main>
@@ -98,6 +133,10 @@ const pageNav: [string, string][] = lang === 'es'
       <a href={lang === 'es' ? '/es/animales/' : '/animals/'}>{lang === 'es' ? 'Animales' : 'Animals'}</a>
       {' · '}
       <a href={lang === 'es' ? '/es/ninos/' : '/kids/'}>{lang === 'es' ? 'Niños' : 'Kids'}</a>
+      {' · '}
+      <a href={lang === 'es' ? '/es/apoya/' : '/support/'}>{lang === 'es' ? 'Apoya a los mantenedores' : 'Support the maintainers'}</a>
+      {' · '}
+      <a href={lang === 'es' ? '/es/anuncia/' : '/advertise/'}>{lang === 'es' ? 'Anuncia aquí' : 'Advertise here'}</a>
     </nav>
     <p class="fine">{t(lang, 'footerFine')}</p>
     <p class="fine">

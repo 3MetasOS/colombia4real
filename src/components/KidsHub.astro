@@ -1,4 +1,5 @@
 ---
+import AdSlot from './AdSlot.astro';
 import type { Lang } from '../i18n';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -34,3 +35,5 @@ const cards = es ? [
     ? 'Nota para padres: todo corre en el navegador, nada se guarda ni se envía. Los juegos enseñan geografía, animales y tradiciones colombianas.'
     : 'A note for parents: everything runs in the browser, nothing is stored or sent. The games teach Colombian geography, animals and traditions.'}</p>
 </section>
+
+<AdSlot lang={lang} section="kids" slot="kids-1" />

@@ -1,0 +1,19 @@
+---
+import adsData from '../../data/ads.json';
+interface Props { lang: 'en' | 'es'; section: string; slot: string }
+const { lang, section, slot } = Astro.props;
+const house = adsData.ads.find((a) => a.house && a.lang === lang) ?? adsData.ads[0];
+---
+<aside class="ad-slot" data-ad-slot={slot} data-ad-section={section} data-ad-lang={lang}
+  aria-label={lang === 'es' ? 'Publicidad' : 'Advertisement'}>
+  <span class="ad-label">{lang === 'es' ? 'Publicidad' : 'Ad'}</span>
+  <a class="ad-card" href={house.url} rel="sponsored noopener" data-ad-link>
+    <strong data-ad-headline>{house.headline}</strong>
+    <span data-ad-body>{house.body}</span>
+    <span class="ad-cta" data-ad-cta>{house.cta} →</span>
+  </a>
+  <script type="application/json" data-ad-inventory set:html={JSON.stringify(adsData.ads)} />
+</aside>
+<script>
+  import '../scripts/ads.ts';
+</script>

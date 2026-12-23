@@ -1,0 +1,84 @@
+---
+import AdSlot from './AdSlot.astro';
+import support from '../../data/support.json';
+interface Props { lang: 'en' | 'es' }
+const { lang } = Astro.props;
+const es = lang === 'es';
+const oneTime = support.stripe_one_time_url || support.github_sponsors_url;
+const monthly = support.stripe_monthly_url || support.github_sponsors_url;
+const anyLive = Boolean(oneTime || monthly);
+const tiers = es ? [
+  { icon: '☕', name: 'Tinto (café colombiano)', once: '$5', month: '$3/mes', blurb: 'Un tinto para seguir corrigiendo películas.' },
+  { icon: '🫓', name: 'Arepa', once: '$10', month: '$5/mes', blurb: 'Arepa con queso: combustible de mantenedor.' },
+  { icon: '🍽️', name: 'Bandeja paisa', once: '$25', month: '$10/mes', blurb: 'La completa. Con chicharrón y todo.' },
+] : [
+  { icon: '☕', name: 'Tinto (Colombian coffee)', once: '$5', month: '$3/mo', blurb: 'A tinto to keep correcting the movies.' },
+  { icon: '🫓', name: 'Arepa', once: '$10', month: '$5/mo', blurb: 'Arepa con queso: maintainer fuel.' },
+  { icon: '🍽️', name: 'Bandeja paisa', once: '$25', month: '$10/mo', blurb: 'The full plate. Chicharrón and all.' },
+];
+---
+<section class="page-hero">
+  <p class="kicker">{es ? 'Apoya a los mantenedores' : 'Support the maintainers'}</p>
+  <h1>{es ? 'Invítanos un tinto ☕' : 'Buy the maintainers a tinto ☕'}</h1>
+  <p class="lede">{es
+    ? 'Colombia4real es gratis y de código abierto. Si te hizo sonreír, si te sirvió para responder un comentario sin debatir, invítanos un tinto, una arepa o una bandeja paisa.'
+    : 'Colombia4real is free and open source. If it made you smile, or helped you answer a comment without starting a debate, buy us a tinto — a small black Colombian coffee — an arepa, or a bandeja paisa.'}</p>
+  {!anyLive && <p class="soon">{es
+    ? '🦋 Los enlaces de donación abren muy pronto — estamos configurando GitHub Sponsors y Stripe. Vuelve en unos días, parserito.'
+    : '🦋 Donation links opening soon — we are setting up GitHub Sponsors and Stripe. Check back in a few days, parserito.'}</p>}
+</section>
+
+<section>
+  <h2>{es ? 'Una vez, con cariño' : 'One time, with love'}</h2>
+  <div class="support-tiers">
+    {tiers.map((tier) => (
+      <article class="tier">
+        <div class="big" aria-hidden="true">{tier.icon}</div>
+        <h3>{tier.name}</h3>
+        <p class="price">{tier.once}</p>
+        <p>{tier.blurb}</p>
+        {oneTime
+          ? <a class="btn" href={oneTime} target="_blank" rel="noopener">{es ? `Invitar ${tier.name.toLowerCase()}` : `Buy a ${tier.name.toLowerCase()}`}</a>
+          : <button class="btn ghost" type="button" disabled aria-disabled="true">{es ? 'Muy pronto' : 'Opening soon'}</button>}
+      </article>
+    ))}
+  </div>
+  <p class="sub" style="margin-top:1rem">{es
+    ? '¿Otro monto? En el enlace puedes elegir la cantidad que quieras.'
+    : 'Another amount? The link lets you choose whatever you like.'}</p>
+</section>
+
+<section>
+  <h2>{es ? 'Cada mes, como buen parsero' : 'Every month, like a true parsero'}</h2>
+  <div class="support-tiers">
+    {tiers.map((tier) => (
+      <article class="tier">
+        <div class="big" aria-hidden="true">{tier.icon}</div>
+        <h3>{tier.name}</h3>
+        <p class="price">{tier.month}</p>
+        <p>{tier.blurb}</p>
+        {monthly
+          ? <a class="btn" href={monthly} target="_blank" rel="noopener">{es ? 'Apoyar cada mes' : 'Support monthly'}</a>
+          : <button class="btn ghost" type="button" disabled aria-disabled="true">{es ? 'Muy pronto' : 'Opening soon'}</button>}
+      </article>
+    ))}
+  </div>
+</section>
+
+<section>
+  <h2>{es ? '¿En qué se usa?' : 'What does it fund?'}</h2>
+  <ul>
+    <li>{es ? 'Dominio y hosting del sitio.' : 'Domain and hosting for the site.'}</li>
+    <li>{es ? 'Investigación de contenido: frases, datos con recibos, correcciones de pantalla verificadas.' : 'Content research: phrases, facts with receipts, verified screen corrections.'}</li>
+    <li>{es ? 'Stickers, volantes e imanes para eventos y espacios de trabajo.' : 'Stickers, flyers and magnets for events and workspaces.'}</li>
+    <li>{es ? 'Tiempo de los mantenedores que revisan cada aporte de la comunidad.' : 'Maintainer time reviewing every community contribution.'}</li>
+  </ul>
+  <p>{es
+    ? 'Lo administra 3Metas, patrocinador del proyecto. Publicaremos un resumen periódico de lo recibido y en qué se usó.'
+    : 'Administered by 3Metas, the project sponsor. We will publish a periodic summary of what came in and what it funded.'}</p>
+  <p class="soon">{es
+    ? 'Con honestidad: Colombia4real no es una organización benéfica ni sin ánimo de lucro. Los aportes no son deducibles de impuestos y no recibes bienes ni servicios a cambio — solo la satisfacción y nuestro agradecimiento.'
+    : 'Honestly: Colombia4real is not a charity or nonprofit. Contributions are not tax-deductible and you receive no goods or services in return — just the satisfaction and our thanks.'}</p>
+</section>
+
+<AdSlot lang={lang} section="support" slot="support-1" />

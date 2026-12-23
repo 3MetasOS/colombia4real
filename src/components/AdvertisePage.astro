@@ -1,0 +1,125 @@
+---
+import adsData from '../../data/ads.json';
+interface Props { lang: 'en' | 'es' }
+const { lang } = Astro.props;
+const es = lang === 'es';
+const cats = es
+  ? ['💸 Remesas y dinero', '⚖️ Abogados de inmigración', '📦 Envíos a Colombia', '🍽️ Restaurantes y tiendas colombianas en el exterior', '🏠 Finca raíz en Colombia', '🦷 Turismo de salud y dental', '🎓 Educación e idiomas', '✈️ Viajes a Colombia', '🎉 Eventos y conciertos']
+  : ['💸 Remittances & money', '⚖️ Immigration lawyers', '📦 Shipping / envíos to Colombia', '🍽️ Colombian restaurants & stores abroad', '🏠 Real estate in Colombia', '🦷 Health & dental tourism', '🎓 Education & languages', '✈️ Travel to Colombia', '🎉 Events & concerts'];
+const issueUrl = 'https://github.com/3MetasOS/colombia4real/issues/new?template=advertiser.yml';
+const contact = adsData.contact_email
+  ? `mailto:${adsData.contact_email}?subject=${encodeURIComponent(es ? 'Publicidad en Colombia4real' : 'Advertising on Colombia4real')}`
+  : issueUrl;
+---
+<section class="page-hero">
+  <p class="kicker">{es ? 'Publicidad' : 'Advertising'}</p>
+  <h1>{es ? '¿Le vendes a los colombianos en el exterior?' : 'Do you sell to Colombians abroad?'}</h1>
+  <p class="lede">{es
+    ? '¿O prestas servicios desde el exterior hacia Colombia? Anuncia aquí. Colombia4real es donde la diáspora y el mundo curioso conocen el país de verdad — en inglés y español, parserito.'
+    : 'Or provide services from abroad into Colombia? Advertise here. Colombia4real is where the diaspora and the curious world meet the real country — in English and Spanish, parserito.'}</p>
+  <p class="sub">{es
+    ? 'Con honestidad: somos un sitio nuevo y en crecimiento, sin cifras de tráfico inventadas. Lo que sí tenemos: una audiencia que llega buscando Colombia de verdad, no la serie.'
+    : 'Honestly: we are a new, growing site, with no invented traffic numbers. What we do have: an audience that arrives looking for the real Colombia, not the series.'}</p>
+</section>
+
+<section>
+  <h2>{es ? '¿Quién anuncia aquí?' : 'Who advertises here?'}</h2>
+  <div class="chips" style="flex-wrap:wrap;overflow:visible">
+    {cats.map((c) => <span class="chip" aria-hidden="true">{c}</span>)}
+  </div>
+</section>
+
+<section>
+  <h2>{es ? 'Espacios y precios (propuesta)' : 'Spots and pricing (proposal)'}</h2>
+  <p class="sub">{es
+    ? 'Precio fijo mensual por espacio, sin CPM confuso. Portada: 4 espacios. Páginas de contenido: 2 espacios. Cada espacio rota solo entre anunciantes elegibles para ese visitante.'
+    : 'Flat monthly price per spot, no confusing CPM. Home: 4 spots. Content pages: 2 spots. Each spot rotates only among advertisers eligible for that visitor.'}</p>
+  <div class="support-tiers">
+    <article class="tier"><div class="big">🏠</div><h3>{es ? 'Espacio en portada' : 'Home spot'}</h3>
+      <p class="price">$49<span style="font-size:1rem">/{es ? 'mes' : 'mo'}</span></p>
+      <p>{es ? 'Junto a las frases, la galería y las respuestas.' : 'Beside the phrases, gallery and replies.'}</p></article>
+    <article class="tier"><div class="big">📄</div><h3>{es ? 'Espacio en contenido' : 'Content spot'}</h3>
+      <p class="price">$29<span style="font-size:1rem">/{es ? 'mes' : 'mo'}</span></p>
+      <p>{es ? 'Recetas, animales, niños, comparte, apoya.' : 'Recipes, animals, kids, share, support.'}</p></article>
+    <article class="tier"><div class="big">👑</div><h3>{es ? 'Patrocinador de categoría' : 'Category sponsor'}</h3>
+      <p class="price">+30%</p>
+      <p>{es ? 'Exclusividad en tu categoría: ningún competidor directo en el sitio.' : 'Exclusivity in your category: no direct competitor on the site.'}</p></article>
+  </div>
+  <p class="soon" style="margin-top:1rem">{es
+    ? '🎉 Oferta fundador: los primeros 5 anunciantes pagan mitad de precio los primeros 3 meses.'
+    : '🎉 Founder offer: the first 5 advertisers pay half price for their first 3 months.'}</p>
+</section>
+
+<section>
+  <h2>{es ? 'Segmentación: el anuncio correcto, a la persona correcta' : 'Targeting: the right ad, to the right person'}</h2>
+  <ul>
+    <li><strong>{es ? 'Por país' : 'By country'}</strong> — {es ? 'solo ven tu anuncio los visitantes del país que elijas (EE. UU., España, Canadá… o todo el mundo). Sin cookies de rastreo: solo el país.' : 'only visitors from your chosen country see your ad (US, Spain, Canada… or worldwide). No tracking cookies: country only.'}</li>
+    <li><strong>{es ? 'Por idioma' : 'By language'}</strong> — EN / ES.</li>
+    <li><strong>{es ? 'Por sección' : 'By section'}</strong> — {es ? 'frases, recetas, niños, galería…' : 'phrases, recipes, kids, gallery…'}</li>
+    <li>{es ? 'Precios: país específico +25%, estado/ciudad +50% sobre la base mundial.' : 'Pricing: specific country +25%, state/metro +50% over the worldwide base.'}</li>
+  </ul>
+</section>
+
+<section class="game" id="calculator">
+  <h2>{es ? 'Calculadora de precios' : 'Pricing calculator'}</h2>
+  <p class="sub">{es ? 'Estimado instantáneo. Precios de propuesta, en USD.' : 'Instant estimate. Proposal pricing, in USD.'}</p>
+  <div class="calc-grid">
+    <label>{es ? 'Espacios en portada ($49)' : 'Home spots ($49)'}
+      <input type="number" id="calc-home" min="0" max="4" value="1"></label>
+    <label>{es ? 'Espacios en contenido ($29)' : 'Content spots ($29)'}
+      <input type="number" id="calc-content" min="0" max="10" value="1"></label>
+    <label>{es ? 'Alcance geográfico' : 'Geographic scope'}
+      <select id="calc-geo">
+        <option value="1">{es ? 'Todo el mundo' : 'Worldwide'}</option>
+        <option value="1.25">{es ? 'Un país (+25%)' : 'One country (+25%)'}</option>
+        <option value="1.5">{es ? 'Estado / ciudad (+50%)' : 'State / metro (+50%)'}</option>
+      </select></label>
+    <label>{es ? 'Meses' : 'Months'}
+      <select id="calc-months">
+        <option value="1">1</option><option value="3">3 (-10%)</option>
+        <option value="6">6 (-15%)</option><option value="12">12 (-25%)</option>
+      </select></label>
+    <label class="calc-check"><input type="checkbox" id="calc-exclusive">
+      {es ? 'Exclusividad de categoría (+30%)' : 'Category exclusivity (+30%)'}</label>
+    <label class="calc-check"><input type="checkbox" id="calc-founder" checked>
+      {es ? 'Oferta fundador: mitad de precio, primeros 3 meses' : 'Founder offer: half price, first 3 months'}</label>
+  </div>
+  <p class="calc-total" aria-live="polite">
+    <span id="calc-result">$0</span>
+    <small id="calc-detail"></small>
+  </p>
+  <p><a class="btn" href={contact} target="_blank" rel="noopener">
+    {es ? 'Quiero anunciar — contáctanos' : 'I want to advertise — contact us'}</a></p>
+</section>
+
+<section>
+  <h2>{es ? 'Reglas claras' : 'Clear rules'}</h2>
+  <ul>
+    <li>{es ? 'Aprobación manual: los mantenedores deciden qué se publica.' : 'Manual approval: the maintainers decide what runs.'}</li>
+    <li>{es ? 'Nada de glorificación narca, estafas, cripto milagrosa ni documentos falsos.' : 'No narco glorification, scams, get-rich crypto or fake documents.'}</li>
+    <li>{es ? 'Tu servicio debe ser legal en el país al que anuncias.' : 'Your service must be legal in the country you target.'}</li>
+    <li>{es ? 'Todo anuncio se marca como Publicidad y lleva enlaces con UTM para medir resultados.' : 'Every ad is labelled Ad/Publicidad and carries UTM links so results are measurable.'}</li>
+  </ul>
+</section>
+<script is:inline define:vars={{ es }}>
+  const $ = (id) => document.getElementById(id);
+  const calc = () => {
+    const home = Math.min(4, Math.max(0, +$('calc-home').value || 0));
+    const content = Math.min(10, Math.max(0, +$('calc-content').value || 0));
+    const geo = +$('calc-geo').value;
+    const months = +$('calc-months').value;
+    const discount = months >= 12 ? 0.75 : months >= 6 ? 0.85 : months >= 3 ? 0.9 : 1;
+    let monthly = (home * 49 + content * 29) * geo;
+    if ($('calc-exclusive').checked) monthly *= 1.3;
+    monthly *= discount;
+    const founderMonths = $('calc-founder').checked ? Math.min(3, months) : 0;
+    const total = monthly * (months - founderMonths) + monthly * 0.5 * founderMonths;
+    $('calc-result').textContent = '$' + Math.round(total).toLocaleString('en-US');
+    $('calc-detail').textContent = es
+      ? ` total por ${months} ${months === 1 ? 'mes' : 'meses'} (≈ $${Math.round(monthly)}/mes${founderMonths ? ', mitad los primeros ' + founderMonths : ''})`
+      : ` total for ${months} month${months === 1 ? '' : 's'} (≈ $${Math.round(monthly)}/mo${founderMonths ? ', half for the first ' + founderMonths : ''})`;
+  };
+  ['calc-home','calc-content','calc-geo','calc-months','calc-exclusive','calc-founder']
+    .forEach((id) => $(id).addEventListener('input', calc));
+  calc();
+</script>
