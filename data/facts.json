@@ -1,1 +1,182 @@
-[{"category":"Inventions & medicine","fact":"In 1958, engineer Jorge Reynolds Pombo and surgeon Alberto Vejarano built an external pacemaker in Bogotá — 45 kilos, powered by a car battery, electrodes sewn directly onto the heart. It was the first in Latin America, in the same year the modern pacemaker was born.","icon":"❤️","source":"https://www.reddesaludhispana.com/en/three-colombian-inventions-that-changed-hospitals/","sourceLabel":"Three Colombian inventions that changed hospitals","title":"The pacemaker on a cart"},{"category":"Inventions & medicine","fact":"Neurosurgeon Salomón Hakim discovered that some 'dementia' is actually fluid pressing on the brain — normal pressure hydrocephalus — and invented the Hakim valve to drain it. A reversible cause of decline, found in Colombia.","icon":"🧠","source":"https://www.reddesaludhispana.com/en/three-colombian-inventions-that-changed-hospitals/","sourceLabel":"Three Colombian inventions that changed hospitals","title":"The valve that drains the brain"},{"category":"Inventions & medicine","fact":"In 1984 surgeon Oswaldo Borráez improvised a way to close severe abdominal wounds with a sterilised IV bag sewn to the skin. The 'Bogotá Bag' became a standard low-cost trauma technique in hospitals worldwide.","icon":"🏥","source":"https://www.reddesaludhispana.com/en/three-colombian-inventions-that-changed-hospitals/","sourceLabel":"Three Colombian inventions that changed hospitals","title":"The Bogotá Bag"},{"category":"Inventions & medicine","fact":"José Ignacio Barraquer did his life's work in Bogotá, inventing keratomileusis and the microkeratome — the corneal flap technique that, combined with the excimer laser, became LASIK. He is called the father of refractive surgery.","icon":"👁️","source":"https://en.wikipedia.org/wiki/Microkeratome","sourceLabel":"Microkeratome — history","title":"LASIK has Bogotá roots"},{"category":"Inventions & medicine","fact":"Manuel Elkin Patarroyo created SPf66, the first chemically synthesised malaria vaccine candidate, and donated its patent to the World Health Organization so it would stay cheap for poor countries.","icon":"💉","source":"https://www.wipo.int/web/wipo-magazine/articles/scientists-with-vision-dr-manuel-elkin-patarroyo-34928","sourceLabel":"WIPO — Scientists with Vision","title":"A vaccine, given away"},{"category":"Firsts","fact":"SCADTA was founded in Barranquilla on 5 December 1919 — the first airline in the Americas and the world's second, after KLM. Its seaplanes landed on the Magdalena River because runways barely existed. Today it flies as Avianca.","icon":"✈️","source":"https://en.wikipedia.org/wiki/SCADTA","sourceLabel":"SCADTA — history","title":"The world's second airline"},{"category":"Firsts","fact":"Medellín's Metrocable (2004) was the first urban cable-car system in the world built for mass public transport — not tourism. It cut a two-hour commute from the hillside comunas to about thirty minutes, on the same ticket as the metro.","icon":"🚡","source":"https://nextcity.org/urbanist-news/medellins-metrocable-from-danger-capital-to-urban-mobility-splendor","sourceLabel":"Next City — Medellín's Metrocable","title":"Cable cars as mass transit"},{"category":"Firsts","fact":"On 1 December 1985, weeks after the Palace of Justice siege and the Armero tragedy, Medellín performed Colombia's first heart transplant — the third in Latin America. The new heart beat on its own before noon.","icon":"🫀","source":"http://scielo.org.co/scielo.php?script=sci_arttext&pid=S0120-56332023000400180","sourceLabel":"Heart transplantation timeline, Colombia","title":"A new heart in the darkest year"},{"category":"Firsts","fact":"Bogotá's Ciclovía has closed major avenues to cars every Sunday since 1974, handing over 100 km of streets to cyclists and runners. Cities on every continent have copied it.","icon":"🚴","source":"","sourceLabel":"","title":"Sundays without cars, since 1974"},{"category":"Nature records","fact":"Colombia is the only South American country with coastlines on both the Pacific Ocean and the Caribbean Sea — plus the Andes, the Amazon and the Llanos in between.","icon":"🌊","source":"https://achamaisaaconline.com/blog/colombia-world-records/","sourceLabel":"Colombia's world records","title":"Two oceans, one country"},{"category":"Nature records","fact":"Colombia has more bird species than any country on Earth — around 1,950, roughly a fifth of the world's total — and leads the world in orchids too, with over 4,000 species.","icon":"🦜","source":"https://achamaisaaconline.com/blog/colombia-world-records/","sourceLabel":"Colombia's world records","title":"More birds than anywhere"},{"category":"Nature records","fact":"The Quindío wax palm, Colombia's national tree, grows up to 60 metres — a 20-storey building — in the cloud forests of the Cocora Valley.","icon":"🌴","source":"https://achamaisaaconline.com/blog/colombia-world-records/","sourceLabel":"Colombia's world records","title":"The tallest palm on Earth"},{"category":"Nature records","fact":"The Sierra Nevada de Santa Marta is the world's highest coastal mountain range: snow peaks around 5,700 m rising almost directly from Caribbean beaches.","icon":"🏔️","source":"https://achamaisaaconline.com/blog/colombia-world-records/","sourceLabel":"Colombia's world records","title":"Beach to snow in 42 km"},{"category":"Nature records","fact":"Caño Cristales in Meta turns red, yellow, green, blue and black in season, thanks to an aquatic plant that blooms in its clear water. Colombians call it the liquid rainbow.","icon":"🌈","source":"","sourceLabel":"","title":"The river of five colours"},{"category":"Culture & places","fact":"Ciudad Perdida, the Lost City in the Sierra Nevada, was built around 800 AD — centuries before Machu Picchu. You reach it on foot, through jungle, with Indigenous guides whose ancestors built it.","icon":"🛖","source":"","sourceLabel":"","title":"Older than Machu Picchu"},{"category":"Culture & places","fact":"Zipaquirá's Salt Cathedral is a working church carved 180 metres underground inside a salt mine, with a nave taller than many surface cathedrals.","icon":"⛪","source":"","sourceLabel":"","title":"A cathedral inside a salt mine"},{"category":"Culture & places","fact":"Tejo, Colombia's national sport, involves throwing a steel disc at targets filled with gunpowder. Scoring makes a bang. Beer is traditional; aim improves only up to a point.","icon":"💥","source":"","sourceLabel":"","title":"The national sport explodes"},{"category":"Culture & places","fact":"Near the equator, Colombia has no seasons — it has floors. Bogotá sits at 2,640 m with sweater weather year-round, while the Caribbean coast is hot every day. Colombians choose their climate by choosing their altitude.","icon":"🌡️","source":"","sourceLabel":"","title":"Altitude is the weather"}]
+[
+ {
+  "category": "Inventions & medicine",
+  "fact": "In 1958, engineer Jorge Reynolds Pombo and surgeon Alberto Vejarano built an external pacemaker in Bogotá — 45 kilos, powered by a car battery, electrodes sewn directly onto the heart. It was the first in Latin America, in the same year the modern pacemaker was born.",
+  "icon": "❤️",
+  "source": "https://www.reddesaludhispana.com/en/three-colombian-inventions-that-changed-hospitals/",
+  "sourceLabel": "Three Colombian inventions that changed hospitals",
+  "title": "The pacemaker on a cart",
+  "title_es": "El marcapasos en un carrito",
+  "fact_es": "En 1958, el ingeniero Jorge Reynolds Pombo y el cirujano Alberto Vejarano construyeron en Bogotá un marcapasos externo: 45 kilos, batería de carro, electrodos cosidos directamente al corazón. Fue el primero de América Latina, el mismo año en que nació el marcapasos moderno."
+ },
+ {
+  "category": "Inventions & medicine",
+  "fact": "Neurosurgeon Salomón Hakim discovered that some 'dementia' is actually fluid pressing on the brain — normal pressure hydrocephalus — and invented the Hakim valve to drain it. A reversible cause of decline, found in Colombia.",
+  "icon": "🧠",
+  "source": "https://www.reddesaludhispana.com/en/three-colombian-inventions-that-changed-hospitals/",
+  "sourceLabel": "Three Colombian inventions that changed hospitals",
+  "title": "The valve that drains the brain",
+  "title_es": "La válvula que drena el cerebro",
+  "fact_es": "El neurocirujano Salomón Hakim descubrió que parte de la 'demencia' es en realidad líquido presionando el cerebro —hidrocefalia de presión normal— e inventó la válvula de Hakim para drenarlo. Una causa reversible de deterioro, encontrada en Colombia."
+ },
+ {
+  "category": "Inventions & medicine",
+  "fact": "In 1984 surgeon Oswaldo Borráez improvised a way to close severe abdominal wounds with a sterilised IV bag sewn to the skin. The 'Bogotá Bag' became a standard low-cost trauma technique in hospitals worldwide.",
+  "icon": "🏥",
+  "source": "https://www.reddesaludhispana.com/en/three-colombian-inventions-that-changed-hospitals/",
+  "sourceLabel": "Three Colombian inventions that changed hospitals",
+  "title": "The Bogotá Bag",
+  "title_es": "La Bolsa de Bogotá",
+  "fact_es": "En 1984 el cirujano Oswaldo Borráez improvisó una forma de cerrar heridas abdominales graves con una bolsa de suero esterilizada cosida a la piel. La 'Bolsa de Bogotá' se volvió técnica estándar y barata en hospitales del mundo."
+ },
+ {
+  "category": "Inventions & medicine",
+  "fact": "José Ignacio Barraquer did his life's work in Bogotá, inventing keratomileusis and the microkeratome — the corneal flap technique that, combined with the excimer laser, became LASIK. He is called the father of refractive surgery.",
+  "icon": "👁️",
+  "source": "https://en.wikipedia.org/wiki/Microkeratome",
+  "sourceLabel": "Microkeratome — history",
+  "title": "LASIK has Bogotá roots",
+  "title_es": "El LASIK tiene raíces bogotanas",
+  "fact_es": "José Ignacio Barraquer hizo su obra en Bogotá e inventó la queratomileusis y el microqueratomo: la técnica del colgajo corneal que, combinada con el láser excímer, se convirtió en LASIK. Se le llama el padre de la cirugía refractiva."
+ },
+ {
+  "category": "Inventions & medicine",
+  "fact": "Manuel Elkin Patarroyo created SPf66, the first chemically synthesised malaria vaccine candidate, and donated its patent to the World Health Organization so it would stay cheap for poor countries.",
+  "icon": "💉",
+  "source": "https://www.wipo.int/web/wipo-magazine/articles/scientists-with-vision-dr-manuel-elkin-patarroyo-34928",
+  "sourceLabel": "WIPO — Scientists with Vision",
+  "title": "A vaccine, given away",
+  "title_es": "Una vacuna, regalada",
+  "fact_es": "Manuel Elkin Patarroyo creó SPf66, la primera vacuna sintética candidata contra la malaria, y donó su patente a la Organización Mundial de la Salud para que siguiera barata para los países pobres."
+ },
+ {
+  "category": "Firsts",
+  "fact": "SCADTA was founded in Barranquilla on 5 December 1919 — the first airline in the Americas and the world's second, after KLM. Its seaplanes landed on the Magdalena River because runways barely existed. Today it flies as Avianca.",
+  "icon": "✈️",
+  "source": "https://en.wikipedia.org/wiki/SCADTA",
+  "sourceLabel": "SCADTA — history",
+  "title": "The world's second airline",
+  "title_es": "La segunda aerolínea del mundo",
+  "fact_es": "SCADTA se fundó en Barranquilla el 5 de diciembre de 1919: la primera aerolínea de las Américas y la segunda del mundo, después de KLM. Sus hidroaviones amerizaban en el río Magdalena porque casi no había pistas. Hoy vuela como Avianca."
+ },
+ {
+  "category": "Firsts",
+  "fact": "Medellín's Metrocable (2004) was the first urban cable-car system in the world built for mass public transport — not tourism. It cut a two-hour commute from the hillside comunas to about thirty minutes, on the same ticket as the metro.",
+  "icon": "🚡",
+  "source": "https://nextcity.org/urbanist-news/medellins-metrocable-from-danger-capital-to-urban-mobility-splendor",
+  "sourceLabel": "Next City — Medellín's Metrocable",
+  "title": "Cable cars as mass transit",
+  "title_es": "Cable aéreo como transporte masivo",
+  "fact_es": "El Metrocable de Medellín (2004) fue el primer sistema urbano de cable aéreo del mundo construido para transporte público masivo, no turismo. Redujo un viaje de dos horas desde las comunas de ladera a unos treinta minutos, con el mismo tiquete del metro."
+ },
+ {
+  "category": "Firsts",
+  "fact": "On 1 December 1985, weeks after the Palace of Justice siege and the Armero tragedy, Medellín performed Colombia's first heart transplant — the third in Latin America. The new heart beat on its own before noon.",
+  "icon": "🫀",
+  "source": "http://scielo.org.co/scielo.php?script=sci_arttext&pid=S0120-56332023000400180",
+  "sourceLabel": "Heart transplantation timeline, Colombia",
+  "title": "A new heart in the darkest year",
+  "title_es": "Un corazón nuevo en el año más oscuro",
+  "fact_es": "El 1 de diciembre de 1985, semanas después de la toma del Palacio de Justicia y la tragedia de Armero, Medellín realizó el primer trasplante de corazón de Colombia, el tercero de América Latina. El corazón nuevo latió solo antes del mediodía."
+ },
+ {
+  "category": "Firsts",
+  "fact": "Bogotá's Ciclovía has closed major avenues to cars every Sunday since 1974, handing over 100 km of streets to cyclists and runners. Cities on every continent have copied it.",
+  "icon": "🚴",
+  "source": "",
+  "sourceLabel": "",
+  "title": "Sundays without cars, since 1974",
+  "title_es": "Domingos sin carros, desde 1974",
+  "fact_es": "La Ciclovía de Bogotá cierra grandes avenidas a los carros cada domingo desde 1974, entregando más de 100 km de calles a ciclistas y corredores. Ciudades de todos los continentes la han copiado."
+ },
+ {
+  "category": "Nature records",
+  "fact": "Colombia is the only South American country with coastlines on both the Pacific Ocean and the Caribbean Sea — plus the Andes, the Amazon and the Llanos in between.",
+  "icon": "🌊",
+  "source": "https://achamaisaaconline.com/blog/colombia-world-records/",
+  "sourceLabel": "Colombia's world records",
+  "title": "Two oceans, one country",
+  "title_es": "Dos océanos, un país",
+  "fact_es": "Colombia es el único país de Suramérica con costas en el océano Pacífico y en el mar Caribe, además de los Andes, la Amazonía y los Llanos en el medio."
+ },
+ {
+  "category": "Nature records",
+  "fact": "Colombia has more bird species than any country on Earth — around 1,950, roughly a fifth of the world's total — and leads the world in orchids too, with over 4,000 species.",
+  "icon": "🦜",
+  "source": "https://achamaisaaconline.com/blog/colombia-world-records/",
+  "sourceLabel": "Colombia's world records",
+  "title": "More birds than anywhere",
+  "title_es": "Más aves que en ninguna parte",
+  "fact_es": "Colombia tiene más especies de aves que cualquier país de la Tierra —unas 1.950, cerca de la quinta parte del total mundial— y lidera también en orquídeas, con más de 4.000 especies."
+ },
+ {
+  "category": "Nature records",
+  "fact": "The Quindío wax palm, Colombia's national tree, grows up to 60 metres — a 20-storey building — in the cloud forests of the Cocora Valley.",
+  "icon": "🌴",
+  "source": "https://achamaisaaconline.com/blog/colombia-world-records/",
+  "sourceLabel": "Colombia's world records",
+  "title": "The tallest palm on Earth",
+  "title_es": "La palma más alta de la Tierra",
+  "fact_es": "La palma de cera del Quindío, árbol nacional de Colombia, crece hasta 60 metros —un edificio de 20 pisos— en los bosques de niebla del valle del Cocora."
+ },
+ {
+  "category": "Nature records",
+  "fact": "The Sierra Nevada de Santa Marta is the world's highest coastal mountain range: snow peaks around 5,700 m rising almost directly from Caribbean beaches.",
+  "icon": "🏔️",
+  "source": "https://achamaisaaconline.com/blog/colombia-world-records/",
+  "sourceLabel": "Colombia's world records",
+  "title": "Beach to snow in 42 km",
+  "title_es": "De la playa a la nieve en 42 km",
+  "fact_es": "La Sierra Nevada de Santa Marta es la cadena montañosa costera más alta del mundo: picos nevados de unos 5.700 m que se levantan casi desde las playas del Caribe."
+ },
+ {
+  "category": "Nature records",
+  "fact": "Caño Cristales in Meta turns red, yellow, green, blue and black in season, thanks to an aquatic plant that blooms in its clear water. Colombians call it the liquid rainbow.",
+  "icon": "🌈",
+  "source": "",
+  "sourceLabel": "",
+  "title": "The river of five colours",
+  "title_es": "El río de los cinco colores",
+  "fact_es": "Caño Cristales, en el Meta, se tiñe de rojo, amarillo, verde, azul y negro en temporada, gracias a una planta acuática que florece en su agua clara. Los colombianos lo llaman el arcoíris líquido."
+ },
+ {
+  "category": "Culture & places",
+  "fact": "Ciudad Perdida, the Lost City in the Sierra Nevada, was built around 800 AD — centuries before Machu Picchu. You reach it on foot, through jungle, with Indigenous guides whose ancestors built it.",
+  "icon": "🛖",
+  "source": "",
+  "sourceLabel": "",
+  "title": "Older than Machu Picchu",
+  "title_es": "Más antigua que Machu Picchu",
+  "fact_es": "Ciudad Perdida, en la Sierra Nevada, se construyó hacia el año 800 d. C., siglos antes que Machu Picchu. Se llega a pie, por la selva, con guías indígenas cuyos ancestros la construyeron."
+ },
+ {
+  "category": "Culture & places",
+  "fact": "Zipaquirá's Salt Cathedral is a working church carved 180 metres underground inside a salt mine, with a nave taller than many surface cathedrals.",
+  "icon": "⛪",
+  "source": "",
+  "sourceLabel": "",
+  "title": "A cathedral inside a salt mine",
+  "title_es": "Una catedral dentro de una mina de sal",
+  "fact_es": "La Catedral de Sal de Zipaquirá es una iglesia en funcionamiento tallada a 180 metros bajo tierra, dentro de una mina de sal, con una nave más alta que muchas catedrales de superficie."
+ },
+ {
+  "category": "Culture & places",
+  "fact": "Tejo, Colombia's national sport, involves throwing a steel disc at targets filled with gunpowder. Scoring makes a bang. Beer is traditional; aim improves only up to a point.",
+  "icon": "💥",
+  "source": "",
+  "sourceLabel": "",
+  "title": "The national sport explodes",
+  "title_es": "El deporte nacional explota",
+  "fact_es": "El tejo, deporte nacional de Colombia, consiste en lanzar un disco de acero contra blancos con pólvora. Anotar hace bang. La cerveza es tradicional; la puntería mejora solo hasta cierto punto."
+ },
+ {
+  "category": "Culture & places",
+  "fact": "Near the equator, Colombia has no seasons — it has floors. Bogotá sits at 2,640 m with sweater weather year-round, while the Caribbean coast is hot every day. Colombians choose their climate by choosing their altitude.",
+  "icon": "🌡️",
+  "source": "",
+  "sourceLabel": "",
+  "title": "Altitude is the weather",
+  "title_es": "La altura es el clima",
+  "fact_es": "Cerca del ecuador, Colombia no tiene estaciones: tiene pisos. Bogotá está a 2.640 m con clima de suéter todo el año, mientras la Costa Caribe es caliente cada día. Los colombianos eligen su clima eligiendo su altura."
+ }
+]

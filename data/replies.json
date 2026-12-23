@@ -1,1 +1,122 @@
-[{"fact":"Escobar's violence killed thousands of Colombians, including judges, journalists and a presidential candidate. In Colombia he is not a folk hero; he is a wound.","firm":"He died in 1993 and he terrorised my country. Asking a Colombian that is like asking an American about their school shooter cousin.","fr":"Non. Et vous, vous êtes le cousin d'Al Capone ?","funny":"No. Are you Al Capone's?","slug":"escobar-cousin","they":"Are you Pablo Escobar's cousin?"},{"fact":"Colombia is mostly urban: around four in five Colombians live in cities, several of them above a million people.","firm":"Bogotá has about eight million people, universities, book fairs and traffic jams. The trees are mostly in the parks, like yours.","fr":"Oui, la branche du haut. Le wifi est excellent.","funny":"Yes — penthouse branch. The wifi is excellent.","slug":"live-in-trees","they":"Do you live in trees?"},{"fact":"El Dorado in Bogotá is one of Latin America's busiest airports, and the country runs metro, cable-car and bus-rapid-transit systems in its big cities.","firm":"Medellín runs cable cars as public transport up its hillsides and Bogotá closes over 100 km of avenues every Sunday for cyclists. Buildings were not the hard part.","fr":"Oui — et les embouteillages qui vont avec.","funny":"We do — and the traffic to prove it.","slug":"buildings-highways","they":"Do you guys have buildings? Highways?"},{"fact":"Colombia produces some of the world's best coffee and is the second most biodiverse country on Earth. Both are better conversation topics.","firm":"That joke asks a Colombian to be a criminal for your amusement. The drug trade has cost Colombia hundreds of thousands of lives. Don't.","fr":"J'ai laissé mon cartel à la maison. J'ai apporté du café, c'est meilleur et c'est légal.","funny":"I left my cartel at home. I brought coffee instead — it's better and it's legal.","slug":"get-me-cocaine","they":"Colombia! Can you get me some cocaine?"},{"fact":"Medellín, the series' backdrop, was named the world's most innovative city in 2013 and built libraries and cable cars into its poorest neighbourhoods.","firm":"Narcos is a US series with wrong accents and invented deaths. Knowing Colombia from it is like knowing New York from a mafia movie set in 1970.","fr":"Alors vous connaissez la version d'un acteur brésilien de 1993. Laissez-moi vous raconter le pays depuis.","funny":"Then you know a Brazilian actor's version of 1993. Let me tell you about the country since then.","slug":"watched-narcos","they":"I watched Narcos, so I know Colombia."},{"fact":"Colombia signed a peace accord in 2016 after more than fifty years of conflict, and tourism has grown steadily since. Caution, yes; the movie version, no.","firm":"Colombia had a brutal conflict and parts of it are still hard — like parts of every country. Millions of tourists, and millions of us, move around it every year.","fr":"Terrifié. Ma grand-mère va me nourrir jusqu'à ce que je ne puisse plus bouger.","funny":"Terrified. My grandmother will feed me until I can't move.","slug":"so-dangerous","they":"Colombia is so dangerous. Aren't you scared to go back?"},{"fact":"Gabriel García Márquez won the Nobel Prize in Literature; Colombia exports flowers, emeralds, music and software alongside its famous coffee.","firm":"Reducing fifty million people to two exports — one of them a crime that victimised us — is exactly the stereotype this site exists to retire.","fr":"Le café, oui. Aussi les émeraudes, les orchidées, Shakira et un prix Nobel de littérature.","funny":"Coffee, yes. Also emeralds, orchids, Shakira, a Nobel Prize in literature, and the world's best cycling fans.","slug":"drugs-and-coffee","they":"Colombia — drugs and coffee, right?"},{"fact":"Colombian Spanish is famous for being clear and neutral, which is why so many Spanish courses and call centres use it.","firm":"Spanish is spoken in more than twenty countries, each with its own accent and slang. Colombia alone has regions that barely sound alike.","fr":"Je parle colombien. Le mexicain est un autre accent du même espagnol.","funny":"I speak Colombian. Mexican is a different accent of the same Spanish — like your English and an Australian's.","slug":"speak-mexican","they":"Do you speak Mexican?"},{"fact":"Colombia recognises dozens of Indigenous peoples and large Afro-Colombian populations, especially on both coasts. Diversity is the national portrait.","firm":"Colombia has Afro-Colombian, Indigenous, mestizo, white, Arab, Jewish and Asian communities. There is no single Colombian look to match.","fr":"On existe en toutes les couleurs. C'est une caractéristique, pas un défaut.","funny":"We come in every colour. It's a feature, not a bug.","slug":"dont-look-colombian","they":"You don't look Colombian."},{"fact":"Colombians run tech companies, research labs and universities across the Americas and Europe — in several languages.","firm":"Millions of Colombians work, study and build companies in English. Surprise says more about the stereotype than about us.","fr":"Merci. Votre colombien progresse aussi — commencez par ¿qué más ?","funny":"Thank you. Your Colombian is coming along too — start with ¿qué más?","slug":"english-so-good","they":"Your English is so good!"}]
+[
+ {
+  "fact": "Escobar's violence killed thousands of Colombians, including judges, journalists and a presidential candidate. In Colombia he is not a folk hero; he is a wound.",
+  "firm": "He died in 1993 and he terrorised my country. Asking a Colombian that is like asking an American about their school shooter cousin.",
+  "fr": "Non. Et vous, vous êtes le cousin d'Al Capone ?",
+  "funny": "No. Are you Al Capone's?",
+  "slug": "escobar-cousin",
+  "they": "Are you Pablo Escobar's cousin?",
+  "they_es": "¿Eres primo de Pablo Escobar?",
+  "funny_es": "No. ¿Y tú, de Al Capone?",
+  "firm_es": "Murió en 1993 y aterrorizó a mi país. Preguntarle eso a un colombiano es como preguntarle a un gringo por su primo el del tiroteo escolar.",
+  "fact_es": "La violencia de Escobar mató a miles de colombianos, incluidos jueces, periodistas y un candidato presidencial. En Colombia no es héroe popular: es una herida."
+ },
+ {
+  "fact": "Colombia is mostly urban: around four in five Colombians live in cities, several of them above a million people.",
+  "firm": "Bogotá has about eight million people, universities, book fairs and traffic jams. The trees are mostly in the parks, like yours.",
+  "fr": "Oui, la branche du haut. Le wifi est excellent.",
+  "funny": "Yes — penthouse branch. The wifi is excellent.",
+  "slug": "live-in-trees",
+  "they": "Do you live in trees?",
+  "they_es": "¿Viven en los árboles?",
+  "funny_es": "Sí, en la rama penthouse. El wifi es excelente.",
+  "firm_es": "Bogotá tiene unos ocho millones de personas, universidades, ferias del libro y trancones. Los árboles están sobre todo en los parques, como los tuyos.",
+  "fact_es": "Colombia es mayoritariamente urbana: cerca de cuatro de cada cinco colombianos viven en ciudades, varias de más de un millón."
+ },
+ {
+  "fact": "El Dorado in Bogotá is one of Latin America's busiest airports, and the country runs metro, cable-car and bus-rapid-transit systems in its big cities.",
+  "firm": "Medellín runs cable cars as public transport up its hillsides and Bogotá closes over 100 km of avenues every Sunday for cyclists. Buildings were not the hard part.",
+  "fr": "Oui — et les embouteillages qui vont avec.",
+  "funny": "We do — and the traffic to prove it.",
+  "slug": "buildings-highways",
+  "they": "Do you guys have buildings? Highways?",
+  "they_es": "¿Ustedes tienen edificios? ¿Autopistas?",
+  "funny_es": "Sí, y los trancones para probarlo.",
+  "firm_es": "Medellín mueve metrocables como transporte público por sus laderas y Bogotá cierra más de 100 km de avenidas cada domingo para ciclistas. Los edificios no fueron la parte difícil.",
+  "fact_es": "El Dorado de Bogotá es uno de los aeropuertos más movidos de América Latina, y el país opera metro, metrocables y buses de tránsito rápido en sus grandes ciudades."
+ },
+ {
+  "fact": "Colombia produces some of the world's best coffee and is the second most biodiverse country on Earth. Both are better conversation topics.",
+  "firm": "That joke asks a Colombian to be a criminal for your amusement. The drug trade has cost Colombia hundreds of thousands of lives. Don't.",
+  "fr": "J'ai laissé mon cartel à la maison. J'ai apporté du café, c'est meilleur et c'est légal.",
+  "funny": "I left my cartel at home. I brought coffee instead — it's better and it's legal.",
+  "slug": "get-me-cocaine",
+  "they": "Colombia! Can you get me some cocaine?",
+  "they_es": "¡Colombia! ¿Me consigues cocaína?",
+  "funny_es": "Dejé mi cartel en casa. Traje café: es mejor y es legal.",
+  "firm_es": "Ese chiste le pide a un colombiano que sea criminal para tu diversión. El narcotráfico le ha costado a Colombia cientos de miles de vidas. No lo hagas.",
+  "fact_es": "Colombia produce algunos de los mejores cafés del mundo y es el segundo país más biodiverso del planeta. Ambos son mejores temas de conversación."
+ },
+ {
+  "fact": "Medellín, the series' backdrop, was named the world's most innovative city in 2013 and built libraries and cable cars into its poorest neighbourhoods.",
+  "firm": "Narcos is a US series with wrong accents and invented deaths. Knowing Colombia from it is like knowing New York from a mafia movie set in 1970.",
+  "fr": "Alors vous connaissez la version d'un acteur brésilien de 1993. Laissez-moi vous raconter le pays depuis.",
+  "funny": "Then you know a Brazilian actor's version of 1993. Let me tell you about the country since then.",
+  "slug": "watched-narcos",
+  "they": "I watched Narcos, so I know Colombia.",
+  "they_es": "Vi Narcos, así que conozco Colombia.",
+  "funny_es": "Entonces conoces la versión de un actor brasileño de 1993. Déjame contarte el país desde entonces.",
+  "firm_es": "Narcos es una serie gringa con acentos equivocados y muertes inventadas. Conocer Colombia por ella es como conocer Nueva York por una película de mafia de 1970.",
+  "fact_es": "Medellín, el escenario de la serie, fue nombrada la ciudad más innovadora del mundo en 2013 y llevó bibliotecas y metrocables a sus barrios más pobres."
+ },
+ {
+  "fact": "Colombia signed a peace accord in 2016 after more than fifty years of conflict, and tourism has grown steadily since. Caution, yes; the movie version, no.",
+  "firm": "Colombia had a brutal conflict and parts of it are still hard — like parts of every country. Millions of tourists, and millions of us, move around it every year.",
+  "fr": "Terrifié. Ma grand-mère va me nourrir jusqu'à ce que je ne puisse plus bouger.",
+  "funny": "Terrified. My grandmother will feed me until I can't move.",
+  "slug": "so-dangerous",
+  "they": "Colombia is so dangerous. Aren't you scared to go back?",
+  "they_es": "Colombia es peligrosísimo. ¿No te da miedo volver?",
+  "funny_es": "Aterrorizado. Mi abuela me va a alimentar hasta que no me pueda mover.",
+  "firm_es": "Colombia tuvo un conflicto brutal y partes siguen siendo difíciles, como partes de todo país. Millones de turistas, y millones de nosotros, nos movemos por él cada año.",
+  "fact_es": "Colombia firmó un acuerdo de paz en 2016 tras más de cincuenta años de conflicto, y el turismo ha crecido desde entonces. Precaución sí; la versión de película, no."
+ },
+ {
+  "fact": "Gabriel García Márquez won the Nobel Prize in Literature; Colombia exports flowers, emeralds, music and software alongside its famous coffee.",
+  "firm": "Reducing fifty million people to two exports — one of them a crime that victimised us — is exactly the stereotype this site exists to retire.",
+  "fr": "Le café, oui. Aussi les émeraudes, les orchidées, Shakira et un prix Nobel de littérature.",
+  "funny": "Coffee, yes. Also emeralds, orchids, Shakira, a Nobel Prize in literature, and the world's best cycling fans.",
+  "slug": "drugs-and-coffee",
+  "they": "Colombia — drugs and coffee, right?",
+  "they_es": "Colombia: drogas y café, ¿cierto?",
+  "funny_es": "Café, sí. También esmeraldas, orquídeas, Shakira, un Nobel de Literatura y la mejor hinchada ciclista del mundo.",
+  "firm_es": "Reducir a cincuenta millones de personas a dos exportaciones, una de ellas un crimen que nos victimizó, es exactamente el estereotipo que este sitio quiere retirar.",
+  "fact_es": "Gabriel García Márquez ganó el Nobel de Literatura; Colombia exporta flores, esmeraldas, música y software junto a su famoso café."
+ },
+ {
+  "fact": "Colombian Spanish is famous for being clear and neutral, which is why so many Spanish courses and call centres use it.",
+  "firm": "Spanish is spoken in more than twenty countries, each with its own accent and slang. Colombia alone has regions that barely sound alike.",
+  "fr": "Je parle colombien. Le mexicain est un autre accent du même espagnol.",
+  "funny": "I speak Colombian. Mexican is a different accent of the same Spanish — like your English and an Australian's.",
+  "slug": "speak-mexican",
+  "they": "Do you speak Mexican?",
+  "they_es": "¿Hablas mexicano?",
+  "funny_es": "Hablo colombiano. El mexicano es otro acento del mismo español, como tu inglés y el de un australiano.",
+  "firm_es": "El español se habla en más de veinte países, cada uno con su acento y su jerga. Solo Colombia tiene regiones que casi no suenan igual.",
+  "fact_es": "El español colombiano es famoso por claro y neutro; por eso tantos cursos y centros de llamadas lo usan."
+ },
+ {
+  "fact": "Colombia recognises dozens of Indigenous peoples and large Afro-Colombian populations, especially on both coasts. Diversity is the national portrait.",
+  "firm": "Colombia has Afro-Colombian, Indigenous, mestizo, white, Arab, Jewish and Asian communities. There is no single Colombian look to match.",
+  "fr": "On existe en toutes les couleurs. C'est une caractéristique, pas un défaut.",
+  "funny": "We come in every colour. It's a feature, not a bug.",
+  "slug": "dont-look-colombian",
+  "they": "You don't look Colombian.",
+  "they_es": "No pareces colombiano.",
+  "funny_es": "Venimos en todos los colores. Es una característica, no un defecto.",
+  "firm_es": "Colombia tiene comunidades afrocolombianas, indígenas, mestizas, blancas, árabes, judías y asiáticas. No hay un solo aspecto colombiano que cumplir.",
+  "fact_es": "Colombia reconoce decenas de pueblos indígenas y grandes poblaciones afrocolombianas, sobre todo en ambas costas. La diversidad es el retrato nacional."
+ },
+ {
+  "fact": "Colombians run tech companies, research labs and universities across the Americas and Europe — in several languages.",
+  "firm": "Millions of Colombians work, study and build companies in English. Surprise says more about the stereotype than about us.",
+  "fr": "Merci. Votre colombien progresse aussi — commencez par ¿qué más ?",
+  "funny": "Thank you. Your Colombian is coming along too — start with ¿qué más?",
+  "slug": "english-so-good",
+  "they": "Your English is so good!",
+  "they_es": "¡Tu inglés es buenísimo!",
+  "funny_es": "Gracias. Tu colombiano también avanza: empieza con ¿qué más?",
+  "firm_es": "Millones de colombianos trabajan, estudian y crean empresas en inglés. La sorpresa dice más del estereotipo que de nosotros.",
+  "fact_es": "Los colombianos dirigen empresas de tecnología, laboratorios y universidades en las Américas y Europa, en varios idiomas."
+ }
+]

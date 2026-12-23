@@ -236,3 +236,8 @@ footer .fine{color:var(--muted);font-size:.92rem;max-width:44rem}
 .fact-spotlight p{max-width:46rem;color:#E4EDFB;margin:0}
 .fact-spotlight .cat{text-transform:uppercase;letter-spacing:.12em;font-weight:800;font-size:.75rem;color:var(--yellow)}
 .person .src{margin:.7rem 0 0;font-size:.88rem}
+
+.lang-toggle{border:2px solid var(--ink);background:transparent;border-radius:999px;
+  padding:.38rem .9rem;font:inherit;font-weight:700;cursor:pointer;color:var(--ink);
+  display:flex;gap:.35rem;align-items:center}
+.lang-toggle:hover{background:var(--yellow)}

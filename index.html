@@ -11,117 +11,118 @@
 <header class="top">
   <a class="brand" href="#">Colombia<span>4real</span></a>
   <nav>
-    <a href="#frases">Frases</a>
-    <a href="#regiones">Regiones</a>
+    <a href="#frases" data-i18n="navPhrases">Frases</a>
+    <a href="#regiones" data-i18n="navRegions">Regiones</a>
     <a href="#stickers">Stickers</a>
-    <a href="#people">People</a>
-    <a href="#facts">You never knew</a>
-    <a href="#corrections">That's not Colombia</a>
-    <a href="#replies">Say it back</a>
+    <a href="#people" data-i18n="navPeople">People</a>
+    <a href="#facts" data-i18n="navFacts">You never knew</a>
+    <a href="#corrections" data-i18n="navCorrections">That's not Colombia</a>
+    <a href="#replies" data-i18n="navReplies">Say it back</a>
   </nav>
+  <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Cambiar idioma / Switch language">🌐 <strong id="lang-en">EN</strong><span>|</span><span id="lang-es">ES</span></button>
 </header>
 
 <main>
   <section class="hero">
     <div class="hero-copy">
-      <p class="kicker">Colombia, in its own words</p>
+      <p class="kicker" data-i18n="heroKicker">Colombia, in its own words</p>
       <h1>¿Salió<br>a caballo?</h1>
-      <p class="lede">Said to anyone who leaves the door wide open — as if they rode out on horseback and couldn't close it behind them. This site exists because the world met Colombia through narco series and movies. Here is the real country instead: its phrases, its regions, its humour — each with a short animation, an English and French twin, and a sticker for your chats.</p>
+      <p class="lede" data-i18n="heroLede">Said to anyone who leaves the door wide open — as if they rode out on horseback and couldn't close it behind them. This site exists because the world met Colombia through narco series and movies. Here is the real country instead: its phrases, its regions, its humour — each with a short animation, an English and French twin, and a sticker for your chats.</p>
       <div class="twins">
         <p><strong>EN</strong> Were you born in a barn?</p>
         <p><strong>FR</strong> Tu es né dans une écurie&nbsp;?</p>
       </div>
       <div class="hero-cta">
-        <a class="btn" href="#frases">Browse the phrases</a>
-        <button class="btn ghost" id="replay" type="button">Replay the horse</button>
+        <a class="btn" href="#frases" data-i18n="heroBrowse">Browse the phrases</a>
+        <button class="btn ghost" id="replay" type="button" data-i18n="heroReplay">Replay the horse</button>
       </div>
     </div>
     <div class="stage" id="hero-stage" aria-label="Animation: a horse trots out through an open door while someone calls after it">
       <div class="doorframe"><div class="door"><span class="knob"></span></div></div>
       <div class="wind w1"></div><div class="wind w2"></div><div class="wind w3"></div>
       <div class="horse">🐎</div>
-      <div class="bubble">¡La puerta! ¿Salió a caballo o qué?</div>
+      <div class="bubble" data-i18n="heroBubble">¡La puerta! ¿Salió a caballo o qué?</div>
       <div class="floor"></div>
     </div>
   </section>
 
   <section class="mission">
-    <p class="kicker">Why Colombia4real</p>
-    <h2>The world met Colombia through a cartel. Meet the country.</h2>
-    <p>For forty years, screens abroad have told one Colombian story: cocaine, violence, a kingpin with good lines. It is a small, old slice of a country of fifty million people — and it is the slice the world memorised. Colombia4real counters it the way Colombians actually live: region by region, phrase by phrase, joke by joke. And when a movie or series talks trash about Colombia, we correct it, with receipts.</p>
+    <p class="kicker" data-i18n="missionKicker">Why Colombia4real</p>
+    <h2 data-i18n="missionTitle">The world met Colombia through a cartel. Meet the country.</h2>
+    <p data-i18n="missionBody">For forty years, screens abroad have told one Colombian story: cocaine, violence, a kingpin with good lines. It is a small, old slice of a country of fifty million people — and it is the slice the world memorised. Colombia4real counters it the way Colombians actually live: region by region, phrase by phrase, joke by joke. And when a movie or series talks trash about Colombia, we correct it, with receipts.</p>
   </section>
 
   <section class="how">
-    <div><strong>1 · The phrase</strong><p>As Colombians actually say it, with the region it belongs to.</p></div>
-    <div><strong>2 · The animation</strong><p>A few seconds that show the moment you would say it.</p></div>
-    <div><strong>3 · The twins</strong><p>The closest English and French expression — not a literal translation.</p></div>
-    <div><strong>4 · The sticker</strong><p>WhatsApp and iMessage files, ready to send instead of explaining.</p></div>
+    <div data-i18n="how1"><strong>1 · The phrase</strong><p>As Colombians actually say it, with the region it belongs to.</p></div>
+    <div data-i18n="how2"><strong>2 · The animation</strong><p>A few seconds that show the moment you would say it.</p></div>
+    <div data-i18n="how3"><strong>3 · The twins</strong><p>The closest English and French expression — not a literal translation.</p></div>
+    <div data-i18n="how4"><strong>4 · The sticker</strong><p>WhatsApp and iMessage files, ready to send instead of explaining.</p></div>
   </section>
 
   <section id="regiones" class="regions">
-    <h2>Sayings by region</h2>
-    <p class="sub">Some phrases travel the whole country. Others never leave home — and that is exactly what makes them worth collecting. Each region gets its own section as the collection grows.</p>
+    <h2 data-i18n="regionsTitle">Sayings by region</h2>
+    <p class="sub" data-i18n="regionsSub">Some phrases travel the whole country. Others never leave home — and that is exactly what makes them worth collecting. Each region gets its own section as the collection grows.</p>
     <div class="chips" id="region-chips" role="group" aria-label="Filter phrases by region"></div>
   </section>
 
   <section id="frases">
     <div class="section-head">
-      <h2>Frases</h2>
-      <label class="search"><span class="sr">Search phrases</span><input id="search" type="search" placeholder="Search a phrase, a meaning, a region…"></label>
+      <h2 data-i18n="phrasesTitle">Frases</h2>
+      <label class="search"><span class="sr">Search phrases</span><input id="search" type="search" placeholder="Search a phrase, a meaning, a region…" data-i18n-ph="searchPh"></label>
     </div>
     <p class="count" id="count"></p>
     <div class="grid" id="grid"></div>
-    <p class="empty" id="empty" hidden>No phrase matches that yet. Colombia is big — try another word.</p>
+    <p class="empty" id="empty" hidden data-i18n="empty">No phrase matches that yet. Colombia is big — try another word.</p>
   </section>
 
   <section id="stickers" class="stickers">
-    <h2>Take them to your chats</h2>
-    <p class="sub">Every phrase is also a sticker. WhatsApp files are 512×512 WebP, iMessage files are 618×618 PNG with transparent backgrounds — the sizes both apps ask for.</p>
+    <h2 data-i18n="stickersTitle">Take them to your chats</h2>
+    <p class="sub" data-i18n="stickersSub">Every phrase is also a sticker. WhatsApp files are 512×512 WebP, iMessage files are 618×618 PNG with transparent backgrounds — the sizes both apps ask for.</p>
     <div class="sticker-how">
-      <div><strong>WhatsApp</strong><p>Download the WebP files, or grab the whole pack and import it with a sticker-maker app. A pack holds 3 to 30 stickers; this one starts with <span id="pack-count"></span>.</p></div>
-      <div><strong>iMessage</strong><p>Save a PNG to Photos, touch and hold the sticker, then choose <em>Add Sticker</em>. It lives in your sticker drawer from then on.</p></div>
-      <div><strong>The whole pack</strong><p><a href="stickers/colombia4real-stickers.zip" download>Download all stickers (.zip)</a> — both formats, plus the pack icon.</p></div>
+      <div data-i18n="stickersWa"><strong>WhatsApp</strong><p>Download the WebP files, or grab the whole pack and import it with a sticker-maker app. A pack holds 3 to 30 stickers; this one starts with <span id="pack-count"></span>.</p></div>
+      <div data-i18n="stickersIm"><strong>iMessage</strong><p>Save a PNG to Photos, touch and hold the sticker, then choose <em>Add Sticker</em>. It lives in your sticker drawer from then on.</p></div>
+      <div data-i18n="stickersPack"><strong>The whole pack</strong><p><a href="stickers/colombia4real-stickers.zip" download>Download all stickers (.zip)</a> — both formats, plus the pack icon.</p></div>
     </div>
   </section>
 
   <section id="people" class="people">
-    <p class="kicker">The real Colombia</p>
-    <h2>Iconic people, by category</h2>
-    <p class="sub">The Colombia the narco series never show: Nobel laureates and NASA engineers, Olympic champions and emoji designers, editors who died for the truth and singers who filled stadiums. Filter by category.</p>
+    <p class="kicker" data-i18n="peopleKicker">The real Colombia</p>
+    <h2 data-i18n="peopleTitle">Iconic people, by category</h2>
+    <p class="sub" data-i18n="peopleSub">The Colombia the narco series never show: Nobel laureates and NASA engineers, Olympic champions and emoji designers, editors who died for the truth and singers who filled stadiums. Filter by category.</p>
     <div class="chips" id="people-chips" role="group" aria-label="Filter people by category"></div>
     <p class="count" id="people-count"></p>
     <div class="people-grid" id="people-grid"></div>
   </section>
 
   <section id="facts" class="facts">
-    <p class="kicker">You never knew</p>
-    <h2>Fun facts &amp; trivia</h2>
-    <p class="sub">The world's second airline. A pacemaker that rode on a cart. Cable cars as mass transit. Colombia has been quietly inventing and record-breaking for a century — here is the evidence.</p>
+    <p class="kicker" data-i18n="factsKicker">You never knew</p>
+    <h2 data-i18n="factsTitle">Fun facts &amp; trivia</h2>
+    <p class="sub" data-i18n="factsSub">The world's second airline. A pacemaker that rode on a cart. Cable cars as mass transit. Colombia has been quietly inventing and record-breaking for a century — here is the evidence.</p>
     <div class="fact-spotlight" id="fact-spotlight"></div>
-    <div class="gen-row"><button class="btn" id="fact-shuffle" type="button">Another one</button></div>
+    <div class="gen-row"><button class="btn" id="fact-shuffle" type="button" data-i18n="factsAnother">Another one</button></div>
     <div class="chips" id="fact-chips" role="group" aria-label="Filter facts by category"></div>
     <p class="count" id="fact-count"></p>
     <div class="people-grid" id="fact-grid"></div>
   </section>
 
   <section id="corrections" class="corrections">
-    <p class="kicker dark">That's not Colombia</p>
-    <h2>Correcting the screen</h2>
-    <p class="sub">Movies and series keep talking trash about Colombia: wrong accents, wrong geography, one story told forever. Here is what they show, what is wrong with it, and what is actually true.</p>
+    <p class="kicker dark" data-i18n="corrKicker">That's not Colombia</p>
+    <h2 data-i18n="corrTitle">Correcting the screen</h2>
+    <p class="sub" data-i18n="corrSub">Movies and series keep talking trash about Colombia: wrong accents, wrong geography, one story told forever. Here is what they show, what is wrong with it, and what is actually true.</p>
     <div class="correction-list" id="correction-list"></div>
   </section>
   <section id="replies" class="replies">
-    <p class="kicker">Say it back</p>
-    <h2>Quick turnarounds</h2>
-    <p class="sub">For the uncomfortable moment when someone says the ignorant thing about Colombia — at a party, at work, at passport control. A funny reply to keep it light, a firmer one for when you want it to land, and the real fact if they actually want to learn.</p>
+    <p class="kicker" data-i18n="repliesKicker">Say it back</p>
+    <h2 data-i18n="repliesTitle">Quick turnarounds</h2>
+    <p class="sub" data-i18n="repliesSub">For the uncomfortable moment when someone says the ignorant thing about Colombia — at a party, at work, at passport control. A funny reply to keep it light, a firmer one for when you want it to land, and the real fact if they actually want to learn.</p>
     <div class="generator">
-      <h3>Let me Colombia that for you</h3>
-      <p>Type what they said. We turn it into a little animation that asks the question for them — and answers it like a Colombian. Send them the link.</p>
+      <h3 data-i18n="genTitle">Let me Colombia that for you</h3>
+      <p data-i18n="genBody">Type what they said. We turn it into a little animation that asks the question for them — and answers it like a Colombian. Send them the link.</p>
       <div class="gen-row">
         <label class="sr" for="gen-q">What did they say?</label>
-        <input id="gen-q" type="text" maxlength="140" placeholder="e.g. Are you Pablo Escobar's cousin?">
-        <button class="btn" id="gen-preview" type="button">Preview animation</button>
-        <button class="btn ghost" id="gen-copy" type="button">Copy link</button>
+        <input id="gen-q" type="text" maxlength="140" placeholder="e.g. Are you Pablo Escobar's cousin?" data-i18n-ph="genPh">
+        <button class="btn" id="gen-preview" type="button" data-i18n="genPreview">Preview animation</button>
+        <button class="btn ghost" id="gen-copy" type="button" data-i18n="genCopy">Copy link</button>
       </div>
       <p class="gen-link" id="gen-link" aria-live="polite"></p>
     </div>
@@ -130,8 +131,8 @@
 </main>
 
 <footer>
-  <p><strong>Colombia4real</strong> — a 3Metas side project. Colombia, in its own words.</p>
-  <p class="fine">Phrases are collected with love and regional pride. Register notes tell you where a phrase is safe to use; when in doubt, ask a Colombian — we will happily explain for an hour.</p>
+  <p data-i18n="footerMain"><strong>Colombia4real</strong> — a 3Metas side project. Colombia, in its own words.</p>
+  <p class="fine" data-i18n="footerFine">Phrases are collected with love and regional pride. Register notes tell you where a phrase is safe to use; when in doubt, ask a Colombian — we will happily explain for an hour.</p>
 </footer>
 
 <div class="player" id="player" hidden role="dialog" aria-modal="true" aria-label="Let me Colombia that for you animation">

@@ -14,7 +14,10 @@ const PHRASES = [
   "scene": "🚪🐴💨",
   "slug": "salio-a-caballo",
   "tone": "Family teasing",
-  "use": "Said to someone who walks out and leaves the door wide open — as if they rode out and could not close it behind them."
+  "use": "Said to someone who walks out and leaves the door wide open — as if they rode out and could not close it behind them.",
+  "literal_es": "¿Saliste a caballo?",
+  "use_es": "Se le dice a quien sale y deja la puerta abierta de par en par, como si hubiera salido a caballo y no pudiera cerrarla.",
+  "note_es": "En francés, écurie es establo: el caballo sobrevive el viaje."
  },
  {
   "anim": "wiggle",
@@ -30,7 +33,10 @@ const PHRASES = [
   "scene": "🍈👀",
   "slug": "no-dar-papaya",
   "tone": "Street wisdom",
-  "use": "Don't make yourself an easy target: don't flash the phone, the cash, or the opportunity."
+  "use": "Don't make yourself an easy target: don't flash the phone, the cash, or the opportunity.",
+  "literal_es": "No regales papaya.",
+  "use_es": "No te conviertas en blanco fácil: no muestres el celular, la plata ni la oportunidad.",
+  "note_es": "Nació como consejo de seguridad; hoy sirve para cualquier descuido evitable."
  },
  {
   "anim": "stretch",
@@ -46,7 +52,10 @@ const PHRASES = [
   "scene": "⏰〰️",
   "slug": "ahorita",
   "tone": "Everyday",
-  "use": "Now, soon, later, maybe never. The diminutive softens the promise — context and tone carry the real time."
+  "use": "Now, soon, later, maybe never. The diminutive softens the promise — context and tone carry the real time.",
+  "literal_es": "Ahora, en miniatura.",
+  "use_es": "Ya, pronto, luego, quizá nunca. El diminutivo suaviza la promesa; el tono dice la hora real.",
+  "note_es": "Si de verdad es ya, escucha el ahorita mismo."
  },
  {
   "anim": "wave",
@@ -62,7 +71,10 @@ const PHRASES = [
   "scene": "👋😄",
   "slug": "que-mas",
   "tone": "Greeting",
-  "use": "Not a question about extras. It is simply hello: how is it going?"
+  "use": "Not a question about extras. It is simply hello: how is it going?",
+  "literal_es": "¿Qué más hay?",
+  "use_es": "No pregunta por extras. Es simplemente hola: ¿cómo va todo?",
+  "note_es": "Responde Bien, ¿y usted? y ya estás en la conversación."
  },
  {
   "anim": "bob",
@@ -78,7 +90,10 @@ const PHRASES = [
   "scene": "🍲💸",
   "slug": "estar-en-la-olla",
   "tone": "Slang",
-  "use": "Broke, or in real trouble. The pot is empty and so is the wallet."
+  "use": "Broke, or in real trouble. The pot is empty and so is the wallet.",
+  "literal_es": "Estar dentro de la olla.",
+  "use_es": "Sin plata, o en problemas serios. La olla está vacía y la billetera también.",
+  "note_es": "En francés también fauché comme les blés cuando es solo plata."
  },
  {
   "anim": "float",
@@ -94,7 +109,10 @@ const PHRASES = [
   "scene": "🌙💭",
   "slug": "estar-en-la-luna",
   "tone": "Everyday",
-  "use": "Distracted, daydreaming, not hearing a word anyone says."
+  "use": "Distracted, daydreaming, not hearing a word anyone says.",
+  "literal_es": "Estar en la luna.",
+  "use_es": "Distraído, soñando despierto, sin oír una palabra.",
+  "note_es": "Un gemelo perfecto: el francés lo dice casi palabra por palabra."
  },
  {
   "anim": "stomp",
@@ -110,7 +128,10 @@ const PHRASES = [
   "scene": "🐾😬",
   "slug": "meter-la-pata",
   "tone": "Everyday",
-  "use": "To blunder, say the wrong thing, or step exactly where you should not."
+  "use": "To blunder, say the wrong thing, or step exactly where you should not.",
+  "literal_es": "Meter la pata.",
+  "use_es": "Equivocarse, decir lo que no era, pisar justo donde no debías.",
+  "note_es": "El francés mete los dos pies en el plato; Colombia solo la pata."
  },
  {
   "anim": "droop",
@@ -126,7 +147,10 @@ const PHRASES = [
   "scene": "💇‍♀️🌀🚫",
   "slug": "crespos-hechos",
   "tone": "Family teasing",
-  "use": "All dressed up and the plan falls through — the party, the date, the outing never happens."
+  "use": "All dressed up and the plan falls through — the party, the date, the outing never happens.",
+  "literal_es": "Quedarse con los crespos hechos.",
+  "use_es": "Arreglado y listo, y el plan se cae: la fiesta, la cita, el paseo no sucede.",
+  "note_es": "El gemelo francés es para cuando te dejan plantado; el colombiano cubre cualquier plan cancelado."
  },
  {
   "anim": "zap",
@@ -142,7 +166,10 @@ const PHRASES = [
   "scene": "⚡🙌",
   "slug": "de-una",
   "tone": "Slang",
-  "use": "Yes, let's do it, right now, no discussion. Agreement with energy."
+  "use": "Yes, let's do it, right now, no discussion. Agreement with energy.",
+  "literal_es": "¡En una sola vez!",
+  "use_es": "Sí, hagámoslo, ya, sin discusión. Acuerdo con energía.",
+  "note_es": "Banco es el sí francés que pone la plata sobre la mesa."
  },
  {
   "anim": "pulse",
@@ -158,7 +185,10 @@ const PHRASES = [
   "scene": "🔥😎",
   "slug": "que-chimba",
   "tone": "Slang — friends only",
-  "use": "That is awesome, excellent, the best. Vulgar in origin, affectionate in use — friends, not your grandmother's bridge club."
+  "use": "That is awesome, excellent, the best. Vulgar in origin, affectionate in use — friends, not your grandmother's bridge club.",
+  "literal_es": "Mejor no traducirlo.",
+  "use_es": "Eso es excelente, lo máximo. Vulgar en origen, cariñoso en uso: entre amigos, no en el club de bridge de la abuela.",
+  "note_es": "El registro importa: la misma palabra puede insultar en otra frase."
  },
  {
   "anim": "sag",
@@ -174,7 +204,10 @@ const PHRASES = [
   "scene": "😩🪫",
   "slug": "estar-mamado",
   "tone": "Slang",
-  "use": "Exhausted, fed up, done with it. Body tired or patience gone — both fit."
+  "use": "Exhausted, fed up, done with it. Body tired or patience gone — both fit.",
+  "literal_es": "Estar mamado.",
+  "use_es": "Agotado, harto, no más. Cuerpo cansado o paciencia acabada: ambos caben.",
+  "note_es": "Mamado de + sustantivo nombra aquello de lo que ya no quieres más."
  },
  {
   "anim": "bow",
@@ -190,7 +223,10 @@ const PHRASES = [
   "scene": "🙏🏪",
   "slug": "a-la-orden",
   "tone": "Warm and polite",
-  "use": "The shopkeeper's welcome and the universal you are welcome: I am here to help."
+  "use": "The shopkeeper's welcome and the universal you are welcome: I am here to help.",
+  "literal_es": "A sus órdenes.",
+  "use_es": "El saludo del tendero y el de nada universal: estoy para servirle.",
+  "note_es": "Se oye en cada tienda del país, decenas de veces al día."
  },
  {
   "anim": "cringe",
@@ -206,7 +242,10 @@ const PHRASES = [
   "scene": "🤦😳",
   "slug": "que-boleta",
   "tone": "Slang",
-  "use": "How embarrassing, how cringe. Bogotá's verdict on a public blunder."
+  "use": "How embarrassing, how cringe. Bogotá's verdict on a public blunder.",
+  "literal_es": "¡Qué boleta!",
+  "use_es": "Qué vergüenza, qué oso. El veredicto bogotano ante un error en público.",
+  "note_es": "Boleta como sustantivo es un tiquete; como veredicto es puro Bogotá."
  },
  {
   "anim": "pop",
@@ -222,7 +261,10 @@ const PHRASES = [
   "scene": "😲🙌",
   "slug": "ave-maria-pues",
   "tone": "Exclamation",
-  "use": "Surprise, emphasis, disbelief, joy. The paisa exclamation that fits almost any strong feeling."
+  "use": "Surprise, emphasis, disbelief, joy. The paisa exclamation that fits almost any strong feeling.",
+  "literal_es": "¡Ave María, pues!",
+  "use_es": "Sorpresa, énfasis, incredulidad, alegría. La exclamación paisa que cabe en casi cualquier emoción fuerte.",
+  "note_es": "El pues al final es la firma paisa."
  },
  {
   "anim": "wave",
@@ -238,7 +280,10 @@ const PHRASES = [
   "scene": "🌴👋",
   "slug": "aja-y-que",
   "tone": "Greeting",
-  "use": "The Caribbean coast hello: so, what's up, tell me everything."
+  "use": "The Caribbean coast hello: so, what's up, tell me everything.",
+  "literal_es": "¿Ajá, y qué?",
+  "use_es": "El hola de la Costa Caribe: entonces, ¿qué más?, cuéntamelo todo.",
+  "note_es": "El ajá solo, con el tono correcto, sostiene una conversación entera."
  },
  {
   "anim": "point",
@@ -254,7 +299,10 @@ const PHRASES = [
   "scene": "👀👉",
   "slug": "mira-ve",
   "tone": "Everyday",
-  "use": "Cali's way to get your attention before the real sentence starts: listen, here is the thing."
+  "use": "Cali's way to get your attention before the real sentence starts: listen, here is the thing.",
+  "literal_es": "Mirá, ve.",
+  "use_es": "La manera caleña de pedir atención antes de la frase de verdad: escucha, esto es lo que hay.",
+  "note_es": "El ve es puro Valle; sin él, la frase viaja."
  },
  {
   "anim": "wiggle",
@@ -270,7 +318,10 @@ const PHRASES = [
   "scene": "🤪👈",
   "slug": "que-toche",
   "tone": "Affectionate teasing",
-  "use": "Santander's affectionate silly: you fool, you goof — said with love, mostly."
+  "use": "Santander's affectionate silly: you fool, you goof — said with love, mostly.",
+  "literal_es": "¡Qué toche!",
+  "use_es": "El bobo cariñoso de Santander: qué tonto, qué payaso, dicho con amor, casi siempre.",
+  "note_es": "El tono decide si es abrazo o insulto. Casi siempre abrazo."
  },
  {
   "anim": "tip",
@@ -286,7 +337,10 @@ const PHRASES = [
   "scene": "🤠🐎",
   "slug": "pariente",
   "tone": "Greeting",
-  "use": "The llanero greeting for a friend: family by choice, out on the plains."
+  "use": "The llanero greeting for a friend: family by choice, out on the plains.",
+  "literal_es": "¡Pariente!",
+  "use_es": "El saludo llanero para un amigo: familia por elección, en plena llanura.",
+  "note_es": "En los Llanos, todo el que merece saludo es familia."
  }
 ];
 const CORRECTIONS = [
@@ -300,7 +354,10 @@ const CORRECTIONS = [
   "title": "Narcos",
   "true": "Colombia lived that era and then rebuilt: Medellín became a city known for libraries, cable cars and innovation prizes. The victims, journalists and judges who stood up to the cartels are the story the series leaves out.",
   "verdict": "Trash-o-meter: high",
-  "wrong": "Escobar is played by a Brazilian actor whose accent never lands in paisa Spanish; his wife is played with a Mexican accent. Real people are merged, invented, or killed on screen who lived. The everyday Colombians who paid for that violence barely exist in the story."
+  "wrong": "Escobar is played by a Brazilian actor whose accent never lands in paisa Spanish; his wife is played with a Mexican accent. Real people are merged, invented, or killed on screen who lived. The everyday Colombians who paid for that violence barely exist in the story.",
+  "shows_es": "Medellín como reino del cartel, los colombianos como criminales, policías corruptos o decoración, y Escobar como héroe popular con buenas frases.",
+  "wrong_es": "Escobar lo interpreta un actor brasileño cuyo acento nunca aterriza en el paisa; su esposa habla con acento mexicano. Personas reales se fusionan, se inventan o mueren en pantalla habiendo vivido. Los colombianos comunes que pagaron esa violencia casi no existen en la historia.",
+  "true_es": "Colombia vivió esa época y se reconstruyó: Medellín se conoce hoy por bibliotecas, metrocables y premios de innovación. Las víctimas, periodistas y jueces que enfrentaron a los carteles son la historia que la serie omite."
  },
  {
   "kind": "Film · 2005",
@@ -312,7 +369,10 @@ const CORRECTIONS = [
   "title": "Mr. & Mrs. Smith",
   "true": "Bogotá is a high-altitude Andean capital of millions, with towers, universities, book fairs and one of the world's great cycling Sundays. It has never looked like that shot.",
   "verdict": "Trash-o-meter: geography edition",
-  "wrong": "The shot was recycled stock footage from Clear and Present Danger — which itself was filmed in rural Mexico standing in for Colombia. CGI added the burning buildings. The Colombian government publicly objected."
+  "wrong": "The shot was recycled stock footage from Clear and Present Danger — which itself was filmed in rural Mexico standing in for Colombia. CGI added the burning buildings. The Colombian government publicly objected.",
+  "shows_es": "Bogotá como un pueblo pequeño, en llamas y subdesarrollado, visto desde un helicóptero.",
+  "wrong_es": "La toma era material reciclado de Peligro inminente, filmada en el México rural haciendo de Colombia. El CGI añadió los edificios en llamas. El gobierno colombiano protestó públicamente.",
+  "true_es": "Bogotá es una capital andina de millones de personas, con torres, universidades, ferias del libro y una de las ciclovías dominicales más grandes del mundo. Nunca se ha visto como esa toma."
  },
  {
   "kind": "Film · 1994",
@@ -324,7 +384,10 @@ const CORRECTIONS = [
   "title": "Clear and Present Danger",
   "true": "Filming elsewhere is sometimes necessary. Calling the result Bogotá, with another country's streets, accents and politics, is how a whole country becomes a backdrop.",
   "verdict": "Trash-o-meter: Mexico in a poncho",
-  "wrong": "It was filmed in Mexico: Mexico City stood in for Bogotá, a colonial hacienda near Cuernavaca played the cartel estate, and Mexican political billboards are visible in the background. Even the Pentagon objected to the script's very negative portrayal of Colombia."
+  "wrong": "It was filmed in Mexico: Mexico City stood in for Bogotá, a colonial hacienda near Cuernavaca played the cartel estate, and Mexican political billboards are visible in the background. Even the Pentagon objected to the script's very negative portrayal of Colombia.",
+  "shows_es": "El centro histórico de Bogotá y una hacienda de cartel, presentados como Colombia.",
+  "wrong_es": "Se filmó en México: Ciudad de México hizo de Bogotá, una hacienda colonial cerca de Cuernavaca fue la sede del cartel y se ven vallas políticas mexicanas al fondo. Hasta el Pentágono objetó el retrato tan negativo de Colombia en el guion.",
+  "true_es": "Filmar en otro lugar a veces es necesario. Llamar Bogotá al resultado, con calles, acentos y política de otro país, es como un país entero se vuelve telón de fondo."
  },
  {
   "kind": "TV series · ABC, 2009–2020",
@@ -336,7 +399,10 @@ const CORRECTIONS = [
   "title": "Modern Family — Gloria",
   "true": "Fairness matters: Sofía Vergara, from Barranquilla, built Gloria from her mother and aunt and has defended her as real. The correction is not Gloria — it is a television landscape where she was almost the only Colombian in the room.",
   "verdict": "Trash-o-meter: complicated",
-  "wrong": "The spicy-Latina trope does real work: for a decade, millions met Colombia first as a temperament and a body. Critics have called the character a stereotype with good timing."
+  "wrong": "The spicy-Latina trope does real work: for a decade, millions met Colombia first as a temperament and a body. Critics have called the character a stereotype with good timing.",
+  "shows_es": "Gloria, la esposa colombiana: ruidosa, temperamental, hipersexualizada, con un acento usado para la risa y un pasado violento como chiste.",
+  "wrong_es": "El tropo de la latina 'picante' hace daño real: por una década, millones conocieron Colombia primero como un temperamento y un cuerpo. La crítica la ha llamado un estereotipo con buen timing.",
+  "true_es": "Justicia: Sofía Vergara, de Barranquilla, construyó a Gloria desde su mamá y su tía y la ha defendido como real. La corrección no es Gloria: es una televisión donde ella era casi la única colombiana en la sala."
  },
  {
   "kind": "Film · Disney, 2021",
@@ -348,7 +414,10 @@ const CORRECTIONS = [
   "title": "Encanto",
   "true": "This is the proof of concept: Colombia on screen can be warm, specific and joyful, and the world will sing along. More of this, please.",
   "verdict": "Got it right",
-  "wrong": "Very little. It is a fairy tale, not a documentary, and no single town contains all of Colombia — but the details were researched with Colombian consultants instead of invented from a cartel script."
+  "wrong": "Very little. It is a fairy tale, not a documentary, and no single town contains all of Colombia — but the details were researched with Colombian consultants instead of invented from a cartel script.",
+  "shows_es": "Una familia colombiana mágica en un pueblo de montaña, con arepas, palmas de cera, ritmos de vallenato y una abuela sosteniendo la casa.",
+  "wrong_es": "Muy poco. Es un cuento de hadas, no un documental, y ningún pueblo contiene a toda Colombia, pero los detalles se investigaron con consultores colombianos en vez de inventarse desde un guion de carteles.",
+  "true_es": "Esta es la prueba: Colombia en pantalla puede ser cálida, específica y alegre, y el mundo cantará con ella. Más de esto, por favor."
  }
 ];
 const REPLIES = [
@@ -358,7 +427,11 @@ const REPLIES = [
   "fr": "Non. Et vous, vous êtes le cousin d'Al Capone ?",
   "funny": "No. Are you Al Capone's?",
   "slug": "escobar-cousin",
-  "they": "Are you Pablo Escobar's cousin?"
+  "they": "Are you Pablo Escobar's cousin?",
+  "they_es": "¿Eres primo de Pablo Escobar?",
+  "funny_es": "No. ¿Y tú, de Al Capone?",
+  "firm_es": "Murió en 1993 y aterrorizó a mi país. Preguntarle eso a un colombiano es como preguntarle a un gringo por su primo el del tiroteo escolar.",
+  "fact_es": "La violencia de Escobar mató a miles de colombianos, incluidos jueces, periodistas y un candidato presidencial. En Colombia no es héroe popular: es una herida."
  },
  {
   "fact": "Colombia is mostly urban: around four in five Colombians live in cities, several of them above a million people.",
@@ -366,7 +439,11 @@ const REPLIES = [
   "fr": "Oui, la branche du haut. Le wifi est excellent.",
   "funny": "Yes — penthouse branch. The wifi is excellent.",
   "slug": "live-in-trees",
-  "they": "Do you live in trees?"
+  "they": "Do you live in trees?",
+  "they_es": "¿Viven en los árboles?",
+  "funny_es": "Sí, en la rama penthouse. El wifi es excelente.",
+  "firm_es": "Bogotá tiene unos ocho millones de personas, universidades, ferias del libro y trancones. Los árboles están sobre todo en los parques, como los tuyos.",
+  "fact_es": "Colombia es mayoritariamente urbana: cerca de cuatro de cada cinco colombianos viven en ciudades, varias de más de un millón."
  },
  {
   "fact": "El Dorado in Bogotá is one of Latin America's busiest airports, and the country runs metro, cable-car and bus-rapid-transit systems in its big cities.",
@@ -374,7 +451,11 @@ const REPLIES = [
   "fr": "Oui — et les embouteillages qui vont avec.",
   "funny": "We do — and the traffic to prove it.",
   "slug": "buildings-highways",
-  "they": "Do you guys have buildings? Highways?"
+  "they": "Do you guys have buildings? Highways?",
+  "they_es": "¿Ustedes tienen edificios? ¿Autopistas?",
+  "funny_es": "Sí, y los trancones para probarlo.",
+  "firm_es": "Medellín mueve metrocables como transporte público por sus laderas y Bogotá cierra más de 100 km de avenidas cada domingo para ciclistas. Los edificios no fueron la parte difícil.",
+  "fact_es": "El Dorado de Bogotá es uno de los aeropuertos más movidos de América Latina, y el país opera metro, metrocables y buses de tránsito rápido en sus grandes ciudades."
  },
  {
   "fact": "Colombia produces some of the world's best coffee and is the second most biodiverse country on Earth. Both are better conversation topics.",
@@ -382,7 +463,11 @@ const REPLIES = [
   "fr": "J'ai laissé mon cartel à la maison. J'ai apporté du café, c'est meilleur et c'est légal.",
   "funny": "I left my cartel at home. I brought coffee instead — it's better and it's legal.",
   "slug": "get-me-cocaine",
-  "they": "Colombia! Can you get me some cocaine?"
+  "they": "Colombia! Can you get me some cocaine?",
+  "they_es": "¡Colombia! ¿Me consigues cocaína?",
+  "funny_es": "Dejé mi cartel en casa. Traje café: es mejor y es legal.",
+  "firm_es": "Ese chiste le pide a un colombiano que sea criminal para tu diversión. El narcotráfico le ha costado a Colombia cientos de miles de vidas. No lo hagas.",
+  "fact_es": "Colombia produce algunos de los mejores cafés del mundo y es el segundo país más biodiverso del planeta. Ambos son mejores temas de conversación."
  },
  {
   "fact": "Medellín, the series' backdrop, was named the world's most innovative city in 2013 and built libraries and cable cars into its poorest neighbourhoods.",
@@ -390,7 +475,11 @@ const REPLIES = [
   "fr": "Alors vous connaissez la version d'un acteur brésilien de 1993. Laissez-moi vous raconter le pays depuis.",
   "funny": "Then you know a Brazilian actor's version of 1993. Let me tell you about the country since then.",
   "slug": "watched-narcos",
-  "they": "I watched Narcos, so I know Colombia."
+  "they": "I watched Narcos, so I know Colombia.",
+  "they_es": "Vi Narcos, así que conozco Colombia.",
+  "funny_es": "Entonces conoces la versión de un actor brasileño de 1993. Déjame contarte el país desde entonces.",
+  "firm_es": "Narcos es una serie gringa con acentos equivocados y muertes inventadas. Conocer Colombia por ella es como conocer Nueva York por una película de mafia de 1970.",
+  "fact_es": "Medellín, el escenario de la serie, fue nombrada la ciudad más innovadora del mundo en 2013 y llevó bibliotecas y metrocables a sus barrios más pobres."
  },
  {
   "fact": "Colombia signed a peace accord in 2016 after more than fifty years of conflict, and tourism has grown steadily since. Caution, yes; the movie version, no.",
@@ -398,7 +487,11 @@ const REPLIES = [
   "fr": "Terrifié. Ma grand-mère va me nourrir jusqu'à ce que je ne puisse plus bouger.",
   "funny": "Terrified. My grandmother will feed me until I can't move.",
   "slug": "so-dangerous",
-  "they": "Colombia is so dangerous. Aren't you scared to go back?"
+  "they": "Colombia is so dangerous. Aren't you scared to go back?",
+  "they_es": "Colombia es peligrosísimo. ¿No te da miedo volver?",
+  "funny_es": "Aterrorizado. Mi abuela me va a alimentar hasta que no me pueda mover.",
+  "firm_es": "Colombia tuvo un conflicto brutal y partes siguen siendo difíciles, como partes de todo país. Millones de turistas, y millones de nosotros, nos movemos por él cada año.",
+  "fact_es": "Colombia firmó un acuerdo de paz en 2016 tras más de cincuenta años de conflicto, y el turismo ha crecido desde entonces. Precaución sí; la versión de película, no."
  },
  {
   "fact": "Gabriel García Márquez won the Nobel Prize in Literature; Colombia exports flowers, emeralds, music and software alongside its famous coffee.",
@@ -406,7 +499,11 @@ const REPLIES = [
   "fr": "Le café, oui. Aussi les émeraudes, les orchidées, Shakira et un prix Nobel de littérature.",
   "funny": "Coffee, yes. Also emeralds, orchids, Shakira, a Nobel Prize in literature, and the world's best cycling fans.",
   "slug": "drugs-and-coffee",
-  "they": "Colombia — drugs and coffee, right?"
+  "they": "Colombia — drugs and coffee, right?",
+  "they_es": "Colombia: drogas y café, ¿cierto?",
+  "funny_es": "Café, sí. También esmeraldas, orquídeas, Shakira, un Nobel de Literatura y la mejor hinchada ciclista del mundo.",
+  "firm_es": "Reducir a cincuenta millones de personas a dos exportaciones, una de ellas un crimen que nos victimizó, es exactamente el estereotipo que este sitio quiere retirar.",
+  "fact_es": "Gabriel García Márquez ganó el Nobel de Literatura; Colombia exporta flores, esmeraldas, música y software junto a su famoso café."
  },
  {
   "fact": "Colombian Spanish is famous for being clear and neutral, which is why so many Spanish courses and call centres use it.",
@@ -414,7 +511,11 @@ const REPLIES = [
   "fr": "Je parle colombien. Le mexicain est un autre accent du même espagnol.",
   "funny": "I speak Colombian. Mexican is a different accent of the same Spanish — like your English and an Australian's.",
   "slug": "speak-mexican",
-  "they": "Do you speak Mexican?"
+  "they": "Do you speak Mexican?",
+  "they_es": "¿Hablas mexicano?",
+  "funny_es": "Hablo colombiano. El mexicano es otro acento del mismo español, como tu inglés y el de un australiano.",
+  "firm_es": "El español se habla en más de veinte países, cada uno con su acento y su jerga. Solo Colombia tiene regiones que casi no suenan igual.",
+  "fact_es": "El español colombiano es famoso por claro y neutro; por eso tantos cursos y centros de llamadas lo usan."
  },
  {
   "fact": "Colombia recognises dozens of Indigenous peoples and large Afro-Colombian populations, especially on both coasts. Diversity is the national portrait.",
@@ -422,7 +523,11 @@ const REPLIES = [
   "fr": "On existe en toutes les couleurs. C'est une caractéristique, pas un défaut.",
   "funny": "We come in every colour. It's a feature, not a bug.",
   "slug": "dont-look-colombian",
-  "they": "You don't look Colombian."
+  "they": "You don't look Colombian.",
+  "they_es": "No pareces colombiano.",
+  "funny_es": "Venimos en todos los colores. Es una característica, no un defecto.",
+  "firm_es": "Colombia tiene comunidades afrocolombianas, indígenas, mestizas, blancas, árabes, judías y asiáticas. No hay un solo aspecto colombiano que cumplir.",
+  "fact_es": "Colombia reconoce decenas de pueblos indígenas y grandes poblaciones afrocolombianas, sobre todo en ambas costas. La diversidad es el retrato nacional."
  },
  {
   "fact": "Colombians run tech companies, research labs and universities across the Americas and Europe — in several languages.",
@@ -430,7 +535,11 @@ const REPLIES = [
   "fr": "Merci. Votre colombien progresse aussi — commencez par ¿qué más ?",
   "funny": "Thank you. Your Colombian is coming along too — start with ¿qué más?",
   "slug": "english-so-good",
-  "they": "Your English is so good!"
+  "they": "Your English is so good!",
+  "they_es": "¡Tu inglés es buenísimo!",
+  "funny_es": "Gracias. Tu colombiano también avanza: empieza con ¿qué más?",
+  "firm_es": "Millones de colombianos trabajan, estudian y crean empresas en inglés. La sorpresa dice más del estereotipo que de nosotros.",
+  "fact_es": "Los colombianos dirigen empresas de tecnología, laboratorios y universidades en las Américas y Europa, en varios idiomas."
  }
 ];
 const PEOPLE = [
@@ -440,7 +549,9 @@ const PEOPLE = [
   "from": "Aracataca, Magdalena",
   "icon": "📚",
   "name": "Gabriel García Márquez",
-  "why": "Nobel Prize in Literature, 1982. One Hundred Years of Solitude made a Colombian town, Macondo, part of world literature."
+  "why": "Nobel Prize in Literature, 1982. One Hundred Years of Solitude made a Colombian town, Macondo, part of world literature.",
+  "why_es": "Premio Nobel de Literatura, 1982. Cien años de soledad convirtió un pueblo colombiano, Macondo, en parte de la literatura mundial.",
+  "fact_es": "Empezó como periodista y nunca dejó de serlo: su reportería y su ficción se alimentaron toda la vida."
  },
  {
   "category": "Literature",
@@ -448,7 +559,9 @@ const PEOPLE = [
   "from": "Bogotá",
   "icon": "✒️",
   "name": "Laura Restrepo",
-  "why": "Novelist and journalist whose Delirium won the Alfaguara Prize; she writes Colombia's violence and tenderness without looking away."
+  "why": "Novelist and journalist whose Delirium won the Alfaguara Prize; she writes Colombia's violence and tenderness without looking away.",
+  "why_es": "Novelista y periodista; Delirio ganó el Premio Alfaguara. Escribe la violencia y la ternura de Colombia sin mirar para otro lado.",
+  "fact_es": "Trabajó en negociaciones de paz y derechos humanos antes de que la ficción la hiciera famosa afuera."
  },
  {
   "category": "Literature",
@@ -456,7 +569,9 @@ const PEOPLE = [
   "from": "Amalfi, Antioquia",
   "icon": "🌿",
   "name": "Piedad Bonnett",
-  "why": "One of the great living poets in Spanish; Lo que no tiene nombre turned personal grief into a book a whole country read."
+  "why": "One of the great living poets in Spanish; Lo que no tiene nombre turned personal grief into a book a whole country read.",
+  "why_es": "Una de las grandes poetas vivas en español; Lo que no tiene nombre convirtió un duelo personal en un libro que leyó todo un país.",
+  "fact_es": "Enseñó literatura por décadas: generaciones de escritores colombianos pasaron por su salón."
  },
  {
   "category": "Literature",
@@ -464,7 +579,9 @@ const PEOPLE = [
   "from": "Bogotá",
   "icon": "⛵",
   "name": "Álvaro Mutis",
-  "why": "Poet and novelist of Maqroll the lookout; Cervantes Prize winner whose sailor wandered ports on every continent."
+  "why": "Poet and novelist of Maqroll the lookout; Cervantes Prize winner whose sailor wandered ports on every continent.",
+  "why_es": "Poeta y novelista de Maqroll el Gaviero; Premio Cervantes, con un marinero que recorrió puertos de todos los continentes.",
+  "fact_es": "Fue el amigo literario más cercano de García Márquez: se leyeron los borradores por medio siglo."
  },
  {
   "category": "Music",
@@ -472,7 +589,9 @@ const PEOPLE = [
   "from": "Barranquilla, Atlántico",
   "icon": "🎤",
   "name": "Shakira",
-  "why": "From Barranquilla's carnival to Super Bowl halftime: one of the best-selling Latin artists of all time, in Spanish and English."
+  "why": "From Barranquilla's carnival to Super Bowl halftime: one of the best-selling Latin artists of all time, in Spanish and English.",
+  "why_es": "Del carnaval de Barranquilla al medio tiempo del Super Bowl: una de las artistas latinas más vendedoras de la historia, en español e inglés.",
+  "fact_es": "Su fundación construye escuelas para niños pobres en Colombia desde que ella misma era adolescente."
  },
  {
   "category": "Music",
@@ -480,7 +599,9 @@ const PEOPLE = [
   "from": "Mompox, Bolívar",
   "icon": "🥁",
   "name": "Totó la Momposina",
-  "why": "The voice of Afro-Colombian Caribbean music; she carried bullerengue and cumbia from river towns to the world's stages."
+  "why": "The voice of Afro-Colombian Caribbean music; she carried bullerengue and cumbia from river towns to the world's stages.",
+  "why_es": "La voz de la música afrocolombiana del Caribe; llevó el bullerengue y la cumbia de los pueblos del río a los escenarios del mundo.",
+  "fact_es": "Cantó en la ceremonia del Nobel de Gabriel García Márquez en Estocolmo, en 1982."
  },
  {
   "category": "Music",
@@ -488,7 +609,9 @@ const PEOPLE = [
   "from": "Santa Marta, Magdalena",
   "icon": "🎸",
   "name": "Carlos Vives",
-  "why": "He took vallenato — accordion music from the Caribbean coast — and fused it with rock, making Colombia dance to its own roots."
+  "why": "He took vallenato — accordion music from the Caribbean coast — and fused it with rock, making Colombia dance to its own roots.",
+  "why_es": "Tomó el vallenato, la música de acordeón de la Costa Caribe, y lo fusionó con rock, poniendo a Colombia a bailar con sus raíces.",
+  "fact_es": "Su proyecto La Tierra del Olvido trabaja por restaurar los ecosistemas y la cultura de la Sierra Nevada."
  },
  {
   "category": "Music",
@@ -496,7 +619,9 @@ const PEOPLE = [
   "from": "Medellín, Antioquia",
   "icon": "🌸",
   "name": "Karol G",
-  "why": "Reggaeton's Colombian queen; her stadium tours and Mañana Será Bonito made Medellín a capital of global pop."
+  "why": "Reggaeton's Colombian queen; her stadium tours and Mañana Será Bonito made Medellín a capital of global pop.",
+  "why_es": "La reina colombiana del reguetón; sus giras de estadios y Mañana Será Bonito hicieron de Medellín una capital del pop global.",
+  "fact_es": "Construyó su carrera desde la escena local de Medellín y financia becas para jóvenes en Colombia."
  },
  {
   "category": "Science & space",
@@ -504,7 +629,9 @@ const PEOPLE = [
   "from": "Cali, Valle del Cauca",
   "icon": "🚀",
   "name": "Diana Trujillo",
-  "why": "NASA aerospace engineer and flight director for the Mars Perseverance rover; she led the team behind its robotic arm."
+  "why": "NASA aerospace engineer and flight director for the Mars Perseverance rover; she led the team behind its robotic arm.",
+  "why_es": "Ingeniera aeroespacial de la NASA y directora de vuelo del rover Perseverance en Marte; lideró el equipo de su brazo robótico.",
+  "fact_es": "Llegó a EE. UU. a los 17, trabajó limpiando casas mientras estudiaba y presentó la primera transmisión en español de un aterrizaje planetario de la NASA."
  },
  {
   "category": "Science & space",
@@ -512,7 +639,9 @@ const PEOPLE = [
   "from": "Barranquilla, Atlántico",
   "icon": "☄️",
   "name": "Adriana Ocampo",
-  "why": "NASA planetary geologist whose research helped identify the Chicxulub crater — the asteroid impact linked to the dinosaurs' extinction."
+  "why": "NASA planetary geologist whose research helped identify the Chicxulub crater — the asteroid impact linked to the dinosaurs' extinction.",
+  "why_es": "Geóloga planetaria de la NASA; su investigación ayudó a identificar el cráter de Chicxulub, el impacto ligado a la extinción de los dinosaurios.",
+  "fact_es": "Ha liderado expediciones al cráter y trabajado en misiones como Juno y New Horizons."
  },
  {
   "category": "Science & space",
@@ -520,7 +649,9 @@ const PEOPLE = [
   "from": "Ataco, Tolima",
   "icon": "🔬",
   "name": "Manuel Elkin Patarroyo",
-  "why": "He created SPf66, the first chemically synthesised malaria vaccine candidate — then donated the patent to the World Health Organization."
+  "why": "He created SPf66, the first chemically synthesised malaria vaccine candidate — then donated the patent to the World Health Organization.",
+  "why_es": "Creó SPf66, la primera vacuna sintética candidata contra la malaria, y donó la patente a la Organización Mundial de la Salud.",
+  "fact_es": "Rechazó ofertas comerciales para que la vacuna siguiera barata para los países que más la necesitaban."
  },
  {
   "category": "Science & space",
@@ -528,7 +659,9 @@ const PEOPLE = [
   "from": "Bogotá",
   "icon": "🧠",
   "name": "Rodolfo Llinás",
-  "why": "Neuroscientist whose work on the brain's electrical rhythms reshaped how science understands consciousness and movement."
+  "why": "Neuroscientist whose work on the brain's electrical rhythms reshaped how science understands consciousness and movement.",
+  "why_es": "Neurocientífico cuyo trabajo sobre los ritmos eléctricos del cerebro transformó cómo la ciencia entiende la conciencia y el movimiento.",
+  "fact_es": "Su investigación ayudó a explicar cómo el cerebro genera su propia actividad, no solo reacciona al mundo."
  },
  {
   "category": "Sport",
@@ -536,7 +669,9 @@ const PEOPLE = [
   "from": "Medellín, Antioquia",
   "icon": "🚲",
   "name": "Mariana Pajón",
-  "why": "BMX Olympic champion in London 2012 and Rio 2016 — Colombia's most decorated Olympian."
+  "why": "BMX Olympic champion in London 2012 and Rio 2016 — Colombia's most decorated Olympian.",
+  "why_es": "Campeona olímpica de BMX en Londres 2012 y Río 2016: la deportista olímpica más laureada de Colombia.",
+  "fact_es": "Ganó su primer título mundial de niña y construyó una pista de BMX en Medellín para la siguiente generación."
  },
  {
   "category": "Sport",
@@ -544,7 +679,9 @@ const PEOPLE = [
   "from": "Apartadó, Antioquia",
   "icon": "🏅",
   "name": "Caterine Ibargüen",
-  "why": "Olympic triple-jump champion, Rio 2016, after silver in London; for years the most consistent jumper on Earth."
+  "why": "Olympic triple-jump champion, Rio 2016, after silver in London; for years the most consistent jumper on Earth.",
+  "why_es": "Campeona olímpica de salto triple, Río 2016, tras la plata en Londres; por años la saltadora más consistente del planeta.",
+  "fact_es": "Empezó en salto alto y heptatlón en Urabá, una región que el mundo solo conocía por titulares de conflicto."
  },
  {
   "category": "Sport",
@@ -552,7 +689,9 @@ const PEOPLE = [
   "from": "Zipaquirá, Cundinamarca",
   "icon": "🚴",
   "name": "Egan Bernal",
-  "why": "First Colombian and first Latin American to win the Tour de France, in 2019 at 22, then the Giro d'Italia in 2021."
+  "why": "First Colombian and first Latin American to win the Tour de France, in 2019 at 22, then the Giro d'Italia in 2021.",
+  "why_es": "Primer colombiano y primer latinoamericano en ganar el Tour de Francia, en 2019 a los 22, y luego el Giro de Italia en 2021.",
+  "fact_es": "Tras un accidente que le fracturó la columna y el fémur en 2022, volvió al ciclismo profesional."
  },
  {
   "category": "Sport",
@@ -560,7 +699,9 @@ const PEOPLE = [
   "from": "Candelaria, Valle del Cauca",
   "icon": "⚽",
   "name": "Linda Caicedo",
-  "why": "Footballer who lit up the 2023 Women's World Cup as a teenager and signed for Real Madrid; Colombia's new sporting icon."
+  "why": "Footballer who lit up the 2023 Women's World Cup as a teenager and signed for Real Madrid; Colombia's new sporting icon.",
+  "why_es": "Futbolista que deslumbró en el Mundial Femenino 2023 siendo adolescente y fichó por el Real Madrid; el nuevo ícono deportivo de Colombia.",
+  "fact_es": "Superó un cáncer de ovario a los 15 y volvió al fútbol profesional en pocos meses."
  },
  {
   "category": "Art & film",
@@ -568,7 +709,9 @@ const PEOPLE = [
   "from": "Medellín, Antioquia",
   "icon": "🎨",
   "name": "Fernando Botero",
-  "why": "Painter and sculptor of the famous voluminous figures; his work stands in plazas from Paris to New York."
+  "why": "Painter and sculptor of the famous voluminous figures; his work stands in plazas from Paris to New York.",
+  "why_es": "Pintor y escultor de las famosas figuras voluminosas; su obra está en plazas de París a Nueva York.",
+  "fact_es": "Donó cientos de obras a museos de Bogotá y Medellín, incluida su colección de maestros mundiales."
  },
  {
   "category": "Art & film",
@@ -576,7 +719,9 @@ const PEOPLE = [
   "from": "Bogotá",
   "icon": "🕊️",
   "name": "Doris Salcedo",
-  "why": "Sculptor whose installations about Colombia's victims fill Tate Modern's Turbine Hall and the world's great museums."
+  "why": "Sculptor whose installations about Colombia's victims fill Tate Modern's Turbine Hall and the world's great museums.",
+  "why_es": "Escultora cuyas instalaciones sobre las víctimas de Colombia llenan la Sala de Turbinas de la Tate y los grandes museos del mundo.",
+  "fact_es": "Su Shibboleth, una grieta a lo largo del piso de la Tate, fue una de las obras más discutidas de su década."
  },
  {
   "category": "Art & film",
@@ -584,7 +729,9 @@ const PEOPLE = [
   "from": "Río de Oro, Cesar",
   "icon": "🎬",
   "name": "Ciro Guerra",
-  "why": "Director of Embrace of the Serpent, Colombia's first Oscar-nominated film, shot in the Amazon in Indigenous languages."
+  "why": "Director of Embrace of the Serpent, Colombia's first Oscar-nominated film, shot in the Amazon in Indigenous languages.",
+  "why_es": "Director de El abrazo de la serpiente, la primera película colombiana nominada al Óscar, filmada en la Amazonía en lenguas indígenas.",
+  "fact_es": "Filmó en blanco y negro con comunidades amazónicas como colaboradoras, no como telón de fondo."
  },
  {
   "category": "Art & film",
@@ -592,7 +739,9 @@ const PEOPLE = [
   "from": "Bogotá",
   "icon": "🌟",
   "name": "Catalina Sandino Moreno",
-  "why": "Oscar-nominated for Maria Full of Grace, her first film; she carried a Colombian story to the world's screens with dignity."
+  "why": "Oscar-nominated for Maria Full of Grace, her first film; she carried a Colombian story to the world's screens with dignity.",
+  "why_es": "Nominada al Óscar por María, llena eres de gracia, su primera película; llevó una historia colombiana a las pantallas del mundo con dignidad.",
+  "fact_es": "Estudiaba publicidad en Bogotá cuando la eligieron; la nominación llegó antes de cumplir 24."
  },
  {
   "category": "Business & tech",
@@ -600,7 +749,9 @@ const PEOPLE = [
   "from": "Medellín, Antioquia",
   "icon": "🏦",
   "name": "David Vélez",
-  "why": "Founder of Nubank, the digital bank that grew from São Paulo into one of the largest financial platforms in Latin America."
+  "why": "Founder of Nubank, the digital bank that grew from São Paulo into one of the largest financial platforms in Latin America.",
+  "why_es": "Fundador de Nubank, el banco digital que creció desde São Paulo hasta ser una de las plataformas financieras más grandes de América Latina.",
+  "fact_es": "Creó Nubank tras sufrir la burocracia bancaria, e hizo de la transparencia una función del producto."
  },
  {
   "category": "Business & tech",
@@ -608,7 +759,9 @@ const PEOPLE = [
   "from": "Bogotá",
   "icon": "🛵",
   "name": "Simón Borrero",
-  "why": "Co-founder of Rappi, Colombia's first unicorn, the delivery platform that spread across Latin America from Bogotá."
+  "why": "Co-founder of Rappi, Colombia's first unicorn, the delivery platform that spread across Latin America from Bogotá.",
+  "why_es": "Cofundador de Rappi, el primer unicornio colombiano, la plataforma de domicilios que se expandió por América Latina desde Bogotá.",
+  "fact_es": "Rappi empezó en 2015 con los fundadores haciendo domicilios ellos mismos para conocer las calles."
  },
  {
   "category": "Business & tech",
@@ -616,7 +769,9 @@ const PEOPLE = [
   "from": "Bogotá",
   "icon": "😀",
   "name": "Ángela Guzmán",
-  "why": "Designer who, as an Apple intern, co-designed the original iPhone emoji set — the faces the whole world now types with."
+  "why": "Designer who, as an Apple intern, co-designed the original iPhone emoji set — the faces the whole world now types with.",
+  "why_es": "Diseñadora que, como pasante en Apple, codiseñó el primer set de emojis del iPhone: las caras con las que hoy escribe el mundo.",
+  "fact_es": "Su trabajo en emojis empezó en 2008, cuando el set tenía que caber en un teléfono y seguir sintiéndose humano."
  },
  {
   "category": "Business & tech",
@@ -624,7 +779,9 @@ const PEOPLE = [
   "from": "Capitanejo, Santander",
   "icon": "👜",
   "name": "Mario Hernández",
-  "why": "Built a Colombian leather-goods house into an international luxury brand, made by Colombian artisans."
+  "why": "Built a Colombian leather-goods house into an international luxury brand, made by Colombian artisans.",
+  "why_es": "Construyó una casa colombiana de marroquinería hasta convertirla en marca de lujo internacional, hecha por artesanos colombianos.",
+  "fact_es": "Empezó como mensajero en Bogotá y aprendió el oficio desde el taller."
  },
  {
   "category": "Courage & society",
@@ -632,7 +789,9 @@ const PEOPLE = [
   "from": "Bogotá",
   "icon": "🗞️",
   "name": "Guillermo Cano",
-  "why": "Editor of El Espectador who denounced the cartels in print and was assassinated for it in 1986. Colombia's press-freedom symbol."
+  "why": "Editor of El Espectador who denounced the cartels in print and was assassinated for it in 1986. Colombia's press-freedom symbol.",
+  "why_es": "Director de El Espectador que denunció a los carteles en prensa y fue asesinado por ello en 1986. Símbolo colombiano de la libertad de prensa.",
+  "fact_es": "El Premio Mundial de Libertad de Prensa de la UNESCO lleva su nombre."
  },
  {
   "category": "Courage & society",
@@ -640,7 +799,9 @@ const PEOPLE = [
   "from": "Bogotá",
   "icon": "🎭",
   "name": "Jaime Garzón",
-  "why": "Humorist and journalist who mocked the powerful — politicians, guerrillas, paramilitaries — and was assassinated in 1999. Still quoted daily."
+  "why": "Humorist and journalist who mocked the powerful — politicians, guerrillas, paramilitaries — and was assassinated in 1999. Still quoted daily.",
+  "why_es": "Humorista y periodista que se burló de los poderosos —políticos, guerrilla, paramilitares— y fue asesinado en 1999. Todavía se le cita a diario.",
+  "fact_es": "Sus personajes enseñaron a una generación que la risa podía ser una forma de valor cívico."
  },
  {
   "category": "Courage & society",
@@ -648,7 +809,9 @@ const PEOPLE = [
   "from": "Suárez, Cauca",
   "icon": "✊",
   "name": "Francia Márquez",
-  "why": "Afro-Colombian environmental leader who won the Goldman Environmental Prize and became Colombia's first Black vice president."
+  "why": "Afro-Colombian environmental leader who won the Goldman Environmental Prize and became Colombia's first Black vice president.",
+  "why_es": "Líder ambiental afrocolombiana, Premio Goldman de Medio Ambiente y primera vicepresidenta negra de Colombia.",
+  "fact_es": "Empezó su activismo adolescente, defendiendo el río de su comunidad de la minería ilegal."
  },
  {
   "category": "Courage & society",
@@ -656,7 +819,9 @@ const PEOPLE = [
   "from": "Bogotá",
   "icon": "🎙️",
   "name": "Diana Uribe",
-  "why": "Historian and broadcaster who has explained world history to Colombians for decades — radio, books and podcasts as public education."
+  "why": "Historian and broadcaster who has explained world history to Colombians for decades — radio, books and podcasts as public education.",
+  "why_es": "Historiadora y comunicadora que ha explicado la historia mundial a los colombianos por décadas: radio, libros y pódcast como educación pública.",
+  "fact_es": "Sus pódcast de historia son un hábito nacional: buses, cocinas y oficinas de Colombia escuchan juntos."
  }
 ];
 const FACTS = [
@@ -666,7 +831,9 @@ const FACTS = [
   "icon": "❤️",
   "source": "https://www.reddesaludhispana.com/en/three-colombian-inventions-that-changed-hospitals/",
   "sourceLabel": "Three Colombian inventions that changed hospitals",
-  "title": "The pacemaker on a cart"
+  "title": "The pacemaker on a cart",
+  "title_es": "El marcapasos en un carrito",
+  "fact_es": "En 1958, el ingeniero Jorge Reynolds Pombo y el cirujano Alberto Vejarano construyeron en Bogotá un marcapasos externo: 45 kilos, batería de carro, electrodos cosidos directamente al corazón. Fue el primero de América Latina, el mismo año en que nació el marcapasos moderno."
  },
  {
   "category": "Inventions & medicine",
@@ -674,7 +841,9 @@ const FACTS = [
   "icon": "🧠",
   "source": "https://www.reddesaludhispana.com/en/three-colombian-inventions-that-changed-hospitals/",
   "sourceLabel": "Three Colombian inventions that changed hospitals",
-  "title": "The valve that drains the brain"
+  "title": "The valve that drains the brain",
+  "title_es": "La válvula que drena el cerebro",
+  "fact_es": "El neurocirujano Salomón Hakim descubrió que parte de la 'demencia' es en realidad líquido presionando el cerebro —hidrocefalia de presión normal— e inventó la válvula de Hakim para drenarlo. Una causa reversible de deterioro, encontrada en Colombia."
  },
  {
   "category": "Inventions & medicine",
@@ -682,7 +851,9 @@ const FACTS = [
   "icon": "🏥",
   "source": "https://www.reddesaludhispana.com/en/three-colombian-inventions-that-changed-hospitals/",
   "sourceLabel": "Three Colombian inventions that changed hospitals",
-  "title": "The Bogotá Bag"
+  "title": "The Bogotá Bag",
+  "title_es": "La Bolsa de Bogotá",
+  "fact_es": "En 1984 el cirujano Oswaldo Borráez improvisó una forma de cerrar heridas abdominales graves con una bolsa de suero esterilizada cosida a la piel. La 'Bolsa de Bogotá' se volvió técnica estándar y barata en hospitales del mundo."
  },
  {
   "category": "Inventions & medicine",
@@ -690,7 +861,9 @@ const FACTS = [
   "icon": "👁️",
   "source": "https://en.wikipedia.org/wiki/Microkeratome",
   "sourceLabel": "Microkeratome — history",
-  "title": "LASIK has Bogotá roots"
+  "title": "LASIK has Bogotá roots",
+  "title_es": "El LASIK tiene raíces bogotanas",
+  "fact_es": "José Ignacio Barraquer hizo su obra en Bogotá e inventó la queratomileusis y el microqueratomo: la técnica del colgajo corneal que, combinada con el láser excímer, se convirtió en LASIK. Se le llama el padre de la cirugía refractiva."
  },
  {
   "category": "Inventions & medicine",
@@ -698,7 +871,9 @@ const FACTS = [
   "icon": "💉",
   "source": "https://www.wipo.int/web/wipo-magazine/articles/scientists-with-vision-dr-manuel-elkin-patarroyo-34928",
   "sourceLabel": "WIPO — Scientists with Vision",
-  "title": "A vaccine, given away"
+  "title": "A vaccine, given away",
+  "title_es": "Una vacuna, regalada",
+  "fact_es": "Manuel Elkin Patarroyo creó SPf66, la primera vacuna sintética candidata contra la malaria, y donó su patente a la Organización Mundial de la Salud para que siguiera barata para los países pobres."
  },
  {
   "category": "Firsts",
@@ -706,7 +881,9 @@ const FACTS = [
   "icon": "✈️",
   "source": "https://en.wikipedia.org/wiki/SCADTA",
   "sourceLabel": "SCADTA — history",
-  "title": "The world's second airline"
+  "title": "The world's second airline",
+  "title_es": "La segunda aerolínea del mundo",
+  "fact_es": "SCADTA se fundó en Barranquilla el 5 de diciembre de 1919: la primera aerolínea de las Américas y la segunda del mundo, después de KLM. Sus hidroaviones amerizaban en el río Magdalena porque casi no había pistas. Hoy vuela como Avianca."
  },
  {
   "category": "Firsts",
@@ -714,7 +891,9 @@ const FACTS = [
   "icon": "🚡",
   "source": "https://nextcity.org/urbanist-news/medellins-metrocable-from-danger-capital-to-urban-mobility-splendor",
   "sourceLabel": "Next City — Medellín's Metrocable",
-  "title": "Cable cars as mass transit"
+  "title": "Cable cars as mass transit",
+  "title_es": "Cable aéreo como transporte masivo",
+  "fact_es": "El Metrocable de Medellín (2004) fue el primer sistema urbano de cable aéreo del mundo construido para transporte público masivo, no turismo. Redujo un viaje de dos horas desde las comunas de ladera a unos treinta minutos, con el mismo tiquete del metro."
  },
  {
   "category": "Firsts",
@@ -722,7 +901,9 @@ const FACTS = [
   "icon": "🫀",
   "source": "http://scielo.org.co/scielo.php?script=sci_arttext&pid=S0120-56332023000400180",
   "sourceLabel": "Heart transplantation timeline, Colombia",
-  "title": "A new heart in the darkest year"
+  "title": "A new heart in the darkest year",
+  "title_es": "Un corazón nuevo en el año más oscuro",
+  "fact_es": "El 1 de diciembre de 1985, semanas después de la toma del Palacio de Justicia y la tragedia de Armero, Medellín realizó el primer trasplante de corazón de Colombia, el tercero de América Latina. El corazón nuevo latió solo antes del mediodía."
  },
  {
   "category": "Firsts",
@@ -730,7 +911,9 @@ const FACTS = [
   "icon": "🚴",
   "source": "",
   "sourceLabel": "",
-  "title": "Sundays without cars, since 1974"
+  "title": "Sundays without cars, since 1974",
+  "title_es": "Domingos sin carros, desde 1974",
+  "fact_es": "La Ciclovía de Bogotá cierra grandes avenidas a los carros cada domingo desde 1974, entregando más de 100 km de calles a ciclistas y corredores. Ciudades de todos los continentes la han copiado."
  },
  {
   "category": "Nature records",
@@ -738,7 +921,9 @@ const FACTS = [
   "icon": "🌊",
   "source": "https://achamaisaaconline.com/blog/colombia-world-records/",
   "sourceLabel": "Colombia's world records",
-  "title": "Two oceans, one country"
+  "title": "Two oceans, one country",
+  "title_es": "Dos océanos, un país",
+  "fact_es": "Colombia es el único país de Suramérica con costas en el océano Pacífico y en el mar Caribe, además de los Andes, la Amazonía y los Llanos en el medio."
  },
  {
   "category": "Nature records",
@@ -746,7 +931,9 @@ const FACTS = [
   "icon": "🦜",
   "source": "https://achamaisaaconline.com/blog/colombia-world-records/",
   "sourceLabel": "Colombia's world records",
-  "title": "More birds than anywhere"
+  "title": "More birds than anywhere",
+  "title_es": "Más aves que en ninguna parte",
+  "fact_es": "Colombia tiene más especies de aves que cualquier país de la Tierra —unas 1.950, cerca de la quinta parte del total mundial— y lidera también en orquídeas, con más de 4.000 especies."
  },
  {
   "category": "Nature records",
@@ -754,7 +941,9 @@ const FACTS = [
   "icon": "🌴",
   "source": "https://achamaisaaconline.com/blog/colombia-world-records/",
   "sourceLabel": "Colombia's world records",
-  "title": "The tallest palm on Earth"
+  "title": "The tallest palm on Earth",
+  "title_es": "La palma más alta de la Tierra",
+  "fact_es": "La palma de cera del Quindío, árbol nacional de Colombia, crece hasta 60 metros —un edificio de 20 pisos— en los bosques de niebla del valle del Cocora."
  },
  {
   "category": "Nature records",
@@ -762,7 +951,9 @@ const FACTS = [
   "icon": "🏔️",
   "source": "https://achamaisaaconline.com/blog/colombia-world-records/",
   "sourceLabel": "Colombia's world records",
-  "title": "Beach to snow in 42 km"
+  "title": "Beach to snow in 42 km",
+  "title_es": "De la playa a la nieve en 42 km",
+  "fact_es": "La Sierra Nevada de Santa Marta es la cadena montañosa costera más alta del mundo: picos nevados de unos 5.700 m que se levantan casi desde las playas del Caribe."
  },
  {
   "category": "Nature records",
@@ -770,7 +961,9 @@ const FACTS = [
   "icon": "🌈",
   "source": "",
   "sourceLabel": "",
-  "title": "The river of five colours"
+  "title": "The river of five colours",
+  "title_es": "El río de los cinco colores",
+  "fact_es": "Caño Cristales, en el Meta, se tiñe de rojo, amarillo, verde, azul y negro en temporada, gracias a una planta acuática que florece en su agua clara. Los colombianos lo llaman el arcoíris líquido."
  },
  {
   "category": "Culture & places",
@@ -778,7 +971,9 @@ const FACTS = [
   "icon": "🛖",
   "source": "",
   "sourceLabel": "",
-  "title": "Older than Machu Picchu"
+  "title": "Older than Machu Picchu",
+  "title_es": "Más antigua que Machu Picchu",
+  "fact_es": "Ciudad Perdida, en la Sierra Nevada, se construyó hacia el año 800 d. C., siglos antes que Machu Picchu. Se llega a pie, por la selva, con guías indígenas cuyos ancestros la construyeron."
  },
  {
   "category": "Culture & places",
@@ -786,7 +981,9 @@ const FACTS = [
   "icon": "⛪",
   "source": "",
   "sourceLabel": "",
-  "title": "A cathedral inside a salt mine"
+  "title": "A cathedral inside a salt mine",
+  "title_es": "Una catedral dentro de una mina de sal",
+  "fact_es": "La Catedral de Sal de Zipaquirá es una iglesia en funcionamiento tallada a 180 metros bajo tierra, dentro de una mina de sal, con una nave más alta que muchas catedrales de superficie."
  },
  {
   "category": "Culture & places",
@@ -794,7 +991,9 @@ const FACTS = [
   "icon": "💥",
   "source": "",
   "sourceLabel": "",
-  "title": "The national sport explodes"
+  "title": "The national sport explodes",
+  "title_es": "El deporte nacional explota",
+  "fact_es": "El tejo, deporte nacional de Colombia, consiste en lanzar un disco de acero contra blancos con pólvora. Anotar hace bang. La cerveza es tradicional; la puntería mejora solo hasta cierto punto."
  },
  {
   "category": "Culture & places",
@@ -802,6 +1001,8 @@ const FACTS = [
   "icon": "🌡️",
   "source": "",
   "sourceLabel": "",
-  "title": "Altitude is the weather"
+  "title": "Altitude is the weather",
+  "title_es": "La altura es el clima",
+  "fact_es": "Cerca del ecuador, Colombia no tiene estaciones: tiene pisos. Bogotá está a 2.640 m con clima de suéter todo el año, mientras la Costa Caribe es caliente cada día. Los colombianos eligen su clima eligiendo su altura."
  }
 ];

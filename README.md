@@ -8,7 +8,10 @@ tells the rest: the country as Colombians live it, region by region, phrase by
 phrase — and corrects the screen's version, with receipts.
 
 A 3Metas side project. Static site, no framework, no build step for the page
-itself.
+itself. Fully bilingual EN/ES (🌐 toggle in the header, choice remembered):
+English is the front door because many readers will be English speakers,
+Spanish is home. Every content entry carries its Spanish fields (`*_es`)
+next to the English in the same JSON file.
 
 ## Sections
 
@@ -76,6 +79,5 @@ itself.
 - A real sticker-pack app/import flow, so the pack installs in one tap
   instead of file by file.
 - More corrections, and a "Colombia on screen, done right" shelf.
-- Spanish and French versions of the site itself; English is the front door
-  because the audience being corrected mostly speaks it.
+- French version of the site itself (EN/ES shipped Dec 23, 2026).
 - Domain and hosting: not decided yet. Repo is private until launch.

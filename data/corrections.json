@@ -1,1 +1,77 @@
-[{"kind":"TV series · Netflix, 2015","score":4,"shows":"Medellín as a cartel kingdom, Colombians as criminals, corrupt police, or decoration — and Escobar as a folk hero with good one-liners.","slug":"narcos","source":"https://theculturetrip.com/south-america/colombia/articles/9-things-colombians-hate-about-narcos","sourceLabel":"9 things Colombians hate about Narcos — Culture Trip","title":"Narcos","true":"Colombia lived that era and then rebuilt: Medellín became a city known for libraries, cable cars and innovation prizes. The victims, journalists and judges who stood up to the cartels are the story the series leaves out.","verdict":"Trash-o-meter: high","wrong":"Escobar is played by a Brazilian actor whose accent never lands in paisa Spanish; his wife is played with a Mexican accent. Real people are merged, invented, or killed on screen who lived. The everyday Colombians who paid for that violence barely exist in the story."},{"kind":"Film · 2005","score":3,"shows":"Bogotá as a small, burning, underdeveloped village seen from a helicopter.","slug":"mr-and-mrs-smith","source":"https://www.joblo.com/what-happened-to-mr-mrs-smith/amp/","sourceLabel":"The recycled Bogotá shot — JoBlo","title":"Mr. & Mrs. Smith","true":"Bogotá is a high-altitude Andean capital of millions, with towers, universities, book fairs and one of the world's great cycling Sundays. It has never looked like that shot.","verdict":"Trash-o-meter: geography edition","wrong":"The shot was recycled stock footage from Clear and Present Danger — which itself was filmed in rural Mexico standing in for Colombia. CGI added the burning buildings. The Colombian government publicly objected."},{"kind":"Film · 1994","score":3,"shows":"Bogotá's historic centre and a cartel hacienda, presented as Colombia.","slug":"clear-and-present-danger","source":"https://theculturetrip.com/south-america/colombia/articles/10-films-and-tv-shows-you-really-should-never-watch-before-visiting-colombia","sourceLabel":"Films not to watch before visiting Colombia — Culture Trip","title":"Clear and Present Danger","true":"Filming elsewhere is sometimes necessary. Calling the result Bogotá, with another country's streets, accents and politics, is how a whole country becomes a backdrop.","verdict":"Trash-o-meter: Mexico in a poncho","wrong":"It was filmed in Mexico: Mexico City stood in for Bogotá, a colonial hacienda near Cuernavaca played the cartel estate, and Mexican political billboards are visible in the background. Even the Pentagon objected to the script's very negative portrayal of Colombia."},{"kind":"TV series · ABC, 2009–2020","score":2,"shows":"Gloria, the Colombian wife: loud, fiery, hypersexualised, with an accent played for laughs and a violent past as a punchline.","slug":"modern-family","source":"https://www.fodors.com/news/photos/emily-in-paris-isnt-the-only-one-here-are-5-other-shows-that-have-perpetuated-stereotypes","sourceLabel":"Gloria and the stereotype debate — Fodor's","title":"Modern Family — Gloria","true":"Fairness matters: Sofía Vergara, from Barranquilla, built Gloria from her mother and aunt and has defended her as real. The correction is not Gloria — it is a television landscape where she was almost the only Colombian in the room.","verdict":"Trash-o-meter: complicated","wrong":"The spicy-Latina trope does real work: for a decade, millions met Colombia first as a temperament and a body. Critics have called the character a stereotype with good timing."},{"kind":"Film · Disney, 2021","score":0,"shows":"A magical Colombian family in a mountain town, with arepas, wax palms, vallenato rhythms and a grandmother holding the house together.","slug":"encanto","source":"","sourceLabel":"","title":"Encanto","true":"This is the proof of concept: Colombia on screen can be warm, specific and joyful, and the world will sing along. More of this, please.","verdict":"Got it right","wrong":"Very little. It is a fairy tale, not a documentary, and no single town contains all of Colombia — but the details were researched with Colombian consultants instead of invented from a cartel script."}]
+[
+ {
+  "kind": "TV series · Netflix, 2015",
+  "score": 4,
+  "shows": "Medellín as a cartel kingdom, Colombians as criminals, corrupt police, or decoration — and Escobar as a folk hero with good one-liners.",
+  "slug": "narcos",
+  "source": "https://theculturetrip.com/south-america/colombia/articles/9-things-colombians-hate-about-narcos",
+  "sourceLabel": "9 things Colombians hate about Narcos — Culture Trip",
+  "title": "Narcos",
+  "true": "Colombia lived that era and then rebuilt: Medellín became a city known for libraries, cable cars and innovation prizes. The victims, journalists and judges who stood up to the cartels are the story the series leaves out.",
+  "verdict": "Trash-o-meter: high",
+  "wrong": "Escobar is played by a Brazilian actor whose accent never lands in paisa Spanish; his wife is played with a Mexican accent. Real people are merged, invented, or killed on screen who lived. The everyday Colombians who paid for that violence barely exist in the story.",
+  "shows_es": "Medellín como reino del cartel, los colombianos como criminales, policías corruptos o decoración, y Escobar como héroe popular con buenas frases.",
+  "wrong_es": "Escobar lo interpreta un actor brasileño cuyo acento nunca aterriza en el paisa; su esposa habla con acento mexicano. Personas reales se fusionan, se inventan o mueren en pantalla habiendo vivido. Los colombianos comunes que pagaron esa violencia casi no existen en la historia.",
+  "true_es": "Colombia vivió esa época y se reconstruyó: Medellín se conoce hoy por bibliotecas, metrocables y premios de innovación. Las víctimas, periodistas y jueces que enfrentaron a los carteles son la historia que la serie omite."
+ },
+ {
+  "kind": "Film · 2005",
+  "score": 3,
+  "shows": "Bogotá as a small, burning, underdeveloped village seen from a helicopter.",
+  "slug": "mr-and-mrs-smith",
+  "source": "https://www.joblo.com/what-happened-to-mr-mrs-smith/amp/",
+  "sourceLabel": "The recycled Bogotá shot — JoBlo",
+  "title": "Mr. & Mrs. Smith",
+  "true": "Bogotá is a high-altitude Andean capital of millions, with towers, universities, book fairs and one of the world's great cycling Sundays. It has never looked like that shot.",
+  "verdict": "Trash-o-meter: geography edition",
+  "wrong": "The shot was recycled stock footage from Clear and Present Danger — which itself was filmed in rural Mexico standing in for Colombia. CGI added the burning buildings. The Colombian government publicly objected.",
+  "shows_es": "Bogotá como un pueblo pequeño, en llamas y subdesarrollado, visto desde un helicóptero.",
+  "wrong_es": "La toma era material reciclado de Peligro inminente, filmada en el México rural haciendo de Colombia. El CGI añadió los edificios en llamas. El gobierno colombiano protestó públicamente.",
+  "true_es": "Bogotá es una capital andina de millones de personas, con torres, universidades, ferias del libro y una de las ciclovías dominicales más grandes del mundo. Nunca se ha visto como esa toma."
+ },
+ {
+  "kind": "Film · 1994",
+  "score": 3,
+  "shows": "Bogotá's historic centre and a cartel hacienda, presented as Colombia.",
+  "slug": "clear-and-present-danger",
+  "source": "https://theculturetrip.com/south-america/colombia/articles/10-films-and-tv-shows-you-really-should-never-watch-before-visiting-colombia",
+  "sourceLabel": "Films not to watch before visiting Colombia — Culture Trip",
+  "title": "Clear and Present Danger",
+  "true": "Filming elsewhere is sometimes necessary. Calling the result Bogotá, with another country's streets, accents and politics, is how a whole country becomes a backdrop.",
+  "verdict": "Trash-o-meter: Mexico in a poncho",
+  "wrong": "It was filmed in Mexico: Mexico City stood in for Bogotá, a colonial hacienda near Cuernavaca played the cartel estate, and Mexican political billboards are visible in the background. Even the Pentagon objected to the script's very negative portrayal of Colombia.",
+  "shows_es": "El centro histórico de Bogotá y una hacienda de cartel, presentados como Colombia.",
+  "wrong_es": "Se filmó en México: Ciudad de México hizo de Bogotá, una hacienda colonial cerca de Cuernavaca fue la sede del cartel y se ven vallas políticas mexicanas al fondo. Hasta el Pentágono objetó el retrato tan negativo de Colombia en el guion.",
+  "true_es": "Filmar en otro lugar a veces es necesario. Llamar Bogotá al resultado, con calles, acentos y política de otro país, es como un país entero se vuelve telón de fondo."
+ },
+ {
+  "kind": "TV series · ABC, 2009–2020",
+  "score": 2,
+  "shows": "Gloria, the Colombian wife: loud, fiery, hypersexualised, with an accent played for laughs and a violent past as a punchline.",
+  "slug": "modern-family",
+  "source": "https://www.fodors.com/news/photos/emily-in-paris-isnt-the-only-one-here-are-5-other-shows-that-have-perpetuated-stereotypes",
+  "sourceLabel": "Gloria and the stereotype debate — Fodor's",
+  "title": "Modern Family — Gloria",
+  "true": "Fairness matters: Sofía Vergara, from Barranquilla, built Gloria from her mother and aunt and has defended her as real. The correction is not Gloria — it is a television landscape where she was almost the only Colombian in the room.",
+  "verdict": "Trash-o-meter: complicated",
+  "wrong": "The spicy-Latina trope does real work: for a decade, millions met Colombia first as a temperament and a body. Critics have called the character a stereotype with good timing.",
+  "shows_es": "Gloria, la esposa colombiana: ruidosa, temperamental, hipersexualizada, con un acento usado para la risa y un pasado violento como chiste.",
+  "wrong_es": "El tropo de la latina 'picante' hace daño real: por una década, millones conocieron Colombia primero como un temperamento y un cuerpo. La crítica la ha llamado un estereotipo con buen timing.",
+  "true_es": "Justicia: Sofía Vergara, de Barranquilla, construyó a Gloria desde su mamá y su tía y la ha defendido como real. La corrección no es Gloria: es una televisión donde ella era casi la única colombiana en la sala."
+ },
+ {
+  "kind": "Film · Disney, 2021",
+  "score": 0,
+  "shows": "A magical Colombian family in a mountain town, with arepas, wax palms, vallenato rhythms and a grandmother holding the house together.",
+  "slug": "encanto",
+  "source": "",
+  "sourceLabel": "",
+  "title": "Encanto",
+  "true": "This is the proof of concept: Colombia on screen can be warm, specific and joyful, and the world will sing along. More of this, please.",
+  "verdict": "Got it right",
+  "wrong": "Very little. It is a fairy tale, not a documentary, and no single town contains all of Colombia — but the details were researched with Colombian consultants instead of invented from a cartel script.",
+  "shows_es": "Una familia colombiana mágica en un pueblo de montaña, con arepas, palmas de cera, ritmos de vallenato y una abuela sosteniendo la casa.",
+  "wrong_es": "Muy poco. Es un cuento de hadas, no un documental, y ningún pueblo contiene a toda Colombia, pero los detalles se investigaron con consultores colombianos en vez de inventarse desde un guion de carteles.",
+  "true_es": "Esta es la prueba: Colombia en pantalla puede ser cálida, específica y alegre, y el mundo cantará con ella. Más de esto, por favor."
+ }
+]
