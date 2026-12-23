@@ -1,0 +1,73 @@
+# Colombia4real
+
+**Main goal: promote a real view of Colombia in the world, countering the bad
+influence of the narco series, miniseries and movies.**
+
+For forty years, screens abroad have told one Colombian story. Colombia4real
+tells the rest: the country as Colombians live it, region by region, phrase by
+phrase — and corrects the screen's version, with receipts.
+
+A 3Metas side project. Static site, no framework, no build step for the page
+itself.
+
+## Sections
+
+1. **Frases por región** — Colombian sayings grouped by region (Nacional,
+   Paisa, Bogotá, Costa Caribe, Valle del Cauca, Santander, Llanos, …). Some
+   are very local; that is the point. Each phrase has:
+   - a short animation showing the moment you would say it,
+   - the literal meaning, when it is used, and an example,
+   - the closest English expression and the closest French expression
+     (twins, not literal translations),
+   - a register note (who it is safe to say it to),
+   - a sticker for WhatsApp (512×512 WebP) and iMessage (618×618 PNG).
+2. **Stickers** — the whole pack as a zip, plus per-phrase downloads.
+3. **That's not Colombia** — correcting movies and TV series that talk trash
+   about Colombia: what they show, what's wrong, what's true, and a source.
+   Includes a "got it right" slot, because the counterexample matters.
+4. **Say it back** — quick turnarounds for ignorant or racist comments about
+   Colombia ("Are you Pablo Escobar's cousin?", "Do you live in trees?",
+   "Do you guys have buildings?"). Each card: what they say, a funny reply, a
+   firmer reply for when it should land, the real fact, and the French version
+   of the funny reply.
+
+## Editorial rules
+
+- No narco glorification, no Escobar merch energy. Victims and everyday
+  Colombians first.
+- Every correction carries a source link ("receipt"). No receipt, no entry.
+- Fairness: if the Colombian involved defends the work (e.g. Sofía Vergara
+  and Gloria), the entry says so.
+- Phrases keep their region and register. Vulgar-origin slang is labelled
+  "friends only", never hidden and never the headline.
+- English and French are twins, not translations: the expression a native
+  speaker would actually use in the same moment.
+
+## Working on it
+
+- Content lives in `data/phrases.json` and `data/corrections.json`.
+- After editing content, regenerate stickers and `js/data.js`:
+
+  ```sh
+  python3 tools/make_stickers.py
+  ```
+
+  It verifies every sticker against the WhatsApp (512×512 WebP, ≤100 KB,
+  pack of 3–30, 96×96 tray icon) and iMessage (618×618 PNG, ≤500 KB) limits
+  and fails if any file is over.
+- Preview locally: `python3 -m http.server` in this folder, or open
+  `index.html` directly.
+
+## Roadmap (proposals, not commitments)
+
+- One page per region (`/frases/paisa/`, `/frases/costa-caribe/`, …) as each
+  region's collection grows; Pacífico, Tolima/Huila, Boyacá and the Amazonía
+  are still empty.
+- Animated stickers (animated WebP for WhatsApp, APNG for iMessage) from the
+  same scenes that animate on the site.
+- A real sticker-pack app/import flow, so the pack installs in one tap
+  instead of file by file.
+- More corrections, and a "Colombia on screen, done right" shelf.
+- Spanish and French versions of the site itself; English is the front door
+  because the audience being corrected mostly speaks it.
+- Domain and hosting: not decided yet. Repo is private until launch.
