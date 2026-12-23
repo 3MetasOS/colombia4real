@@ -1,0 +1,222 @@
+{
+ "before": {
+  "home-en-desktop": {
+   "url": "http://127.0.0.1:4321/",
+   "fetchTime": "2026-12-23T16:31:56.802Z",
+   "scores": {
+    "performance": 100,
+    "accessibility": 96,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "first-contentful-paint": "0.4\u00a0s",
+    "largest-contentful-paint": "0.4\u00a0s",
+    "total-blocking-time": "20\u00a0ms",
+    "cumulative-layout-shift": "0",
+    "speed-index": "0.6\u00a0s",
+    "interactive": "0.5\u00a0s"
+   }
+  },
+  "home-en-mobile": {
+   "url": "http://127.0.0.1:4321/",
+   "fetchTime": "2026-12-23T16:31:40.712Z",
+   "scores": {
+    "performance": 85,
+    "accessibility": 96,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "first-contentful-paint": "1.4\u00a0s",
+    "largest-contentful-paint": "1.4\u00a0s",
+    "total-blocking-time": "570\u00a0ms",
+    "cumulative-layout-shift": "0",
+    "speed-index": "1.4\u00a0s",
+    "interactive": "2.2\u00a0s"
+   }
+  },
+  "home-es-desktop": {
+   "url": "http://127.0.0.1:4321/es/",
+   "fetchTime": "2026-12-23T16:32:29.700Z",
+   "scores": {
+    "performance": 100,
+    "accessibility": 96,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "first-contentful-paint": "0.4\u00a0s",
+    "largest-contentful-paint": "0.4\u00a0s",
+    "total-blocking-time": "20\u00a0ms",
+    "cumulative-layout-shift": "0",
+    "speed-index": "0.5\u00a0s",
+    "interactive": "0.5\u00a0s"
+   }
+  },
+  "home-es-mobile": {
+   "url": "http://127.0.0.1:4321/es/",
+   "fetchTime": "2026-12-23T16:32:16.810Z",
+   "scores": {
+    "performance": 88,
+    "accessibility": 96,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "first-contentful-paint": "1.4\u00a0s",
+    "largest-contentful-paint": "1.4\u00a0s",
+    "total-blocking-time": "460\u00a0ms",
+    "cumulative-layout-shift": "0",
+    "speed-index": "1.4\u00a0s",
+    "interactive": "2.2\u00a0s"
+   }
+  },
+  "phrase-que-mas-desktop": {
+   "url": "http://127.0.0.1:4321/phrases/que-mas/",
+   "fetchTime": "2026-12-23T16:32:55.552Z",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "first-contentful-paint": "0.2\u00a0s",
+    "largest-contentful-paint": "0.2\u00a0s",
+    "total-blocking-time": "0\u00a0ms",
+    "cumulative-layout-shift": "0",
+    "speed-index": "0.3\u00a0s",
+    "interactive": "0.2\u00a0s"
+   }
+  },
+  "phrase-que-mas-mobile": {
+   "url": "http://127.0.0.1:4321/phrases/que-mas/",
+   "fetchTime": "2026-12-23T16:32:44.817Z",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "first-contentful-paint": "0.9\u00a0s",
+    "largest-contentful-paint": "0.9\u00a0s",
+    "total-blocking-time": "70\u00a0ms",
+    "cumulative-layout-shift": "0",
+    "speed-index": "0.9\u00a0s",
+    "interactive": "1.0\u00a0s"
+   }
+  }
+ },
+ "after": {
+  "home-en-desktop": {
+   "url": "http://127.0.0.1:4321/",
+   "fetchTime": "2026-12-23T16:34:27.314Z",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "first-contentful-paint": "0.4\u00a0s",
+    "largest-contentful-paint": "0.4\u00a0s",
+    "total-blocking-time": "0\u00a0ms",
+    "cumulative-layout-shift": "0",
+    "speed-index": "0.5\u00a0s",
+    "interactive": "0.4\u00a0s"
+   }
+  },
+  "home-en-mobile": {
+   "url": "http://127.0.0.1:4321/",
+   "fetchTime": "2026-12-23T16:36:16.794Z",
+   "scores": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "first-contentful-paint": "1.6\u00a0s",
+    "largest-contentful-paint": "1.6\u00a0s",
+    "total-blocking-time": "240\u00a0ms",
+    "cumulative-layout-shift": "0",
+    "speed-index": "1.6\u00a0s",
+    "interactive": "2.0\u00a0s"
+   }
+  },
+  "home-es-desktop": {
+   "url": "http://127.0.0.1:4321/es/",
+   "fetchTime": "2026-12-23T16:34:59.413Z",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "first-contentful-paint": "0.4\u00a0s",
+    "largest-contentful-paint": "0.4\u00a0s",
+    "total-blocking-time": "0\u00a0ms",
+    "cumulative-layout-shift": "0",
+    "speed-index": "0.4\u00a0s",
+    "interactive": "0.4\u00a0s"
+   }
+  },
+  "home-es-mobile": {
+   "url": "http://127.0.0.1:4321/es/",
+   "fetchTime": "2026-12-23T16:36:31.126Z",
+   "scores": {
+    "performance": 95,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "first-contentful-paint": "1.4\u00a0s",
+    "largest-contentful-paint": "1.4\u00a0s",
+    "total-blocking-time": "260\u00a0ms",
+    "cumulative-layout-shift": "0",
+    "speed-index": "1.4\u00a0s",
+    "interactive": "1.9\u00a0s"
+   }
+  },
+  "phrase-que-mas-desktop": {
+   "url": "http://127.0.0.1:4321/phrases/que-mas/",
+   "fetchTime": "2026-12-23T16:35:23.715Z",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "first-contentful-paint": "0.3\u00a0s",
+    "largest-contentful-paint": "0.3\u00a0s",
+    "total-blocking-time": "0\u00a0ms",
+    "cumulative-layout-shift": "0",
+    "speed-index": "0.3\u00a0s",
+    "interactive": "0.3\u00a0s"
+   }
+  },
+  "phrase-que-mas-mobile": {
+   "url": "http://127.0.0.1:4321/phrases/que-mas/",
+   "fetchTime": "2026-12-23T16:35:13.774Z",
+   "scores": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "first-contentful-paint": "0.8\u00a0s",
+    "largest-contentful-paint": "0.8\u00a0s",
+    "total-blocking-time": "180\u00a0ms",
+    "cumulative-layout-shift": "0",
+    "speed-index": "0.8\u00a0s",
+    "interactive": "1.1\u00a0s"
+   }
+  }
+ }
+}

@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import LegalPage from '../../components/LegalPage.astro';
+import { LEGAL } from '../../legal';
+const doc = LEGAL.es.privacy;
+const site = 'https://colombia4real.com';
+const jsonLd = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: doc.title,
+  description: doc.description, url: site + '/es/privacidad/', inLanguage: 'es',
+  isPartOf: { '@type': 'WebSite', name: 'Colombia4real', url: site + '/' } }];
+---
+<Base lang="es" path="/es/privacidad/" altPath="/privacy/" jsonLd={jsonLd}
+  title={doc.title} description={doc.description}>
+  <LegalPage doc={doc} />
+</Base>

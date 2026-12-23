@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import Home from '../../components/Home.astro';
+import phrases from '../../../data/phrases.json';
+const site = 'https://colombia4real.com';
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Colombia4real',
+    url: site + '/es/', inLanguage: ['es', 'en'],
+    description: 'Una visión real de Colombia, contra las series y películas de narcos: frases por región, gente icónica, datos con recibos, correcciones de pantalla y respuestas rápidas.' },
+  { '@context': 'https://schema.org', '@type': 'Organization', name: 'Colombia4real',
+    url: site + '/', logo: site + '/favicon.svg',
+    parentOrganization: { '@type': 'Organization', name: '3Metas', url: 'https://3metas.com' },
+    sameAs: ['https://github.com/3MetasOS/colombia4real'] },
+  { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Frases colombianas por región',
+    itemListElement: phrases.map((p, i) => ({ '@type': 'ListItem', position: i + 1,
+      name: p.phrase, url: `${site}/es/frases/${p.slug}/` })) },
+];
+---
+<Base lang="es" path="/es/" altPath="/" jsonLd={jsonLd}
+  title="Colombia4real — Colombia, en sus propias palabras"
+  description="Una visión real de Colombia, contra las series de narcos: frases por región con animaciones y stickers, gente icónica, datos con recibos y correcciones.">
+  <Home lang="es" />
+</Base>

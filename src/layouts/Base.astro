@@ -1,0 +1,103 @@
+---
+import '../styles/global.css';
+import { t, homePath, type Lang } from '../i18n';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  /** Canonical path for this page, e.g. "/" or "/es/frases/que-mas/" */
+  path: string;
+  /** Equivalent page in the other language */
+  altPath: string;
+  ogImage?: string;
+  ogType?: string;
+  jsonLd?: unknown[];
+  noindex?: boolean;
+}
+const { lang, title, description, path, altPath, ogImage = '/gallery/cartagena.jpg',
+  ogType = 'website', jsonLd = [], noindex = false } = Astro.props;
+const site = Astro.site!.toString().replace(/\/$/, '');
+const canonical = site + path;
+const enPath = lang === 'en' ? path : altPath;
+const esPath = lang === 'es' ? path : altPath;
+const home = homePath(lang);
+const nav = [
+  ['#frases', t(lang, 'navPhrases')], ['#regiones', t(lang, 'navRegions')],
+  ['#stickers', 'Stickers'], ['#people', t(lang, 'navPeople')],
+  ['#facts', t(lang, 'navFacts')], ['#gallery', t(lang, 'navGallery')],
+  ['#corrections', t(lang, 'navCorrections')], ['#replies', t(lang, 'navReplies')],
+];
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  {noindex
+    ? <meta name="robots" content="noindex, follow">
+    : <meta name="robots" content="index, follow, max-image-preview:large">}
+  <link rel="canonical" href={canonical}>
+  <link rel="alternate" hreflang="en" href={site + enPath}>
+  <link rel="alternate" hreflang="es" href={site + esPath}>
+  <link rel="alternate" hreflang="x-default" href={site + enPath}>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+  <meta name="theme-color" content="#FFF8EC">
+  <meta property="og:type" content={ogType}>
+  <meta property="og:site_name" content="Colombia4real">
+  <meta property="og:title" content={title}>
+  <meta property="og:description" content={description}>
+  <meta property="og:url" content={canonical}>
+  <meta property="og:image" content={site + ogImage}>
+  <meta property="og:locale" content={lang === 'es' ? 'es_CO' : 'en_US'}>
+  <meta property="og:locale:alternate" content={lang === 'es' ? 'en_US' : 'es_CO'}>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content={title}>
+  <meta name="twitter:description" content={description}>
+  <meta name="twitter:image" content={site + ogImage}>
+  {jsonLd.map((block) => (
+    <script type="application/ld+json" set:html={JSON.stringify(block)} />
+  ))}
+</head>
+<body>
+  <a class="skip" href="#main">{lang === 'es' ? 'Saltar al contenido' : 'Skip to content'}</a>
+  <header class="top">
+    <a class="brand" href={home} aria-label="Colombia4real — home">Colombia<span>4real</span></a>
+    <nav aria-label={lang === 'es' ? 'Secciones' : 'Sections'}>
+      {nav.map(([href, label]) => <a href={home + href}>{label}</a>)}
+    </nav>
+    <a class="lang-toggle" href={altPath} hreflang={lang === 'en' ? 'es' : 'en'}
+       aria-label={lang === 'en' ? 'EN | ES — Cambiar a español' : 'EN | ES — Switch to English'}>
+      🌐 <strong style={lang === 'en' ? 'font-weight:900' : 'font-weight:400'}>EN</strong><span>|</span><strong style={lang === 'es' ? 'font-weight:900' : 'font-weight:400'}>ES</strong>
+    </a>
+  </header>
+  <main id="main">
+    <slot />
+  </main>
+  <footer>
+    <p set:html={t(lang, 'footerMain')} />
+    <p class="fine">{lang === 'es' ? 'Un proyecto patrocinado por' : 'A project sponsored by'}{' '}
+      <a href="https://3metas.com" target="_blank" rel="noopener">3Metas</a>.</p>
+    <nav aria-label={lang === 'es' ? 'Páginas del proyecto' : 'Project pages'}>
+      <a href={lang === 'es' ? '/es/manifiesto/' : '/manifesto/'}>{lang === 'es' ? 'Manifiesto' : 'Manifesto'}</a>
+      {' · '}
+      <a href={lang === 'es' ? '/es/privacidad/' : '/privacy/'}>{lang === 'es' ? 'Privacidad' : 'Privacy'}</a>
+      {' · '}
+      <a href={lang === 'es' ? '/es/terminos/' : '/terms/'}>{lang === 'es' ? 'Términos' : 'Terms'}</a>
+    </nav>
+    <p class="fine">{t(lang, 'footerFine')}</p>
+    <p class="fine">
+      <a href="https://github.com/3MetasOS/colombia4real" target="_blank" rel="noopener">GitHub</a>
+      {' · '}
+      <a href="https://github.com/3MetasOS/colombia4real/blob/main/CONTENT_RULES.md" target="_blank" rel="noopener">
+        {lang === 'es' ? 'Reglas de contenido' : 'Content rules'}
+      </a>
+      {' · '}
+      <a href="/sitemap.xml">Sitemap</a>
+    </p>
+  </footer>
+</body>
+</html>

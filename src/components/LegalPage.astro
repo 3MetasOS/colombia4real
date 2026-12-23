@@ -1,0 +1,22 @@
+---
+import type { LegalDoc } from '../legal';
+interface Props { doc: LegalDoc }
+const { doc } = Astro.props;
+---
+<section class="legal">
+  <p class="kicker">{doc.kicker}</p>
+  <h1 class="legal-title">{doc.title.replace(' — Colombia4real', '')}</h1>
+  <p class="lede">{doc.intro}</p>
+  {doc.sections.map((s) => (
+    <>
+      <h2 class="legal-h">{s.h}</h2>
+      {s.p.map((para) => <p class="legal-p">{para}</p>)}
+    </>
+  ))}
+</section>
+<style>
+  .legal { max-width: 46rem; margin-top: 2.5rem; }
+  .legal-title { font-size: clamp(2.4rem, 6vw, 4rem); }
+  .legal-h { font-size: 1.5rem; margin-top: 2.2rem; }
+  .legal-p { font-size: 1.05rem; }
+</style>

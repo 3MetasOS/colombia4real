@@ -1,0 +1,32 @@
+{
+  "name": "colombia4real",
+  "version": "1.0.0",
+  "description": "**Main goal: promote a real view of Colombia in the world, countering the bad influence of the narco series, miniseries and movies.**",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/3MetasOS/colombia4real.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/3MetasOS/colombia4real/issues"
+  },
+  "homepage": "https://github.com/3MetasOS/colombia4real#readme",
+  "private": "true",
+  "type": "module",
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "astro": "^7.5.3",
+    "lighthouse": "^13.9.1",
+    "typescript": "^6.0.3"
+  }
+}

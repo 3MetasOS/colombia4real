@@ -27,10 +27,12 @@ nosotros lo formateamos.
 
 **Pull request:** content lives in `data/*.json`. Add your entry following
 the existing shape, in English and Spanish (`*_es` fields), then run
-`python3 tools/make_stickers.py` to regenerate stickers and site data.
+`python3 tools/make_stickers.py` to regenerate stickers. The site is Astro:
+`npm install`, `npm run dev` to preview, `npm run build` to verify.
 **Pull request:** el contenido vive en `data/*.json`. Agrega tu entrada
 siguiendo el formato existente, en inglés y español (campos `*_es`), y corre
-`python3 tools/make_stickers.py`.
+`python3 tools/make_stickers.py`. El sitio es Astro: `npm install`,
+`npm run dev` para previsualizar, `npm run build` para verificar.
 
 ## Editorial rules / Reglas editoriales
 

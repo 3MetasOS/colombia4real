@@ -1,0 +1,75 @@
+
+export type Lang = 'en' | 'es';
+export const I18N = {
+en:{navPhrases:'Frases',navRegions:'Regiones',navPeople:'People',navFacts:'You never knew',navGallery:'Gallery',navCorrections:'¡No jodas!',navReplies:'Say it back',
+heroKicker:'Colombia, in its own words',heroBrowse:'Browse the phrases',heroReplay:'Replay the horse',heroBubble:'¡La puerta! ¿Salió a caballo o qué?',
+heroLede:"Said to anyone who leaves the door wide open — as if they rode out on horseback and couldn't close it behind them. This site exists because the world met Colombia through narco series and movies. Here is the real country instead: its phrases, its regions, its humour — each with a short animation, an English and French twin, and a sticker for your chats.",
+missionKicker:'Why Colombia4real',missionTitle:'The world met Colombia through a cartel. Meet the country.',
+missionBody:"For forty years, screens abroad have told one Colombian story: cocaine, violence, a kingpin with good lines. It is a small, old slice of a country of fifty million people — and it is the slice the world memorised. Colombia4real counters it the way Colombians actually live: region by region, phrase by phrase, joke by joke. And when a movie or series talks trash about Colombia, we correct it, with receipts.",
+how1:'<strong>1 · The phrase</strong><p>As Colombians actually say it, with the region it belongs to.</p>',
+how2:'<strong>2 · The animation</strong><p>A few seconds that show the moment you would say it.</p>',
+how3:'<strong>3 · The twins</strong><p>The closest English and French expression — not a literal translation.</p>',
+how4:'<strong>4 · The sticker</strong><p>WhatsApp and iMessage files, ready to send instead of explaining.</p>',
+regionsTitle:'Sayings by region',regionsSub:'Some phrases travel the whole country. Others never leave home — and that is exactly what makes them worth collecting. Each region gets its own section as the collection grows.',
+phrasesTitle:'Frases',searchPh:'Search a phrase, a meaning, a region…',empty:'No phrase matches that yet. Colombia is big — try another word.',
+stickersTitle:'Take them to your chats',stickersSub:'Every phrase is also a sticker. WhatsApp files are 512×512 WebP, iMessage files are 618×618 PNG with transparent backgrounds — the sizes both apps ask for.',
+stickersWa:'<strong>WhatsApp</strong><p>Download the WebP files, or grab the whole pack and import it with a sticker-maker app. A pack holds 3 to 30 stickers; this one starts with <span id="pack-count"></span>.</p>',
+stickersIm:'<strong>iMessage</strong><p>Save a PNG to Photos, touch and hold the sticker, then choose <em>Add Sticker</em>. It lives in your sticker drawer from then on.</p>',
+stickersPack:'<strong>The whole pack</strong><p><a href="/stickers/colombia4real-stickers.zip" download>Download all stickers (.zip)</a> — both formats, plus the pack icon.</p>',
+peopleKicker:'The real Colombia',peopleTitle:'Iconic people, by category',peopleSub:"The Colombia the narco series never show: Nobel laureates and NASA engineers, Olympic champions and emoji designers, editors who died for the truth and singers who filled stadiums. Filter by category.",
+factsKicker:'You never knew',factsTitle:'Fun facts & trivia',factsSub:"The world's second airline. A pacemaker that rode on a cart. Cable cars as mass transit. Colombia has been quietly inventing and record-breaking for a century — here is the evidence.",factsAnother:'Another one',
+galleryKicker:'Free to share',galleryTitle:'Real Colombia, in pictures',
+gallerySub:'Open-licence photos and video of the real country, from Wikimedia Commons — download them, share them, put them in your presentation, your article, your group chat. Every item shows its author and licence; keep the credit line and you are good. Submitting your own? Our rules are simple: we decide what publishes, and if the original source and rights cannot be checked, it does not go up.',
+galleryDownload:'Download',galleryVideo:'Watch / download video',galleryCredit:'Copy credit',galleryCopied:'Credit copied',galleryItems:'items',
+corrKicker:"That's not Colombia — screen corrections",corrTitle:'¡No jodas!',corrSub:'Movies and series keep talking trash about Colombia: wrong accents, wrong geography, one story told forever. Here is what they show, what is wrong with it, and what is actually true. ¡No jodas! is what a Colombian says when something is too much to believe — which, on screen, it usually is.',
+repliesKicker:'Say it back',repliesTitle:'Quick turnarounds',repliesSub:'For the uncomfortable moment when someone says the ignorant thing about Colombia — at a party, at work, at passport control. A funny reply to keep it light, a firmer one for when you want it to land, and the real fact if they actually want to learn.',
+genTitle:'Let me Colombia that for you',genBody:'Type what they said. We turn it into a little animation that asks the question for them — and answers it like a Colombian. Send them the link.',genPh:"e.g. Are you Pablo Escobar's cousin?",genPreview:'Preview animation',genCopy:'Copy link',
+contribKicker:'Open source',contribTitle:'Built by Colombians, corrected by everyone',
+contribSub:'Colombia4real is open source. Add a phrase from your region, a fact we missed, a correction with receipts — by issue or pull request on GitHub. Contributors are credited here.',contribBtn:'Contribute on GitHub',
+footerMain:'<strong>Colombia4real</strong> — an open-source project. Colombia, in its own words.',
+footerFine:'Phrases are collected with love and regional pride. Register notes tell you where a phrase is safe to use; when in doubt, ask a Colombian — we will happily explain for an hour.',
+literally:'Literally',waSticker:'WhatsApp sticker',imSticker:'iMessage sticker',ofPhrases:'of',phrasesWord:'phrases',peopleWord:'people',factsWord:'facts',
+shows:'What they show',wrong:"What's wrong",trueLabel:"What's true",receipt:'Receipt',
+youSay:'You say',land:'If you want it to land',realFact:'The real fact',makeAnim:'Make the animation',
+copied:'Copied: ',step0:'Let me Colombia that for you…',step1:'Step 1: type the question',step2:'Step 2: ask a Colombian',step3:'Was that so hard?',step4:'There you go.',askBtn:'Ask a Colombian',resultFoot:'Colombia, in its own words — ',seeReal:'see the real country'},
+es:{navPhrases:'Frases',navRegions:'Regiones',navPeople:'Gente',navFacts:'No lo sabías',navGallery:'Galería',navCorrections:'¡No jodas!',navReplies:'Respóndeles',
+heroKicker:'Colombia, en sus propias palabras',heroBrowse:'Ver las frases',heroReplay:'Repetir el caballo',heroBubble:'¡La puerta! ¿Salió a caballo o qué?',
+heroLede:'Se le dice a quien deja la puerta abierta de par en par, como si hubiera salido a caballo y no pudiera cerrarla. Este sitio existe porque el mundo conoció a Colombia por las series y películas de narcos. Aquí está el país de verdad: sus frases, sus regiones, su humor, cada una con una animación corta, su gemelo en inglés y francés, y un sticker para tus chats.',
+missionKicker:'Por qué Colombia4real',missionTitle:'El mundo conoció a Colombia por un cartel. Conoce el país.',
+missionBody:'Por cuarenta años, las pantallas de afuera han contado una sola historia colombiana: cocaína, violencia, un capo con buenas frases. Es una tajada pequeña y vieja de un país de cincuenta millones de personas, y es la tajada que el mundo memorizó. Colombia4real la contrarresta como viven los colombianos de verdad: región por región, frase por frase, chiste por chiste. Y cuando una película o serie habla basura de Colombia, la corregimos, con recibos.',
+how1:'<strong>1 · La frase</strong><p>Como la dicen los colombianos, con la región a la que pertenece.</p>',
+how2:'<strong>2 · La animación</strong><p>Unos segundos que muestran el momento en que la dirías.</p>',
+how3:'<strong>3 · Los gemelos</strong><p>La expresión más cercana en inglés y francés, no una traducción literal.</p>',
+how4:'<strong>4 · El sticker</strong><p>Archivos para WhatsApp e iMessage, listos para enviar en vez de explicar.</p>',
+regionsTitle:'Dichos por región',regionsSub:'Algunas frases viajan por todo el país. Otras nunca salen de casa, y eso es exactamente lo que las hace valiosas. Cada región tendrá su sección a medida que crece la colección.',
+phrasesTitle:'Frases',searchPh:'Busca una frase, un significado, una región…',empty:'Ninguna frase coincide todavía. Colombia es grande: prueba otra palabra.',
+stickersTitle:'Llévalos a tus chats',stickersSub:'Cada frase también es un sticker. Los de WhatsApp son WebP de 512×512 y los de iMessage PNG de 618×618 con fondo transparente: los tamaños que piden ambas apps.',
+stickersWa:'<strong>WhatsApp</strong><p>Descarga los archivos WebP, o baja el paquete completo e impórtalo con una app de stickers. Un paquete lleva de 3 a 30; este empieza con <span id="pack-count"></span>.</p>',
+stickersIm:'<strong>iMessage</strong><p>Guarda un PNG en Fotos, mantén presionado el sticker y elige <em>Añadir sticker</em>. Desde ahí vive en tu cajón de stickers.</p>',
+stickersPack:'<strong>El paquete completo</strong><p><a href="/stickers/colombia4real-stickers.zip" download>Descargar todos los stickers (.zip)</a>: ambos formatos, más el ícono del paquete.</p>',
+peopleKicker:'La Colombia de verdad',peopleTitle:'Gente icónica, por categoría',peopleSub:'La Colombia que las series de narcos nunca muestran: premios Nobel e ingenieras de la NASA, campeonas olímpicas y diseñadoras de emojis, editores que murieron por la verdad y cantantes que llenaron estadios. Filtra por categoría.',
+factsKicker:'No lo sabías',factsTitle:'Datos curiosos y trivia',factsSub:'La segunda aerolínea del mundo. Un marcapasos que iba en un carrito. Cable aéreo como transporte masivo. Colombia lleva un siglo inventando y rompiendo récords en silencio: aquí está la evidencia.',factsAnother:'Otro dato',
+galleryKicker:'Libre para compartir',galleryTitle:'La Colombia real, en imágenes',
+gallerySub:'Fotos y video del país real con licencias abiertas, de Wikimedia Commons: descárgalos, compártelos, úsalos en tu presentación, tu artículo, tu grupo de chat. Cada pieza muestra su autor y su licencia; conserva el crédito y listo. ¿Quieres aportar la tuya? Reglas simples: nosotros decidimos qué se publica, y si no se puede verificar la fuente original y los derechos, no se publica.',
+galleryDownload:'Descargar',galleryVideo:'Ver / descargar video',galleryCredit:'Copiar crédito',galleryCopied:'Crédito copiado',galleryItems:'piezas',
+corrKicker:'Eso no es Colombia — correcciones de pantalla',corrTitle:'¡No jodas!',corrSub:'Las películas y series siguen hablando basura de Colombia: acentos equivocados, geografía equivocada, una sola historia para siempre. Aquí está lo que muestran, lo que está mal y lo que es verdad. ¡No jodas! es lo que dice un colombiano cuando algo es demasiado para creerlo, que en la pantalla suele ser el caso.',
+repliesKicker:'Respóndeles',repliesTitle:'Respuestas rápidas',repliesSub:'Para el momento incómodo en que alguien dice la ignorancia sobre Colombia: en una fiesta, en el trabajo, en migración. Una respuesta graciosa para mantenerlo ligero, una más firme para cuando quieres que cale, y el dato real si de verdad quieren aprender.',
+genTitle:'Déjame Colombia eso por ti',genBody:'Escribe lo que dijeron. Lo convertimos en una animación que hace la pregunta por ellos y la responde como un colombiano. Envíales el enlace.',genPh:'ej. ¿Eres primo de Pablo Escobar?',genPreview:'Ver la animación',genCopy:'Copiar enlace',
+contribKicker:'Código abierto',contribTitle:'Hecho por colombianos, corregido por todos',
+contribSub:'Colombia4real es código abierto. Agrega una frase de tu región, un dato que nos faltó, una corrección con recibos, por issue o pull request en GitHub. Los colaboradores aparecen aquí.',contribBtn:'Contribuir en GitHub',
+footerMain:'<strong>Colombia4real</strong>: un proyecto de código abierto. Colombia, en sus propias palabras.',
+footerFine:'Las frases se recogen con amor y orgullo regional. Las notas de registro dicen dónde es seguro usar cada una; ante la duda, pregúntale a un colombiano: explicamos felices por una hora.',
+literally:'Literalmente',waSticker:'Sticker WhatsApp',imSticker:'Sticker iMessage',ofPhrases:'de',phrasesWord:'frases',peopleWord:'personas',factsWord:'datos',
+shows:'Lo que muestran',wrong:'Lo que está mal',trueLabel:'Lo que es verdad',receipt:'Recibo',
+youSay:'Tú dices',land:'Si quieres que cale',realFact:'El dato real',makeAnim:'Hacer la animación',
+copied:'Copiado: ',step0:'Déjame Colombia eso por ti…',step1:'Paso 1: escribe la pregunta',step2:'Paso 2: pregúntale a un colombiano',step3:'¿Era tan difícil?',step4:'Ahí tienes.',askBtn:'Pregúntale a un colombiano',resultFoot:'Colombia, en sus propias palabras: ',seeReal:'mira el país de verdad'}
+} as const;
+export type I18nKey = keyof typeof I18N.en;
+export const t = (lang: Lang, k: I18nKey): string => (I18N[lang] as any)[k] ?? I18N.en[k] ?? k;
+export const pick = (lang: Lang, o: any, f: string): string => (lang === 'es' && o[f + '_es']) ? o[f + '_es'] : o[f];
+const CAT_ES: Record<string,string> = {'Literature':'Literatura','Music':'Música','Science & space':'Ciencia y espacio','Sport':'Deporte','Art & film':'Arte y cine','Business & tech':'Negocios y tecnología','Courage & society':'Valor y sociedad','Inventions & medicine':'Inventos y medicina','Firsts':'Primeros','Nature records':'Récords de naturaleza','Culture & places':'Cultura y lugares','Cities':'Ciudades','Places':'Lugares','Nature':'Naturaleza','Culture':'Cultura','All':'Todo','Todas':'Todas'};
+const TONE_ES: Record<string,string> = {'Family teasing':'Burla familiar','Street wisdom':'Sabiduría callejera','Everyday':'De todos los días','Greeting':'Saludo','Slang':'Jerga','Slang — friends only':'Jerga: solo amigos','Warm and polite':'Cálido y cortés','Exclamation':'Exclamación','Affectionate teasing':'Burla cariñosa'};
+export const catLabel = (lang: Lang, c: string) => lang === 'es' ? (CAT_ES[c] || c) : c;
+export const toneLabel = (lang: Lang, c: string) => lang === 'es' ? (TONE_ES[c] || c) : c;
+export const homePath = (lang: Lang) => lang === 'es' ? '/es/' : '/';
+export const phrasePath = (lang: Lang, slug: string) => lang === 'es' ? `/es/frases/${slug}/` : `/phrases/${slug}/`;

@@ -1,0 +1,26 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PhrasePage from '../../../components/PhrasePage.astro';
+import phrases from '../../../../data/phrases.json';
+export function getStaticPaths() {
+  return phrases.map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+const { p } = Astro.props;
+const site = 'https://colombia4real.com';
+const path = `/es/frases/${p.slug}/`;
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Inicio', item: site + '/es/' },
+    { '@type': 'ListItem', position: 2, name: 'Frases', item: site + '/es/#frases' },
+    { '@type': 'ListItem', position: 3, name: p.phrase, item: site + path } ] },
+  { '@context': 'https://schema.org', '@type': 'DefinedTerm', name: p.phrase,
+    description: p.use_es, url: site + path, inLanguage: 'es',
+    inDefinedTermSet: { '@type': 'DefinedTermSet', name: 'Frases colombianas por región — Colombia4real', url: site + '/es/#frases' } },
+];
+---
+<Base lang="es" path={path} altPath={`/phrases/${p.slug}/`} jsonLd={jsonLd} ogType="article"
+  ogImage={`/stickers/imessage/${p.slug}.png`}
+  title={`${p.phrase} — frase colombiana (${p.region}) | Colombia4real`}
+  description={`${p.phrase} (${p.region}): ${p.use_es} Gemelo EN: “${p.en}”`.slice(0, 158)}>
+  <PhrasePage lang="es" p={p} />
+</Base>

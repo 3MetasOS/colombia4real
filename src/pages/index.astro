@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import Home from '../components/Home.astro';
+import phrases from '../../data/phrases.json';
+const site = 'https://colombia4real.com';
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Colombia4real',
+    url: site + '/', inLanguage: ['en', 'es'],
+    description: 'A real view of Colombia, countering the narco series and movies: phrases by region, iconic people, fun facts with receipts, screen corrections and quick turnarounds.' },
+  { '@context': 'https://schema.org', '@type': 'Organization', name: 'Colombia4real',
+    url: site + '/', logo: site + '/favicon.svg',
+    parentOrganization: { '@type': 'Organization', name: '3Metas', url: 'https://3metas.com' },
+    sameAs: ['https://github.com/3MetasOS/colombia4real'] },
+  { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Colombian phrases by region',
+    itemListElement: phrases.map((p, i) => ({ '@type': 'ListItem', position: i + 1,
+      name: p.phrase, url: `${site}/phrases/${p.slug}/` })) },
+];
+---
+<Base lang="en" path="/" altPath="/es/" jsonLd={jsonLd}
+  title="Colombia4real — Colombia, in its own words"
+  description="A real view of Colombia, countering the narco series: phrases by region with animations and stickers, iconic people, facts with receipts, screen corrections.">
+  <Home lang="en" />
+</Base>

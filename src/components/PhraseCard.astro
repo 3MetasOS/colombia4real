@@ -1,0 +1,31 @@
+---
+import { t, pick, toneLabel, phrasePath, type Lang } from '../i18n';
+interface Props { lang: Lang; p: any }
+const { lang, p } = Astro.props;
+const searchText = [p.phrase, p.region, p.use, p.use_es, p.en, p.fr, p.literal].join(' ').toLowerCase();
+---
+<article class="card" data-filter-item data-group="phrases" data-category={p.region} data-search={searchText}>
+  <div class="scene" style={`--tint:${p.color}2E`} aria-hidden="true">
+    <span class={`actors anim-${p.anim}`}>{p.scene}</span>
+  </div>
+  <div class="body">
+    <div class="tags"><span class="tag">{p.region}</span><span class="tag tone">{toneLabel(lang, p.tone)}</span></div>
+    <h3><a href={phrasePath(lang, p.slug)}>{p.phrase}</a></h3>
+    <p class="literal">{t(lang, 'literally')}: {pick(lang, p, 'literal')}</p>
+    <p class="use">{pick(lang, p, 'use')}</p>
+    <p class="example">{p.example}</p>
+    <p class="twins2">
+      <span><strong>EN</strong>{p.en}</span>
+      <span><strong>FR</strong>{p.fr}</span>
+    </p>
+    <p class="note">{pick(lang, p, 'note')}</p>
+    <div class="sticker-row">
+      <img src={`/stickers/imessage/${p.slug}.png`} alt={`${lang === 'es' ? 'Sticker' : 'Sticker'}: ${p.phrase}`}
+           width="64" height="64" loading="lazy" decoding="async">
+      <div class="dl">
+        <a href={`/stickers/whatsapp/${p.slug}.webp`} download>{t(lang, 'waSticker')}</a>
+        <a href={`/stickers/imessage/${p.slug}.png`} download>{t(lang, 'imSticker')}</a>
+      </div>
+    </div>
+  </div>
+</article>

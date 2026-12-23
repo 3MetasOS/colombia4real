@@ -1,0 +1,83 @@
+---
+import { t, pick, toneLabel, homePath, phrasePath, type Lang } from '../i18n';
+import PhraseCard from './PhraseCard.astro';
+import phrases from '../../data/phrases.json';
+interface Props { lang: Lang; p: any }
+const { lang, p } = Astro.props;
+const related = [
+  ...phrases.filter((x) => x.slug !== p.slug && x.region === p.region),
+  ...phrases.filter((x) => x.slug !== p.slug && x.region !== p.region),
+].slice(0, 3);
+const L = lang === 'es'
+  ? { home: 'Inicio', phrases: 'Frases', meaning: 'Qué significa', example: 'Ejemplo', twins: 'Gemelos', register: 'Registro', sticker: 'Sticker', related: 'Más frases', region: 'Región' }
+  : { home: 'Home', phrases: 'Phrases', meaning: 'What it means', example: 'Example', twins: 'Twins', register: 'Register', sticker: 'Sticker', related: 'More phrases', region: 'Region' };
+---
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href={homePath(lang)}>{L.home}</a><span aria-hidden="true">›</span>
+  <a href={homePath(lang) + '#frases'}>{L.phrases}</a><span aria-hidden="true">›</span>
+  <span aria-current="page">{p.phrase}</span>
+</nav>
+
+<section class="phrase-hero">
+  <div>
+    <p class="kicker">{L.region}: {p.region} · {toneLabel(lang, p.tone)}</p>
+    <h1>{p.phrase}</h1>
+    <p class="lede">{pick(lang, p, 'use')}</p>
+    <p class="literal">{t(lang, 'literally')}: {pick(lang, p, 'literal')}</p>
+    <div class="twins">
+      <p><strong>EN</strong> {p.en}</p>
+      <p><strong>FR</strong> {p.fr}</p>
+    </div>
+    <div class="hero-cta">
+      <a class="btn" href={`/stickers/whatsapp/${p.slug}.webp`} download>{t(lang, 'waSticker')}</a>
+      <a class="btn ghost" href={`/stickers/imessage/${p.slug}.png`} download>{t(lang, 'imSticker')}</a>
+    </div>
+  </div>
+  <div class="scene" style={`--tint:${p.color}2E`} aria-hidden="true">
+    <span class={`actors anim-${p.anim}`}>{p.scene}</span>
+  </div>
+</section>
+
+<section class="phrase-detail">
+  <div>
+    <h2>{L.meaning}</h2>
+    <p>{pick(lang, p, 'use')}</p>
+    <p class="literal">{t(lang, 'literally')}: {pick(lang, p, 'literal')}</p>
+  </div>
+  <div>
+    <h2>{L.example}</h2>
+    <p class="example">{p.example}</p>
+  </div>
+  <div>
+    <h2>{L.twins}</h2>
+    <p class="twins2">
+      <span><strong>EN</strong>{p.en}</span>
+      <span><strong>FR</strong>{p.fr}</span>
+    </p>
+  </div>
+  <div>
+    <h2>{L.register}</h2>
+    <p><span class="tag">{p.region}</span> <span class="tag tone">{toneLabel(lang, p.tone)}</span></p>
+    <p class="note">{pick(lang, p, 'note')}</p>
+  </div>
+  <div>
+    <h2>{L.sticker}</h2>
+    <div class="sticker-row">
+      <img src={`/stickers/imessage/${p.slug}.png`} alt={`Sticker: ${p.phrase}`}
+           width="96" height="96" loading="lazy" decoding="async">
+      <div class="dl">
+        <a href={`/stickers/whatsapp/${p.slug}.webp`} download>{t(lang, 'waSticker')} (512×512 WebP)</a>
+        <a href={`/stickers/imessage/${p.slug}.png`} download>{t(lang, 'imSticker')} (618×618 PNG)</a>
+        <a href="/stickers/colombia4real-stickers.zip" download>{lang === 'es' ? 'Paquete completo (.zip)' : 'Whole pack (.zip)'}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="related">
+  <h2>{L.related}</h2>
+  <div class="grid">
+    {related.map((r) => <PhraseCard lang={lang} p={r} />)}
+  </div>
+  <p><a href={homePath(lang) + '#frases'}>{lang === 'es' ? 'Todas las frases por región →' : 'All phrases by region →'}</a></p>
+</section>

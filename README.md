@@ -7,11 +7,17 @@ For forty years, screens abroad have told one Colombian story. Colombia4real
 tells the rest: the country as Colombians live it, region by region, phrase by
 phrase — and corrects the screen's version, with receipts.
 
-An open-source project (3MetasOS). Static site, no framework, no build step for the page
-itself. Fully bilingual EN/ES (🌐 toggle in the header, choice remembered):
-English is the front door because many readers will be English speakers,
-Spanish is home. Every content entry carries its Spanish fields (`*_es`)
-next to the English in the same JSON file.
+An open-source project sponsored by [3Metas](https://3metas.com), in the
+3MetasOS org. Built with [Astro](https://astro.build) as a fully static
+site; content lives in `data/*.json` and is imported at build time.
+Fully bilingual with real routes — English at `/`, Spanish at `/es/`
+(🌐 toggle in the header links the equivalent page): English is the front
+door because many readers will be English speakers, Spanish is home. Every
+content entry carries its Spanish fields (`*_es`) next to the English in
+the same JSON file. Each phrase also gets its own page
+(`/phrases/<slug>/`, `/es/frases/<slug>/`), and the site carries a
+[manifesto](src/pages/manifesto.astro), [privacy](src/pages/privacy.astro)
+and [terms](src/pages/terms.astro) in both languages.
 
 ## Sections
 
@@ -35,12 +41,13 @@ next to the English in the same JSON file.
    in the entry itself.
 5. **Gallery** — open-licence photos and video of the real Colombia from
    Wikimedia Commons (CC BY / CC BY-SA / public domain), stored at 1280px in
-   `gallery/` with author, licence and source in `data/gallery.json`, ready
+   `public/gallery/` with author, licence and source in `data/gallery.json`, ready
    to download and share with the credit line. Refresh or extend with
    `tools/fetch_gallery.py`.
-6. **That's not Colombia** — correcting movies and TV series that talk trash
+6. **¡No jodas!** (That's not Colombia — screen corrections) — correcting movies and TV series that talk trash
    about Colombia: what they show, what's wrong, what's true, and a source.
-   Includes a "got it right" slot, because the counterexample matters.
+   Twelve entries so far, including "got it right" slots (Encanto, Birds of
+   Passage), because the counterexample matters.
 7. **Say it back** — quick turnarounds for ignorant or racist comments about
    Colombia ("Are you Pablo Escobar's cousin?", "Do you live in trees?",
    "Do you guys have buildings?"). Each card: what they say, a funny reply, a
@@ -61,8 +68,12 @@ next to the English in the same JSON file.
 
 ## Working on it
 
-- Content lives in `data/phrases.json` and `data/corrections.json`.
-- After editing content, regenerate stickers and `js/data.js`:
+- Content lives in `data/*.json` (phrases, people, facts, corrections,
+  replies, gallery, contributors). Astro imports it directly — no generated
+  data files.
+- Run locally: `npm install`, then `npm run dev`. Production build:
+  `npm run build` → `dist/`.
+- After editing phrases, regenerate stickers into `public/stickers/`:
 
   ```sh
   python3 tools/make_stickers.py
@@ -71,8 +82,12 @@ next to the English in the same JSON file.
   It verifies every sticker against the WhatsApp (512×512 WebP, ≤100 KB,
   pack of 3–30, 96×96 tray icon) and iMessage (618×618 PNG, ≤500 KB) limits
   and fails if any file is over.
-- Preview locally: `python3 -m http.server` in this folder, or open
-  `index.html` directly.
+- Deploy (Cloudflare Pages): connect the GitHub repo, build command
+  `npm run build`, output directory `dist`. Canonical domain is set as
+  `site` in `astro.config.mjs` (currently https://colombia4real.com);
+  change it there if the production domain differs and every canonical,
+  hreflang, OG and sitemap URL follows.
+- SEO + Lighthouse audit reports live in `docs/seo/`.
 
 ## Open source / contributions
 
@@ -99,4 +114,4 @@ periodically for new issues and PRs.
   instead of file by file.
 - More corrections, and a "Colombia on screen, done right" shelf.
 - French version of the site itself (EN/ES shipped Dec 23, 2026).
-- Domain and hosting: not decided yet. Repo is private until launch.
+- French version of the site routes (EN/ES shipped Dec 23, 2026).

@@ -2,7 +2,7 @@
 """Fetch the curated free-content gallery from Wikimedia Commons.
 Every image is CC BY, CC BY-SA or public domain; licence, author and source
 are recorded in data/gallery.json and shown on the site. Images are stored
-at 1280px in gallery/ so the site works offline and downloads are fast.
+at 1280px in public/gallery/ so the site works offline and downloads are fast.
 Re-run to refresh: python3 tools/fetch_gallery.py"""
 import json, pathlib, re, urllib.request, urllib.parse
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -34,7 +34,7 @@ d = api({"action":"query","format":"json","titles":titles,"prop":"imageinfo",
          "iiprop":"url|extmetadata|size","iiurlwidth":1280})
 pages = {p["title"]: p for p in d["query"]["pages"].values()}
 out = []
-(ROOT/"gallery").mkdir(exist_ok=True)
+(ROOT/"public/gallery").mkdir(parents=True, exist_ok=True)
 for title, slug, en, es, place, cat in CURATED:
     p = pages.get(title)
     if not p or "imageinfo" not in p:
@@ -46,7 +46,7 @@ for title, slug, en, es, place, cat in CURATED:
     artist = re.sub("<[^>]+>", "", em.get("Artist", {}).get("value", "")).strip() or "Unknown"
     req = urllib.request.Request(ii["thumburl"], headers={"User-Agent":"Colombia4real/1.0 (3MetasOS)"})
     data = urllib.request.urlopen(req, timeout=60).read()
-    (ROOT/"gallery"/f"{slug}.jpg").write_bytes(data)
+    (ROOT/"public/gallery"/f"{slug}.jpg").write_bytes(data)
     out.append({"slug":slug,"title":en,"title_es":es,"place":place,"category":cat,
       "file":f"gallery/{slug}.jpg","author":artist,"license":lic,
       "licenseUrl":em.get("LicenseUrl",{}).get("value",""),
@@ -68,7 +68,7 @@ for title, slug, en, es, place, cat in VIDEOS:
     lic = em.get("LicenseShortName", {}).get("value", "")
     artist = re.sub("<[^>]+>", "", em.get("Artist", {}).get("value", "")).strip() or "Unknown"
     req = urllib.request.Request(ii["thumburl"], headers={"User-Agent":"Colombia4real/1.0 (3MetasOS)"})
-    (ROOT/"gallery"/f"{slug}.jpg").write_bytes(urllib.request.urlopen(req, timeout=60).read())
+    (ROOT/"public/gallery"/f"{slug}.jpg").write_bytes(urllib.request.urlopen(req, timeout=60).read())
     out.append({"slug":slug,"title":en,"title_es":es,"place":place,"category":cat,
       "file":f"gallery/{slug}.jpg","author":artist,"license":lic,
       "licenseUrl":em.get("LicenseUrl",{}).get("value",""),

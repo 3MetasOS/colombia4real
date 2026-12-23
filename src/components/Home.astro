@@ -1,0 +1,304 @@
+---
+import { t, pick, catLabel, type Lang } from '../i18n';
+import PhraseCard from './PhraseCard.astro';
+import phrases from '../../data/phrases.json';
+import people from '../../data/people.json';
+import facts from '../../data/facts.json';
+import gallery from '../../data/gallery.json';
+import corrections from '../../data/corrections.json';
+import replies from '../../data/replies.json';
+import contributors from '../../data/contributors.json';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const chips = (items: any[], key: string, allLabel: string) => {
+  const cats = [allLabel, ...new Set(items.map((i) => i[key]))];
+  return cats.map((c) => ({
+    raw: c,
+    label: catLabel(lang, c),
+    n: c === allLabel ? items.length : items.filter((i) => i[key] === c).length,
+  }));
+};
+const regionChips = chips(phrases, 'region', 'Todas');
+const peopleChips = chips(people, 'category', 'All');
+const factChips = chips(facts, 'category', 'All');
+const galleryChips = chips(gallery, 'category', 'All');
+const spot = facts[0];
+const factsClient = facts.map((f) => ({
+  icon: f.icon, category: catLabel(lang, f.category),
+  title: pick(lang, f, 'title'), fact: pick(lang, f, 'fact'),
+}));
+const repliesClient = replies.map((r) => ({
+  slug: r.slug, they: pick(lang, r, 'they'),
+  funny: pick(lang, r, 'funny'), fact: pick(lang, r, 'fact'),
+}));
+const generic = lang === 'es'
+  ? { slug: 'generic', funny: 'Buena pregunta. Respuesta corta: Colombia es un país de cincuenta millones de personas, no un set de película.', fact: 'Tiene capitales andinas, costas caribe y pacífica, la Amazonía, un Nobel de Literatura y frases para cada ocasión: empieza con ¿qué más?' }
+  : { slug: 'generic', funny: 'Great question. Short answer: Colombia is a country of fifty million people, not a movie set.', fact: 'It has Andean capitals, Caribbean and Pacific coasts, the Amazon, a Nobel Prize in literature, and phrases for every occasion — start with ¿qué más?' };
+const playerStrings = {
+  copied: t(lang, 'copied'), step0: t(lang, 'step0'), step1: t(lang, 'step1'),
+  step2: t(lang, 'step2'), step3: t(lang, 'step3'), step4: t(lang, 'step4'),
+  defaultQ: lang === 'es' ? '¿Eres primo de Pablo Escobar?' : "Are you Pablo Escobar's cousin?",
+};
+const stickersWa = t(lang, 'stickersWa').replace('<span id="pack-count"></span>', String(phrases.length));
+---
+<section class="hero">
+  <div class="hero-copy">
+    <p class="kicker">{t(lang, 'heroKicker')}</p>
+    <h1>¿Salió<br>a caballo?</h1>
+    <p class="lede">{t(lang, 'heroLede')}</p>
+    <div class="twins">
+      <p><strong>EN</strong> Were you born in a barn?</p>
+      <p><strong>FR</strong> Tu es né dans une écurie&nbsp;?</p>
+    </div>
+    <div class="hero-cta">
+      <a class="btn" href="#frases">{t(lang, 'heroBrowse')}</a>
+      <button class="btn ghost" id="replay" type="button">{t(lang, 'heroReplay')}</button>
+    </div>
+  </div>
+  <div class="stage" id="hero-stage" role="img"
+       aria-label={lang === 'es' ? 'Animación: un caballo sale trotando por una puerta abierta mientras alguien le grita' : 'Animation: a horse trots out through an open door while someone calls after it'}>
+    <div class="doorframe"><div class="door"><span class="knob"></span></div></div>
+    <div class="wind w1"></div><div class="wind w2"></div><div class="wind w3"></div>
+    <div class="horse" aria-hidden="true">🐎</div>
+    <div class="bubble">{t(lang, 'heroBubble')}</div>
+    <div class="floor"></div>
+  </div>
+</section>
+
+<section class="mission">
+  <p class="kicker">{t(lang, 'missionKicker')}</p>
+  <h2>{t(lang, 'missionTitle')}</h2>
+  <p>{t(lang, 'missionBody')}</p>
+</section>
+
+<section class="how" aria-label={lang === 'es' ? 'Cómo funciona' : 'How it works'}>
+  <div set:html={t(lang, 'how1')} /><div set:html={t(lang, 'how2')} />
+  <div set:html={t(lang, 'how3')} /><div set:html={t(lang, 'how4')} />
+</section>
+
+<section id="regiones" class="regions">
+  <h2>{t(lang, 'regionsTitle')}</h2>
+  <p class="sub">{t(lang, 'regionsSub')}</p>
+  <div class="chips" role="group" aria-label={lang === 'es' ? 'Filtrar frases por región' : 'Filter phrases by region'}
+       data-filter-group="phrases" data-count-id="count"
+       data-count-template={`{n} ${t(lang, 'ofPhrases')} ${phrases.length} ${t(lang, 'phrasesWord')}`}>
+    {regionChips.map((c, i) => (
+      <button class="chip" type="button" data-filter={c.raw} aria-pressed={i === 0 ? 'true' : 'false'}>
+        {c.label} <span class="n">{c.n}</span>
+      </button>
+    ))}
+  </div>
+</section>
+
+<section id="frases">
+  <div class="section-head">
+    <h2>{t(lang, 'phrasesTitle')}</h2>
+    <label class="search"><span class="sr">{lang === 'es' ? 'Buscar frases' : 'Search phrases'}</span>
+      <input id="search" type="search" placeholder={t(lang, 'searchPh')}></label>
+  </div>
+  <p class="count" id="count" aria-live="polite">{phrases.length} {t(lang, 'ofPhrases')} {phrases.length} {t(lang, 'phrasesWord')}</p>
+  <div class="grid" id="grid">
+    {phrases.map((p) => <PhraseCard lang={lang} p={p} />)}
+  </div>
+  <p class="empty" id="empty" hidden>{t(lang, 'empty')}</p>
+</section>
+
+<section id="stickers" class="stickers">
+  <h2>{t(lang, 'stickersTitle')}</h2>
+  <p class="sub">{t(lang, 'stickersSub')}</p>
+  <div class="sticker-how">
+    <div set:html={stickersWa} />
+    <div set:html={t(lang, 'stickersIm')} />
+    <div set:html={t(lang, 'stickersPack')} />
+  </div>
+</section>
+
+<section id="people" class="people">
+  <p class="kicker">{t(lang, 'peopleKicker')}</p>
+  <h2>{t(lang, 'peopleTitle')}</h2>
+  <p class="sub">{t(lang, 'peopleSub')}</p>
+  <div class="chips" role="group" aria-label={lang === 'es' ? 'Filtrar gente por categoría' : 'Filter people by category'}
+       data-filter-group="people" data-count-id="people-count"
+       data-count-template={`{n} ${t(lang, 'ofPhrases')} ${people.length} ${t(lang, 'peopleWord')}`}>
+    {peopleChips.map((c, i) => (
+      <button class="chip" type="button" data-filter={c.raw} aria-pressed={i === 0 ? 'true' : 'false'}>
+        {c.label} <span class="n">{c.n}</span>
+      </button>
+    ))}
+  </div>
+  <p class="count" id="people-count" aria-live="polite">{people.length} {t(lang, 'ofPhrases')} {people.length} {t(lang, 'peopleWord')}</p>
+  <div class="people-grid">
+    {people.map((p) => (
+      <article class="person" data-filter-item data-group="people" data-category={p.category}>
+        <div class="icon" aria-hidden="true">{p.icon}</div>
+        <h3>{p.name}</h3>
+        <p class="from">{catLabel(lang, p.category)} · {p.from}</p>
+        <p class="why">{pick(lang, p, 'why')}</p>
+        <p class="fact">{pick(lang, p, 'fact')}</p>
+      </article>
+    ))}
+  </div>
+</section>
+
+<section id="facts" class="facts">
+  <p class="kicker">{t(lang, 'factsKicker')}</p>
+  <h2>{t(lang, 'factsTitle')}</h2>
+  <p class="sub">{t(lang, 'factsSub')}</p>
+  <div class="fact-spotlight" id="fact-spotlight">
+    <div class="icon" aria-hidden="true">{spot.icon}</div>
+    <p class="cat">{catLabel(lang, spot.category)}</p>
+    <h3>{pick(lang, spot, 'title')}</h3>
+    <p>{pick(lang, spot, 'fact')}</p>
+  </div>
+  <div class="gen-row"><button class="btn" id="fact-shuffle" type="button">{t(lang, 'factsAnother')}</button></div>
+  <div class="chips" role="group" aria-label={lang === 'es' ? 'Filtrar datos por categoría' : 'Filter facts by category'}
+       data-filter-group="facts" data-count-id="fact-count"
+       data-count-template={`{n} ${t(lang, 'ofPhrases')} ${facts.length} ${t(lang, 'factsWord')}`}>
+    {factChips.map((c, i) => (
+      <button class="chip" type="button" data-filter={c.raw} aria-pressed={i === 0 ? 'true' : 'false'}>
+        {c.label} <span class="n">{c.n}</span>
+      </button>
+    ))}
+  </div>
+  <p class="count" id="fact-count" aria-live="polite">{facts.length} {t(lang, 'ofPhrases')} {facts.length} {t(lang, 'factsWord')}</p>
+  <div class="people-grid">
+    {facts.map((f) => (
+      <article class="person" data-filter-item data-group="facts" data-category={f.category}>
+        <div class="icon" aria-hidden="true">{f.icon}</div>
+        <h3>{pick(lang, f, 'title')}</h3>
+        <p class="from">{catLabel(lang, f.category)}</p>
+        <p class="why">{pick(lang, f, 'fact')}</p>
+        {f.source && <p class="src">{t(lang, 'receipt')}: <a href={f.source} target="_blank" rel="noopener">{f.sourceLabel}</a></p>}
+      </article>
+    ))}
+  </div>
+</section>
+
+<section id="gallery" class="gallery">
+  <p class="kicker">{t(lang, 'galleryKicker')}</p>
+  <h2>{t(lang, 'galleryTitle')}</h2>
+  <p class="sub">{t(lang, 'gallerySub')}</p>
+  <div class="chips" role="group" aria-label={lang === 'es' ? 'Filtrar galería por categoría' : 'Filter gallery by category'}
+       data-filter-group="gallery" data-count-id="gallery-count"
+       data-count-template={`{n} ${t(lang, 'ofPhrases')} ${gallery.length} ${t(lang, 'galleryItems')}`}>
+    {galleryChips.map((c, i) => (
+      <button class="chip" type="button" data-filter={c.raw} aria-pressed={i === 0 ? 'true' : 'false'}>
+        {c.label} <span class="n">{c.n}</span>
+      </button>
+    ))}
+  </div>
+  <p class="count" id="gallery-count" aria-live="polite">{gallery.length} {t(lang, 'ofPhrases')} {gallery.length} {t(lang, 'galleryItems')}</p>
+  <div class="gallery-grid">
+    {gallery.map((g: any) => (
+      <article class="gitem" data-filter-item data-group="gallery" data-category={g.category}>
+        <figure>
+          <img src={'/' + g.file} alt={`${pick(lang, g, 'title')} — ${g.place}`}
+               width={g.width} height={g.height} loading="lazy" decoding="async">
+        </figure>
+        <div class="body">
+          <h3>{g.video ? '▶ ' : ''}{pick(lang, g, 'title')}</h3>
+          <p class="place">{catLabel(lang, g.category)} · {g.place}</p>
+          <p class="credit">{g.author} · <a href={g.licenseUrl} target="_blank" rel="noopener">{g.license}</a> · <a href={g.source} target="_blank" rel="noopener">Wikimedia Commons</a></p>
+          <div class="actions">
+            {g.video
+              ? <a href={g.video} target="_blank" rel="noopener">{t(lang, 'galleryVideo')}</a>
+              : <a href={'/' + g.file} download>{t(lang, 'galleryDownload')}</a>}
+            <button type="button" data-copy-credit={`${pick(lang, g, 'title')} — ${g.author}, ${g.license}, via Wikimedia Commons`}
+                    data-copied={t(lang, 'galleryCopied')}>{t(lang, 'galleryCredit')}</button>
+          </div>
+        </div>
+      </article>
+    ))}
+  </div>
+</section>
+
+<section id="corrections" class="corrections">
+  <p class="kicker dark">{t(lang, 'corrKicker')}</p>
+  <h2>{t(lang, 'corrTitle')}</h2>
+  <p class="sub">{t(lang, 'corrSub')}</p>
+  <div class="correction-list">
+    {corrections.map((c: any) => (
+      <article class="correction">
+        <span class={`verdict${c.score === 0 ? ' good' : ''}`}>{c.verdict}</span>
+        <span class="meter" role="img" aria-label={`${lang === 'es' ? 'Basura en pantalla' : 'Trash-o-meter'}: ${c.score} / 5`}>
+          {c.score ? '●'.repeat(c.score) + '○'.repeat(5 - c.score) : '☆☆☆☆☆'}
+        </span>
+        <h3>{c.title}</h3>
+        <p class="kind">{c.kind}</p>
+        <dl>
+          <div><dt>{t(lang, 'shows')}</dt><dd>{pick(lang, c, 'shows')}</dd></div>
+          <div><dt>{t(lang, 'wrong')}</dt><dd>{pick(lang, c, 'wrong')}</dd></div>
+          <div><dt>{t(lang, 'trueLabel')}</dt><dd>{pick(lang, c, 'true')}</dd></div>
+        </dl>
+        {c.source && <p class="src">{t(lang, 'receipt')}: <a href={c.source} target="_blank" rel="noopener">{c.sourceLabel}</a></p>}
+      </article>
+    ))}
+  </div>
+</section>
+
+<section id="replies" class="replies">
+  <p class="kicker">{t(lang, 'repliesKicker')}</p>
+  <h2>{t(lang, 'repliesTitle')}</h2>
+  <p class="sub">{t(lang, 'repliesSub')}</p>
+  <div class="generator">
+    <h3>{t(lang, 'genTitle')}</h3>
+    <p>{t(lang, 'genBody')}</p>
+    <div class="gen-row">
+      <label class="sr" for="gen-q">{lang === 'es' ? '¿Qué dijeron?' : 'What did they say?'}</label>
+      <input id="gen-q" type="text" maxlength="140" placeholder={t(lang, 'genPh')}>
+      <button class="btn" id="gen-preview" type="button">{t(lang, 'genPreview')}</button>
+      <button class="btn ghost" id="gen-copy" type="button">{t(lang, 'genCopy')}</button>
+    </div>
+    <p class="gen-link" id="gen-link" aria-live="polite"></p>
+  </div>
+  <div class="reply-grid">
+    {replies.map((r) => (
+      <article class="reply">
+        <p class="they">“{pick(lang, r, 'they')}”</p>
+        <p class="you"><span>{t(lang, 'youSay')}</span>{pick(lang, r, 'funny')}</p>
+        <p class="firm"><span>{t(lang, 'land')}</span>{pick(lang, r, 'firm')}</p>
+        <p class="fact"><span>{t(lang, 'realFact')}</span>{pick(lang, r, 'fact')}</p>
+        <p class="fr"><strong>FR</strong>{r.fr}</p>
+        <button class="make" type="button" data-make={r.slug} data-they={pick(lang, r, 'they')}>{t(lang, 'makeAnim')}</button>
+      </article>
+    ))}
+  </div>
+</section>
+
+<section class="contributors">
+  <p class="kicker">{t(lang, 'contribKicker')}</p>
+  <h2>{t(lang, 'contribTitle')}</h2>
+  <p class="sub">{t(lang, 'contribSub')}</p>
+  <div class="contrib-row">
+    {contributors.map((c) => (
+      <a class="contrib" href={c.url} target="_blank" rel="noopener">
+        <img src={c.avatar} alt={`@${c.login}`} width="40" height="40" loading="lazy" decoding="async">
+        <span>@{c.login}</span>
+      </a>
+    ))}
+  </div>
+  <p><a class="btn ghost" href="https://github.com/3MetasOS/colombia4real" target="_blank" rel="noopener">{t(lang, 'contribBtn')}</a></p>
+</section>
+
+<div class="player" id="player" hidden role="dialog" aria-modal="true" aria-label={t(lang, 'genTitle')}>
+  <div class="player-window">
+    <button class="player-close" id="player-close" type="button" aria-label={lang === 'es' ? 'Cerrar' : 'Close'}>×</button>
+    <p class="player-brand">Colombia<span>4real</span></p>
+    <p class="player-step" id="player-step">{t(lang, 'step0')}</p>
+    <div class="fake-search"><span id="typed"></span><span class="caret"></span></div>
+    <button class="fake-btn" id="fake-btn" type="button" tabindex="-1">{t(lang, 'askBtn')}</button>
+    <div class="player-result" id="player-result" hidden>
+      <p class="you-say" id="result-funny"></p>
+      <p class="result-fact" id="result-fact"></p>
+      <p class="result-foot">{t(lang, 'resultFoot')}<a href="#frases" id="result-more">{t(lang, 'seeReal')}</a></p>
+    </div>
+    <div class="cursor" id="cursor" aria-hidden="true">➤</div>
+  </div>
+</div>
+
+<script type="application/json" id="facts-data" set:html={JSON.stringify(factsClient)} />
+<script type="application/json" id="replies-data" set:html={JSON.stringify({ replies: repliesClient, generic, strings: playerStrings })} />
+<script>
+  import '../scripts/site.ts';
+</script>

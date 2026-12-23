@@ -1,7 +1,8 @@
-# Cloudflare Pages — static site, no build step.
+# Cloudflare Pages — Astro static site.
 # Dashboard: Workers & Pages > Create > Pages > Connect to Git >
-# 3MetasOS/colombia4real, framework preset None, build command empty,
-# build output directory: /
+# 3MetasOS/colombia4real, framework preset Astro (or None),
+# build command: npm run build
+# build output directory: dist
 name = "colombia4real"
-pages_build_output_dir = "."
+pages_build_output_dir = "dist"
 compatibility_date = "2026-12-23"
