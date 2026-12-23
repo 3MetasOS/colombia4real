@@ -47,7 +47,27 @@ const assets = es ? [
   ['/share/invite-sticker-es-whatsapp.webp', 'Sticker WhatsApp (español)', 'Parserito, parserita'],
   ['/share/invite-social-es-square.png', 'Imagen cuadrada (español)', 'Parserito, parserita'],
 ];
+
+const printKit = [
+  ['sticker-round-3in-en-parserito', 'Round sticker 3 in — parserito', 'Sticker redondo 3 in — parserito'],
+  ['sticker-round-3in-en-parserita', 'Round sticker 3 in — parserita', 'Sticker redondo 3 in — parserita'],
+  ['sticker-rect-4x3in-en', 'Sticker 4×3 in (English)', 'Sticker 4×3 in (inglés)'],
+  ['sticker-rect-4x3in-es', 'Sticker 4×3 in (español)', 'Sticker 4×3 in (español)'],
+  ['sticker-sheet-letter', 'Sticker sheet — US Letter', 'Hoja de stickers — Carta'],
+  ['sticker-sheet-a4', 'Sticker sheet — A4', 'Hoja de stickers — A4'],
+  ['flyer-letter-en', 'Flyer Letter front/back (English)', 'Volante Carta frente/reverso (inglés)'],
+  ['flyer-letter-es', 'Flyer Letter front/back (español)', 'Volante Carta frente/reverso (español)'],
+  ['flyer-a5-en', 'Flyer A5 front/back (English)', 'Volante A5 frente/reverso (inglés)'],
+  ['handout-half-letter-en', 'Handout card 8.5×5.5 in', 'Tarjeta para eventos 8.5×5.5 in'],
+  ['handout-a6-en', 'Handout card A6', 'Tarjeta para eventos A6'],
+  ['magnet-3.5x2in-en', 'Magnet 3.5×2 in', 'Imán 3.5×2 in'],
+  ['magnet-4x3in-en', 'Magnet 4×3 in (English)', 'Imán 4×3 in (inglés)'],
+  ['magnet-4x3in-es', 'Magnet 4×3 in (español)', 'Imán 4×3 in (español)'],
+  ['table-tent-letter-en', 'Desk tent — Letter fold (English)', 'Letrero de escritorio — Carta (inglés)'],
+  ['table-tent-letter-es', 'Desk tent — Letter fold (español)', 'Letrero de escritorio — Carta (español)'],
+];
 ---
+
 <section class="page-hero">
   <p class="kicker">{es ? 'No la serie. El país y su gente buena.' : 'Not the series. The country. Its good people.'}</p>
   <h1>{es ? 'Comparte Colombia de verdad' : 'Share Colombia 4real'}</h1>
@@ -87,5 +107,24 @@ const assets = es ? [
   <p class="sub" style="margin-top:1.5rem">
     <a href="/share/invite-copy.md" download>{es ? 'Todos los textos en un archivo (.md)' : 'All texts in one file (.md)'}</a>
   </p>
+</section>
+
+<section>
+  <h2>{es ? 'Kit imprimible: stickers, volantes e imanes' : 'Print kit: stickers, flyers and magnets'}</h2>
+  <p class="sub">{es
+    ? 'PDF listos para imprimir y pedir en cualquier imprenta (Sticker Mule, Vistaprint, la de tu barrio) para eventos, aulas y espacios de trabajo. Vector CMYK con 3 mm de sangrado; sube el PDF tal cual y elige el tamaño que coincide con el archivo. Stickers: mate e impermeables. Gratis para imprimir y compartir; venderlos como mercancía requiere la palabra de los mantenedores.'
+    : 'Print-ready PDFs to order from any print shop (Sticker Mule, Vistaprint, your local printer) for events, classrooms and workspaces. CMYK vector with 0.125 in bleed; upload the PDF as-is and choose the size matching the file. Stickers: matte and weatherproof. Free to print and share; selling them as merch needs the maintainers’ word.'}</p>
+  <p style="margin:1rem 0"><a class="btn" href="/share/print/colombia4real-print-kit.zip" download>{es ? 'Descargar el kit completo (.zip)' : 'Download the full kit (.zip)'}</a>
+  {' '}<a href="/share/print/PRINT-README.md" download>{es ? 'Guía de impresión' : 'Printing guide'}</a></p>
+  <div class="teaser-grid">
+    {printKit.map(([slug, en, esTitle]) => (
+      <article class="teaser">
+        <img src={`/share/print/previews/${slug}-1.png`} alt={es ? esTitle : en} width="300" height="300" loading="lazy" decoding="async"
+             style="width:100%;height:auto;border-radius:14px;border:1px solid var(--line,#E4DCC8)">
+        <h3>{es ? esTitle : en}</h3>
+        <p style="margin-top:.7rem"><a class="btn ghost" href={`/share/print/${slug}.pdf`} download>{es ? 'Descargar PDF' : 'Download PDF'}</a></p>
+      </article>
+    ))}
+  </div>
 </section>
 <script>import '../scripts/site.ts';</script>
