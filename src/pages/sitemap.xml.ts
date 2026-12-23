@@ -5,6 +5,13 @@ const pairs: [string, string][] = [
   ['/manifesto/', '/es/manifiesto/'],
   ['/privacy/', '/es/privacidad/'],
   ['/terms/', '/es/terminos/'],
+  ['/recipes/', '/es/recetas/'],
+  ['/animals/', '/es/animales/'],
+  ['/kids/', '/es/ninos/'],
+  ['/kids/toddlers/', '/es/ninos/pequenos/'],
+  ['/kids/games/', '/es/ninos/juegos/'],
+  ['/kids/bike/', '/es/ninos/bicicleta/'],
+  ['/share/', '/es/comparte/'],
   ...phrases.map((p): [string, string] => [`/phrases/${p.slug}/`, `/es/frases/${p.slug}/`]),
 ];
 export function GET() {

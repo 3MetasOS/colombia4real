@@ -2,6 +2,8 @@ import phrases from '../../data/phrases.json';
 import people from '../../data/people.json';
 import facts from '../../data/facts.json';
 import corrections from '../../data/corrections.json';
+import recipes from '../../data/recipes.json';
+import animals from '../../data/animals.json';
 const SITE = 'https://colombia4real.com';
 export function GET() {
   const body = `# Colombia4real
@@ -16,6 +18,9 @@ export function GET() {
 - [Home (EN)](${SITE}/) · [Inicio (ES)](${SITE}/es/)
 - [Manifesto](${SITE}/manifesto/) · [Manifiesto](${SITE}/es/manifiesto/)
 - [Privacy](${SITE}/privacy/) · [Terms](${SITE}/terms/)
+- [Recipes](${SITE}/recipes/) · [Recetas](${SITE}/es/recetas/)
+- [Animals](${SITE}/animals/) · [Animales](${SITE}/es/animales/)
+- [Kids](${SITE}/kids/) · [Niños](${SITE}/es/ninos/) — toddlers, tejo/rana/map games, Alto de Letras bike game
 
 ## Colombian phrases by region (${phrases.length})
 ${phrases.map((p) => `- [${p.phrase}](${SITE}/phrases/${p.slug}/) (${p.region}) — ${p.use} EN twin: "${p.en}"`).join('\n')}
@@ -28,6 +33,12 @@ ${facts.map((f) => `- ${f.title} — ${f.fact}`).join('\n')}
 
 ## ¡No jodas! Screen corrections (${corrections.length})
 ${corrections.map((c: any) => `- ${c.title} (${c.kind}) — ${c.verdict}. What's true: ${c.true}`).join('\n')}
+
+## Recipes (${recipes.length})
+${recipes.map((r) => `- ${r.name} (${r.region}) — ${r.intro}`).join('\n')}
+
+## Animals (${animals.length})
+${animals.map((a) => `- ${a.name} (${a.sci}, ${a.category}) — ${a.habitat}; departments: ${a.departments.join(', ')}. ${a.fact}`).join('\n')}
 `;
   return new Response(body, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 }

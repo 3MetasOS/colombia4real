@@ -1,0 +1,18 @@
+---
+import Base from '../../../layouts/Base.astro';
+import RecipesPage from '../../../components/RecipesPage.astro';
+import recipes from '../../../../data/recipes.json';
+const jsonLd = recipes.map((r) => ({
+  '@context': 'https://schema.org', '@type': 'Recipe', name: r.name_es,
+  description: r.intro_es, recipeCuisine: 'Colombiana', recipeCategory: r.type_es,
+  recipeYield: `${r.servings} porciones`,
+  recipeIngredient: r.ingredients_es,
+  recipeInstructions: r.steps_es.map((s) => ({ '@type': 'HowToStep', text: s })),
+  author: { '@type': 'Organization', name: 'Colombia4real' },
+}));
+---
+<Base lang="es" title="Recetas colombianas — arepas, bandeja paisa, ajiaco | Colombia4real"
+  description="Seis recetas colombianas escritas en nuestras palabras: arepas, bandeja paisa, ajiaco bogotano, empanadas, patacones y agua de panela, cada una con su región y su historia."
+  path="/es/recetas/" altPath="/recipes/" jsonLd={jsonLd}>
+  <RecipesPage lang="es" />
+</Base>

@@ -1,0 +1,9 @@
+---
+import Base from '../../layouts/Base.astro';
+import Teens from '../../components/Teens.astro';
+const jsonLd = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Ride Alto de Letras — bike climb game', inLanguage: 'en',
+  audience: { '@type': 'PeopleAudience', suggestedMinAge: 12 } }];
+---
+<Base lang="en" title="Ride Alto de Letras — bike climb game | Colombia4real" description="Pedal up Alto de Letras (80 km to 3,679 m), Alto de la Línea or Alto de Patios. Gears, gradient, stamina and a yellow butterfly escort." path="/kids/bike/" altPath="/es/ninos/bicicleta/" jsonLd={jsonLd}>
+  <Teens lang="en" />
+</Base>

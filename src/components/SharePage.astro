@@ -1,0 +1,91 @@
+---
+import type { Lang } from '../i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const es = lang === 'es';
+const variants = es ? [
+  ['Versión parserito (él)', 'Parserito, te invito a conocer Colombia de verdad. 🇨🇴🦋 No la serie, el país. Sin debatir, solo mira y me cuentas qué te sorprendió: colombia4real.com'],
+  ['Versión parserita (ella)', 'Parserita, te invito a conocer Colombia de verdad. 🇨🇴🦋 No la serie, el país. Sin debatir, solo mira y me cuentas qué te sorprendió: colombia4real.com'],
+  ['La principal, con cariño (ambos)', 'Parserito, parserita: te invito a conocer Colombia de verdad. 🇨🇴🦋\nNo la serie, el país: cómo hablamos, la gente, la comida, las mariposas y lo que las películas cuentan mal. Sin debatir, solo mira y me cuentas qué te sorprendió: colombia4real.com'],
+  ['Respuesta amable a un comentario', 'Parserito, sin debatir 🙂 te invito a conocer Colombia de verdad, no la de la serie: colombia4real.com'],
+  ['Corto', 'Te invito a conocer Colombia 4real: no la serie, el país. 🇨🇴🦋 colombia4real.com'],
+  ['Medio, para redes', 'El mundo conoció a Colombia por un cartel. Conoce el país. 🇨🇴\nTe invito a conocer Colombia 4real: cómo hablamos de verdad, la gente que cambió la ciencia y la música, la comida, las aves y mariposas, y las escenas de películas que nunca pasaron aquí.\nSin discutir, solo una invitación a mirar de nuevo: colombia4real.com\n#Colombia4real #Colombia'],
+] : [
+  ['Parserito version (the main one)', 'Parserito, I invite you to know Colombia 4real. 🇨🇴🦋 Not the series, the country. No debate, just take a look and tell me what surprised you: colombia4real.com'],
+  ['Parserita version', 'Parserita, I invite you to know Colombia 4real. 🇨🇴🦋 Not the series, the country. No debate, just take a look and tell me what surprised you: colombia4real.com'],
+  ['Keeping the parcero (both)', 'Parserito, parserita — that\'s how we say "my friend" back home. I invite you to know Colombia for real: not the series, the country. colombia4real.com 🦋'],
+  ['Gentle reply to a stereotype comment', 'No debate from me 🙂 I just invite you to know Colombia 4real — not the series, the country. Phrases, people, recipes, animals and the stories movies get wrong. Take a look and tell me what surprised you: colombia4real.com'],
+  ['Short', 'I invite you to know Colombia 4real — not the series, the country. 🇨🇴🦋 colombia4real.com'],
+  ['For someone who watched Narcos', 'If Narcos is your picture of Colombia, I get it — that\'s what the world was shown. I invite you to know Colombia 4real, the country behind the series: colombia4real.com'],
+  ['WhatsApp / DM to a friend', 'Hey! We made something I think you\'ll like: Colombia 4real — the real country, not the series. Phrases with stickers, recipes, games for kids, and the movie errors explained. Have a look: colombia4real.com 🦋'],
+  ['Medium, for social posts', 'The world met Colombia through a cartel. Meet the country. 🇨🇴\nI invite you to know Colombia 4real: how we actually talk, the people who changed science and music, the food, the birds and butterflies, and the movie scenes that never happened here.\nNo argument, just an invitation to look again: colombia4real.com\n#Colombia4real #Colombia #KnowColombia'],
+  ['Français — court', 'Je t\'invite à connaître la Colombie 4real — pas la série, le pays. 🇨🇴🦋 colombia4real.com'],
+];
+const assets = es ? [
+  ['/share/invite-sticker-parserito-whatsapp.webp', 'Sticker WhatsApp — parserito', 'Versión para él'],
+  ['/share/invite-sticker-parserita-whatsapp.webp', 'Sticker WhatsApp — parserita', 'Versión para ella'],
+  ['/share/invite-sticker-parserito-imessage.png', 'Sticker iMessage — parserito', 'Versión para él'],
+  ['/share/invite-sticker-parserita-imessage.png', 'Sticker iMessage — parserita', 'Versión para ella'],
+  ['/share/invite-social-parserito-square.png', 'Imagen cuadrada — parserito', 'Para Instagram y estados'],
+  ['/share/invite-social-parserita-square.png', 'Imagen cuadrada — parserita', 'Para Instagram y estados'],
+  ['/share/invite-sticker-es-whatsapp.webp', 'Sticker WhatsApp (ambos)', 'Parserito, parserita'],
+  ['/share/invite-sticker-es-imessage.png', 'Sticker iMessage (español)', 'Parserito, parserita'],
+  ['/share/invite-social-es-square.png', 'Imagen cuadrada (español)', 'Para Instagram y estados'],
+  ['/share/invite-sticker-whatsapp.webp', 'Sticker WhatsApp (English)', 'I invite you to know'],
+  ['/share/invite-social-1200x630.png', 'Imagen social 1200×630 (English)', 'Para enlaces y X'],
+] : [
+  ['/share/invite-sticker-en-parserito-whatsapp.webp', 'WhatsApp sticker — parserito', 'The main one, for him'],
+  ['/share/invite-sticker-en-parserita-whatsapp.webp', 'WhatsApp sticker — parserita', 'For her'],
+  ['/share/invite-sticker-en-parserito-imessage.png', 'iMessage sticker — parserito', 'The main one, for him'],
+  ['/share/invite-sticker-en-parserita-imessage.png', 'iMessage sticker — parserita', 'For her'],
+  ['/share/invite-social-en-parserito-square.png', 'Square image — parserito', 'For Instagram and statuses'],
+  ['/share/invite-social-en-parserita-square.png', 'Square image — parserita', 'For Instagram and statuses'],
+  ['/share/invite-sticker-whatsapp.webp', 'WhatsApp sticker (generic)', '512×512 WebP'],
+  ['/share/invite-sticker-imessage.png', 'iMessage sticker', '618×618 PNG'],
+  ['/share/invite-social-1200x630.png', 'Social image 1200×630', 'For links and X'],
+  ['/share/invite-social-square.png', 'Square image 1080×1080', 'For Instagram and statuses'],
+  ['/share/invite-sticker-es-whatsapp.webp', 'Sticker WhatsApp (español)', 'Parserito, parserita'],
+  ['/share/invite-social-es-square.png', 'Imagen cuadrada (español)', 'Parserito, parserita'],
+];
+---
+<section class="page-hero">
+  <p class="kicker">{es ? 'Sin debatir, invitando' : 'No debate, just an invitation'}</p>
+  <h1>{es ? 'Comparte Colombia de verdad' : 'Share Colombia 4real'}</h1>
+  <p class="sub">{es
+    ? 'Cuando alguien repita el estereotipo, no pelees: invítalo a mirar de nuevo. Copia un texto, manda el sticker, deja que el país hable.'
+    : 'When someone repeats the stereotype, don\'t argue: invite them to look again. Copy a text, send the sticker, let the country speak.'}</p>
+</section>
+
+<section>
+  <h2>{es ? 'Textos listos para copiar' : 'Copy-ready texts'}</h2>
+  <div class="reply-grid">
+    {variants.map(([title, text]) => (
+      <article class="reply">
+        <p class="they" style="color:var(--ink)">{title}</p>
+        <p style="white-space:pre-line">{text}</p>
+        <button class="make" type="button" data-copy-credit={text} data-copied={es ? '¡Copiado!' : 'Copied!'}>
+          {es ? 'Copiar texto' : 'Copy text'}
+        </button>
+      </article>
+    ))}
+  </div>
+</section>
+
+<section>
+  <h2>{es ? 'Stickers e imágenes' : 'Stickers and images'}</h2>
+  <div class="teaser-grid">
+    {assets.map(([href, title, sub]) => (
+      <article class="teaser">
+        <img src={href} alt={title} width="240" height="240" loading="lazy" decoding="async"
+             style="width:100%;height:auto;border-radius:14px;background:repeating-conic-gradient(#EEE4D2 0 25%,#FFFDF7 0 50%) 0 0/16px 16px">
+        <h3>{title}</h3>
+        <p>{sub}</p>
+        <p style="margin-top:.7rem"><a class="btn ghost" href={href} download>{es ? 'Descargar' : 'Download'}</a></p>
+      </article>
+    ))}
+  </div>
+  <p class="sub" style="margin-top:1.5rem">
+    <a href="/share/invite-copy.md" download>{es ? 'Todos los textos en un archivo (.md)' : 'All texts in one file (.md)'}</a>
+  </p>
+</section>
+<script>import '../scripts/site.ts';</script>

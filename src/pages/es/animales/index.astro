@@ -1,0 +1,8 @@
+---
+import Base from '../../../layouts/Base.astro';
+import AnimalsPage from '../../../components/AnimalsPage.astro';
+const jsonLd = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Animales de Colombia — aves, mariposas y ranas', inLanguage: 'es' }];
+---
+<Base lang="es" title="Animales de Colombia — aves, mariposas y ranas | Colombia4real" description="Doce animales colombianos: cóndor de los Andes, morfo azul, rana dorada venenosa y más, con su hábitat, sus departamentos y su historia." path="/es/animales/" altPath="/animals/" jsonLd={jsonLd}>
+  <AnimalsPage lang="es" />
+</Base>

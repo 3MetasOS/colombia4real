@@ -1,0 +1,51 @@
+---
+import type { Lang } from '../i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const es = lang === 'es';
+const animals = es
+  ? [['🦜','Guacamaya'],['🐸','Rana'],['🦋','Mariposa'],['🐢','Tortuga'],['🐒','Mono'],['🦩','Flamenco']]
+  : [['🦜','Macaw'],['🐸','Frog'],['🦋','Butterfly'],['🐢','Turtle'],['🐒','Monkey'],['🦩','Flamingo']];
+const peek = es
+  ? [['🦥','Perezoso'],['🦜','Guacamaya'],['🐸','Rana'],['🦋','Mariposa']]
+  : [['🦥','Sloth'],['🦜','Macaw'],['🐸','Frog'],['🦋','Butterfly']];
+---
+<section class="page-hero">
+  <p class="kicker">{es ? '2 a 4 años' : 'Ages 2–4'}</p>
+  <h1>{es ? '¡Toca y mira!' : 'Tap and see!'}</h1>
+  <p class="sub">{es ? 'Animales que saltan, globos de la bandera y una mariposa amarilla que te sigue. Toca todo: aquí no se pierde.' : 'Animals that bounce, flag-colour balloons and a yellow butterfly that follows you. Tap everything: nobody loses here.'}</p>
+  <p><button class="btn ghost" id="sound-toggle" type="button" aria-pressed="true">{es ? '🔊 Sonido' : '🔊 Sound'}</button></p>
+</section>
+
+<section class="game" aria-label={es ? 'Animales que saltan' : 'Bouncing animals'}>
+  <h2>{es ? 'Toca los animales' : 'Tap the animals'}</h2>
+  <div class="toddler-grid" id="toddler-animals">
+    {animals.map(([e, n]) => (
+      <button class="toddler-btn" type="button" data-name={n}><span class="big" aria-hidden="true">{e}</span>{n}</button>
+    ))}
+  </div>
+  <p class="feedback" id="toddler-word" aria-live="polite"></p>
+</section>
+
+<section class="game" aria-label={es ? 'Globos de la bandera' : 'Flag balloons'}>
+  <h2>{es ? 'Globos amarillo, azul y rojo' : 'Yellow, blue and red balloons'}</h2>
+  <p class="sub">{es ? 'Toca un globo y mira qué pasa. Vuelven solos.' : 'Tap a balloon and see what happens. They come back by themselves.'}</p>
+  <div class="balloon-field" id="balloon-field"></div>
+</section>
+
+<section class="game" aria-label={es ? 'Sigue la mariposa' : 'Follow the butterfly'}>
+  <h2>{es ? 'La mariposa te sigue' : 'The butterfly follows you'}</h2>
+  <p class="sub">{es ? 'Mueve el dedo o el mouse en el cielo.' : 'Move your finger or mouse around the sky.'}</p>
+  <div class="follow-field" id="follow-field"><div class="follow-butterfly" id="follow-butterfly" aria-hidden="true">🦋</div></div>
+</section>
+
+<section class="game" aria-label={es ? '¿Quién se esconde?' : 'Who is hiding?'}>
+  <h2>{es ? '¿Quién se esconde en las hojas?' : 'Who is hiding in the leaves?'}</h2>
+  <div class="peek-grid" id="peek-grid">
+    {peek.map(([e, n]) => (
+      <button class="peek" type="button" data-emoji={e} data-name={n} aria-label={es ? 'Hoja: toca para ver quién se esconde' : 'Leaf: tap to see who is hiding'}>🍃</button>
+    ))}
+  </div>
+  <p class="feedback" id="peek-word" aria-live="polite"></p>
+</section>
+<script>import '../scripts/toddlers.ts';</script>

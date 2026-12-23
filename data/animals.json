@@ -1,0 +1,253 @@
+[
+ {
+  "slug": "andean-condor",
+  "emoji": "🦅",
+  "category": "Birds",
+  "name": "Andean condor",
+  "name_es": "Cóndor de los Andes",
+  "sci": "Vultur gryphus",
+  "habitat": "High Andes and páramo",
+  "habitat_es": "Alta montaña andina y páramo",
+  "departments": [
+   "Boyacá",
+   "Cundinamarca",
+   "Tolima",
+   "Huila",
+   "Cauca",
+   "Nariño",
+   "Santander"
+  ],
+  "fact": "Colombia's national bird and one of the largest flying birds on Earth, with a wingspan over 3 metres. It rides thermal currents and can soar for hours without flapping.",
+  "fact_es": "Ave nacional de Colombia y una de las aves voladoras más grandes del planeta, con más de 3 metros de envergadura. Aprovecha las corrientes térmicas y planea horas sin batir las alas.",
+  "status": "Vulnerable; reintroduction programmes release captive-bred condors in the Colombian Andes.",
+  "status_es": "Vulnerable; hay programas de reintroducción en los Andes colombianos."
+ },
+ {
+  "slug": "sword-billed-hummingbird",
+  "emoji": "🐦",
+  "category": "Birds",
+  "name": "Sword-billed hummingbird",
+  "name_es": "Colibrí picoespada",
+  "sci": "Ensifera ensifera",
+  "habitat": "Andean cloud forest",
+  "habitat_es": "Bosque nublado andino",
+  "departments": [
+   "Cundinamarca",
+   "Boyacá",
+   "Antioquia",
+   "Caldas",
+   "Tolima"
+  ],
+  "fact": "The only bird whose beak is longer than its body. It reaches nectar in long trumpet flowers no other hummingbird can use — and grooms its feathers with its feet.",
+  "fact_es": "La única ave con el pico más largo que el cuerpo. Alcanza el néctar de flores largas que ningún otro colibrí puede usar, y se acicala con las patas.",
+  "status": "Least concern, but depends on intact cloud forest.",
+  "status_es": "Preocupación menor, pero depende del bosque nublado intacto."
+ },
+ {
+  "slug": "scarlet-macaw",
+  "emoji": "🦜",
+  "category": "Birds",
+  "name": "Scarlet macaw",
+  "name_es": "Guacamaya roja",
+  "sci": "Ara macao",
+  "habitat": "Amazon and Orinoco lowland forest",
+  "habitat_es": "Selva baja amazónica y del Orinoco",
+  "departments": [
+   "Amazonas",
+   "Guaviare",
+   "Caquetá",
+   "Meta",
+   "Vichada"
+  ],
+  "fact": "Pairs mate for life and fly long distances between fruiting trees, scattering seeds across the forest. Their calls carry for kilometres.",
+  "fact_es": "Las parejas duran de por vida y vuelan largas distancias entre árboles frutales, regando semillas por la selva. Su grito se oye a kilómetros.",
+  "status": "Least concern globally; threatened locally by capture for the pet trade.",
+  "status_es": "Preocupación menor global; amenazada localmente por la captura para mascotas."
+ },
+ {
+  "slug": "keel-billed-toucan",
+  "emoji": "🦤",
+  "category": "Birds",
+  "name": "Keel-billed toucan",
+  "name_es": "Tucán picoiris",
+  "sci": "Ramphastos sulfuratus",
+  "habitat": "Caribbean and Pacific lowland forest",
+  "habitat_es": "Selva baja caribeña y pacífica",
+  "departments": [
+   "Chocó",
+   "Antioquia",
+   "Córdoba",
+   "Bolívar",
+   "La Guajira"
+  ],
+  "fact": "That enormous rainbow bill is mostly hollow keratin — light enough to toss fruit back into its throat with a flick of the head.",
+  "fact_es": "Ese pico enorme y arcoíris es casi todo queratina hueca: tan liviano que lanza la fruta a la garganta con un giro de cabeza.",
+  "status": "Least concern; a forest-health indicator where it still calls.",
+  "status_es": "Preocupación menor; indicador de bosque sano donde aún canta."
+ },
+ {
+  "slug": "blue-morpho",
+  "emoji": "🦋",
+  "category": "Butterflies",
+  "name": "Blue morpho",
+  "name_es": "Morfo azul",
+  "sci": "Morpho helenor",
+  "habitat": "Lowland and foothill forest, river edges",
+  "habitat_es": "Selva baja y piedemonte, bordes de río",
+  "departments": [
+   "Magdalena",
+   "Antioquia",
+   "Meta",
+   "Caquetá",
+   "Amazonas",
+   "Chocó"
+  ],
+  "fact": "The blue is not pigment — microscopic ridges on the wing scales bend light into iridescent blue. Closed, the wings are brown with eyespots: a disappearing act.",
+  "fact_es": "El azul no es pigmento: crestas microscópicas en las escamas doblan la luz hasta volverla azul iridiscente. Cerradas, las alas son cafés con ojos falsos: un truco de desaparición.",
+  "status": "Common where forest stands; Colombia holds some 3,640 butterfly species, more than any other country.",
+  "status_es": "Común donde queda bosque; Colombia tiene unas 3.640 especies de mariposas, más que cualquier país."
+ },
+ {
+  "slug": "owl-butterfly",
+  "emoji": "🦋",
+  "category": "Butterflies",
+  "name": "Owl butterfly",
+  "name_es": "Mariposa búho",
+  "sci": "Caligo memnon",
+  "habitat": "Forest shade, banana and plantain groves",
+  "habitat_es": "Sombra de bosque, platanales",
+  "departments": [
+   "Valle del Cauca",
+   "Antioquia",
+   "Santander",
+   "Meta",
+   "Cundinamarca"
+  ],
+  "fact": "Each hindwing carries a giant eyespot that mimics an owl's face, startling predators. It flies at dawn and dusk and loves fermenting fruit.",
+  "fact_es": "Cada ala trasera lleva un ojo gigante que imita la cara de un búho y espanta depredadores. Vuela al amanecer y al atardecer y ama la fruta fermentada.",
+  "status": "Least concern; a garden visitor across the coffee country.",
+  "status_es": "Preocupación menor; visita jardines de la zona cafetera."
+ },
+ {
+  "slug": "glasswing",
+  "emoji": "🫧",
+  "category": "Butterflies",
+  "name": "Glasswing butterfly",
+  "name_es": "Mariposa de cristal",
+  "sci": "Greta oto",
+  "habitat": "Cloud forest and forest edges",
+  "habitat_es": "Bosque nublado y bordes de bosque",
+  "departments": [
+   "Antioquia",
+   "Caldas",
+   "Risaralda",
+   "Cundinamarca",
+   "Boyacá"
+  ],
+  "fact": "Its wings are transparent — the tissue between the veins carries almost no scales, so light passes straight through and predators see the forest behind it.",
+  "fact_es": "Sus alas son transparentes: el tejido entre las venas casi no tiene escamas, la luz pasa derecho y el depredador ve el bosque detrás.",
+  "status": "Not formally assessed; tied to humid forest health.",
+  "status_es": "Sin evaluación formal; depende de la salud del bosque húmedo."
+ },
+ {
+  "slug": "yellow-sulphur",
+  "emoji": "💛",
+  "category": "Butterflies",
+  "name": "Cloudless sulphur",
+  "name_es": "Mariposa azufre",
+  "sci": "Phoebis sennae",
+  "habitat": "Gardens, dry forest and open country",
+  "habitat_es": "Jardines, bosque seco y campo abierto",
+  "departments": [
+   "Atlántico",
+   "Bolívar",
+   "Valle del Cauca",
+   "Tolima",
+   "Huila",
+   "Santander"
+  ],
+  "fact": "A strong, fast flier that migrates in yellow clouds. Yellow butterflies are Colombia's unofficial emblem — literature made them famous, the country made them everywhere.",
+  "fact_es": "Voladora fuerte y rápida que migra en nubes amarillas. Las mariposas amarillas son el emblema no oficial de Colombia: la literatura las hizo famosas, el país las puso en todas partes.",
+  "status": "Common and widespread.",
+  "status_es": "Común y extendida."
+ },
+ {
+  "slug": "golden-poison-frog",
+  "emoji": "🐸",
+  "category": "Frogs",
+  "name": "Golden poison frog",
+  "name_es": "Rana dorada venenosa",
+  "sci": "Phyllobates terribilis",
+  "habitat": "Pacific rainforest of the Chocó region",
+  "habitat_es": "Selva pacífica de la región del Chocó",
+  "departments": [
+   "Cauca",
+   "Valle del Cauca"
+  ],
+  "fact": "One of the most poisonous animals on Earth, and only about 5 cm long. Its skin alkaloids come from its diet of ants and mites — captive frogs fed differently lose the poison.",
+  "fact_es": "Uno de los animales más venenosos del planeta, con apenas 5 cm. Los alcaloides de su piel vienen de su dieta de hormigas y ácaros: en cautiverio, con otra dieta, pierde el veneno.",
+  "status": "Endangered; its whole wild range is a small patch of Pacific forest.",
+  "status_es": "En peligro; todo su rango silvestre es un pedazo pequeño de selva pacífica."
+ },
+ {
+  "slug": "red-eyed-tree-frog",
+  "emoji": "🐸",
+  "category": "Frogs",
+  "name": "Red-eyed tree frog",
+  "name_es": "Rana arbórea de ojos rojos",
+  "sci": "Agalychnis callidryas",
+  "habitat": "Humid lowland forest near ponds",
+  "habitat_es": "Selva baja húmeda cerca de charcas",
+  "departments": [
+   "Chocó",
+   "Antioquia",
+   "Córdoba"
+  ],
+  "fact": "By day it sleeps folded and green under a leaf. Startled, it flashes scarlet eyes and blue flanks — a split-second of confusion that buys its escape.",
+  "fact_es": "De día duerme doblada y verde bajo una hoja. Si la asustan, muestra ojos escarlata y costados azules: un segundo de confusión que le compra la huida.",
+  "status": "Least concern where lowland forest remains.",
+  "status_es": "Preocupación menor donde queda selva baja."
+ },
+ {
+  "slug": "glass-frog",
+  "emoji": "🫥",
+  "category": "Frogs",
+  "name": "Glass frog",
+  "name_es": "Rana de cristal",
+  "sci": "Centrolene spp.",
+  "habitat": "Cloud-forest streams",
+  "habitat_es": "Quebradas de bosque nublado",
+  "departments": [
+   "Antioquia",
+   "Chocó",
+   "Valle del Cauca",
+   "Risaralda",
+   "Cauca"
+  ],
+  "fact": "Its belly skin is transparent — you can watch its heart beat. Males guard eggs glued under leaves above streams until tadpoles drop into the water.",
+  "fact_es": "La piel de su barriga es transparente: se le ve latir el corazón. Los machos cuidan los huevos pegados bajo hojas sobre quebradas hasta que los renacuajos caen al agua.",
+  "status": "Many species threatened; Colombia is a world centre for glass frogs.",
+  "status_es": "Muchas especies amenazadas; Colombia es un centro mundial de ranas de cristal."
+ },
+ {
+  "slug": "harlequin-frog",
+  "emoji": "🎭",
+  "category": "Frogs",
+  "name": "Harlequin frog",
+  "name_es": "Rana arlequín",
+  "sci": "Atelopus spp.",
+  "habitat": "Andean and Sierra Nevada streams",
+  "habitat_es": "Quebradas andinas y de la Sierra Nevada",
+  "departments": [
+   "Magdalena",
+   "Cesar",
+   "Antioquia",
+   "Boyacá",
+   "Cundinamarca"
+  ],
+  "fact": "Day-active, jewel-coloured and slow-walking — harlequins advertise their skin toxins instead of hiding. Several Colombian species were rediscovered after being feared extinct.",
+  "fact_es": "Diurna, de colores joya y andar lento: la arlequín anuncia su veneno en vez de esconderse. Varias especies colombianas reaparecieron tras creerse extintas.",
+  "status": "Critically endangered as a group; rediscoveries drive protection.",
+  "status_es": "En peligro crítico como grupo; los redescubrimientos impulsan su protección."
+ }
+]

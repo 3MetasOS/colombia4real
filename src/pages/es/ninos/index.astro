@@ -1,0 +1,9 @@
+---
+import Base from '../../../layouts/Base.astro';
+import KidsHub from '../../../components/KidsHub.astro';
+const jsonLd = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Colombia para niños — juegos por edad', inLanguage: 'es',
+  audience: { '@type': 'PeopleAudience', suggestedMinAge: 12 } }];
+---
+<Base lang="es" title="Colombia para niños — juegos por edad | Colombia4real" description="Pequeños, niños y jóvenes: juegos y animaciones colombianas por edad. Tejo, rana, el mapa de departamentos, animales y la subida al Alto de Letras en bici." path="/es/ninos/" altPath="/kids/" jsonLd={jsonLd}>
+  <KidsHub lang="es" />
+</Base>

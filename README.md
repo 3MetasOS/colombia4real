@@ -53,6 +53,25 @@ and [terms](src/pages/terms.astro) in both languages.
    "Do you guys have buildings?"). Each card: what they say, a funny reply, a
    firmer reply for when it should land, the real fact, and the French version
    of the funny reply.
+8. **Recipes** (`/recipes/`, `/es/recetas/`) — six Colombian home recipes in
+   our own words (`data/recipes.json`): arepas, bandeja paisa, ajiaco,
+   empanadas, patacones, agua de panela. Original text only, per
+   CONTENT_RULES.md.
+9. **Animals** (`/animals/`, `/es/animales/`) — birds, butterflies and frogs
+   (`data/animals.json`) with habitat, departments and conservation notes.
+10. **Kids** (`/kids/`, `/es/ninos/`) — by age, animated with GSAP: toddlers
+    tap animals/balloons and follow the yellow butterfly; kids play tejo,
+    rana, put the 32 departments on a schematic tile map
+    (`data/departments.json`) and put each animal in its department;
+    teenagers ride Alto de Letras, La Línea or Patios by bike.
+11. **Share** (`/share/`, `/es/comparte/`) — invite kit: copy-ready texts
+    (EN/ES/FR, lead ES line "Parserito, parserita: te invito a conocer
+    Colombia de verdad"), invite stickers and social images in
+    `public/share/`, regenerable with `tools/make_share_kit.py`.
+    Tone: no debate, an invitation to look again.
+12. **Yellow butterflies** — on home load, GSAP flies five yellow butterflies
+    in to perch on container corners, wings fluttering for a while before
+    they settle. Decorative, reduced-motion safe.
 
 ## Editorial rules
 
@@ -69,7 +88,7 @@ and [terms](src/pages/terms.astro) in both languages.
 ## Working on it
 
 - Content lives in `data/*.json` (phrases, people, facts, corrections,
-  replies, gallery, contributors). Astro imports it directly — no generated
+  replies, gallery, contributors, recipes, animals, departments). Astro imports it directly — no generated
   data files.
 - Run locally: `npm install`, then `npm run dev`. Production build:
   `npm run build` → `dist/`.

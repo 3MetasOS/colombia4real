@@ -266,6 +266,29 @@ const stickersWa = t(lang, 'stickersWa').replace('<span id="pack-count"></span>'
   </div>
 </section>
 
+
+<section id="explore">
+  <p class="kicker">{lang === 'es' ? 'Y también' : 'And also'}</p>
+  <h2>{lang === 'es' ? 'Recetas, animales y juegos' : 'Recipes, animals and games'}</h2>
+  <div class="teaser-grid">
+    <a class="teaser" href={lang === 'es' ? '/es/recetas/' : '/recipes/'}>
+      <div class="big" aria-hidden="true">🫓</div>
+      <h3>{lang === 'es' ? 'Recetas colombianas' : 'Colombian recipes'}</h3>
+      <p>{lang === 'es' ? 'Arepas, bandeja paisa, ajiaco, empanadas: la cocina de casa, con su región y su historia.' : 'Arepas, bandeja paisa, ajiaco, empanadas: home cooking, with its region and its story.'}</p>
+    </a>
+    <a class="teaser" href={lang === 'es' ? '/es/animales/' : '/animals/'}>
+      <div class="big" aria-hidden="true">🦋</div>
+      <h3>{lang === 'es' ? 'Animales de Colombia' : 'Animals of Colombia'}</h3>
+      <p>{lang === 'es' ? 'Aves, mariposas y ranas: el cóndor, la morfo azul y la rana dorada, con su casa y su dato.' : 'Birds, butterflies and frogs: the condor, the blue morpho and the golden frog, with their home and story.'}</p>
+    </a>
+    <a class="teaser" href={lang === 'es' ? '/es/ninos/' : '/kids/'}>
+      <div class="big" aria-hidden="true">🎯</div>
+      <h3>{lang === 'es' ? 'Colombia para niños' : 'Colombia for kids'}</h3>
+      <p>{lang === 'es' ? 'Pequeños que tocan animales, niños que juegan tejo y rana, jóvenes que suben el Alto de Letras en bici.' : 'Toddlers tapping animals, kids playing tejo and rana, teenagers riding Alto de Letras.'}</p>
+    </a>
+  </div>
+</section>
+
 <section class="contributors">
   <p class="kicker">{t(lang, 'contribKicker')}</p>
   <h2>{t(lang, 'contribTitle')}</h2>
@@ -301,4 +324,10 @@ const stickersWa = t(lang, 'stickersWa').replace('<span id="pack-count"></span>'
 <script type="application/json" id="replies-data" set:html={JSON.stringify({ replies: repliesClient, generic, strings: playerStrings })} />
 <script>
   import '../scripts/site.ts';
+  const loadButterflies = () => import('../scripts/butterflies.ts');
+  if (document.readyState === 'complete') loadButterflies();
+  else window.addEventListener('load', () => {
+    if ('requestIdleCallback' in window) requestIdleCallback(loadButterflies, { timeout: 1500 });
+    else setTimeout(loadButterflies, 300);
+  }, { once: true });
 </script>

@@ -1,0 +1,264 @@
+[
+ {
+  "slug": "arepas",
+  "emoji": "🫓",
+  "name": "Arepas",
+  "name_es": "Arepas",
+  "region": "Nacional",
+  "type": "Breakfast & snacks",
+  "type_es": "Desayunos y antojos",
+  "time": "25 min",
+  "servings": 4,
+  "intro": "The corn cake that starts half the mornings in Colombia. Crisp outside, soft inside, ready for cheese, egg or whatever the fridge offers.",
+  "intro_es": "La torta de maíz que empieza media Colombia cada mañana. Crocante por fuera, suave por dentro, lista para queso, huevo o lo que haya en la nevera.",
+  "ingredients": [
+   "2 cups precooked white cornmeal (masarepa)",
+   "2½ cups warm water",
+   "1 tsp salt",
+   "1 tbsp butter or oil, plus more for the pan",
+   "Grated cheese or butter, to serve"
+  ],
+  "ingredients_es": [
+   "2 tazas de harina de maíz precocida (masarepa)",
+   "2½ tazas de agua tibia",
+   "1 cdta de sal",
+   "1 cda de mantequilla o aceite, y más para la sartén",
+   "Queso rallado o mantequilla, para servir"
+  ],
+  "steps": [
+   "Stir salt into the warm water, then mix in the cornmeal a little at a time until no dry pockets remain.",
+   "Rest 5 minutes; the dough should feel like soft playdough. Add a splash of water if it cracks.",
+   "Divide into 4 balls and flatten each into a disc about 1 cm thick, smoothing the edges with wet fingers.",
+   "Cook in a lightly oiled pan over medium heat, 5–7 minutes per side, until golden with toasted spots.",
+   "Split while hot and fill with butter or cheese. Eat immediately — arepas wait for no one."
+  ],
+  "steps_es": [
+   "Disuelve la sal en el agua tibia y agrega la harina poco a poco hasta que no queden partes secas.",
+   "Deja reposar 5 minutos; la masa debe sentirse como plastilina suave. Si se agrieta, añade un chorrito de agua.",
+   "Divide en 4 bolas y aplana cada una hasta un disco de 1 cm, alisando los bordes con los dedos mojados.",
+   "Cocina en sartén ligeramente engrasada a fuego medio, 5–7 minutos por lado, hasta dorar con manchas tostadas.",
+   "Ábrelas calientes y rellena con mantequilla o queso. A comer ya: las arepas no esperan a nadie."
+  ],
+  "note": "Every region argues its arepa is the real one — paisa, boyacense, de huevo from the Caribbean. The argument is part of the recipe.",
+  "note_es": "Cada región jura que su arepa es la verdadera: paisa, boyacense, de huevo en el Caribe. La discusión es parte de la receta."
+ },
+ {
+  "slug": "bandeja-paisa",
+  "emoji": "🍛",
+  "name": "Bandeja paisa",
+  "name_es": "Bandeja paisa",
+  "region": "Paisa",
+  "type": "Main dishes",
+  "type_es": "Platos fuertes",
+  "time": "1 h 30 min",
+  "servings": 4,
+  "intro": "Antioquia on a tray: beans, rice, ground beef, chicharrón, egg, plantain, arepa and avocado. Built for mountain appetites.",
+  "intro_es": "Antioquia en una bandeja: fríjoles, arroz, carne molida, chicharrón, huevo, plátano, arepa y aguacate. Hecha para apetitos de montaña.",
+  "ingredients": [
+   "2 cups red beans, soaked overnight (or 2 cans, drained)",
+   "1 green plantain, grated, plus 1 ripe plantain sliced",
+   "1 onion, 2 tomatoes, 2 garlic cloves, cumin, salt",
+   "500 g ground beef",
+   "300 g pork belly in strips, for chicharrón",
+   "4 eggs",
+   "Cooked white rice, small arepas and avocado, to serve"
+  ],
+  "ingredients_es": [
+   "2 tazas de fríjoles rojos remojados (o 2 latas escurridas)",
+   "1 plátano verde rallado y 1 maduro en tajadas",
+   "1 cebolla, 2 tomates, 2 dientes de ajo, comino, sal",
+   "500 g de carne molida",
+   "300 g de tocino en tiras, para el chicharrón",
+   "4 huevos",
+   "Arroz blanco, arepitas y aguacate, para servir"
+  ],
+  "steps": [
+   "Simmer beans with grated green plantain until tender and the broth turns thick, about 1 hour (20 minutes for canned).",
+   "Make a hogao: soften onion, tomato and garlic in oil with cumin and salt; stir half into the beans.",
+   "Brown the ground beef with the rest of the hogao until dry and crumbly.",
+   "Cook pork belly slowly in its own fat, then raise the heat until the skin puffs and crisps. Drain on paper.",
+   "Fry ripe plantain slices until caramelised; fry eggs sunny-side up.",
+   "Assemble on big trays: rice, beans, beef, chicharrón, plantain, egg on top, arepa and avocado at the side."
+  ],
+  "steps_es": [
+   "Cocina los fríjoles con el plátano verde rallado hasta que estén tiernos y el caldo espese, cerca de 1 hora (20 minutos si son de lata).",
+   "Haz un hogao: sofríe cebolla, tomate y ajo con comino y sal; mezcla la mitad con los fríjoles.",
+   "Dora la carne molida con el resto del hogao hasta que quede seca y suelta.",
+   "Cocina el tocino despacio en su grasa y luego sube el fuego hasta que la piel se infle y quede crocante. Escurre.",
+   "Fríe las tajadas de maduro hasta caramelizar; fríe los huevos con la yema blanda.",
+   "Sirve en bandejas grandes: arroz, fríjoles, carne, chicharrón, maduro, huevo encima, arepa y aguacate al lado."
+  ],
+  "note": "It began as fuel for muleteers and coffee workers. Nobody eats it daily — it is a celebration that happens to fit on a tray.",
+  "note_es": "Nació como combustible de arrieros y cafeteros. Nadie la come a diario: es una celebración que cabe en una bandeja."
+ },
+ {
+  "slug": "ajiaco-bogotano",
+  "emoji": "🍲",
+  "name": "Ajiaco bogotano",
+  "name_es": "Ajiaco bogotano",
+  "region": "Bogotá",
+  "type": "Soups",
+  "type_es": "Sopas",
+  "time": "1 h 15 min",
+  "servings": 6,
+  "intro": "Bogotá's cold-day soup: chicken, three potatoes and the herb guascas, finished with cream and capers at the table.",
+  "intro_es": "La sopa de día frío de Bogotá: pollo, tres papas y guascas, con crema y alcaparras al servir.",
+  "ingredients": [
+   "1 whole chicken breast on the bone (or 4 thighs)",
+   "1 kg mixed potatoes: papa criolla, sabanera and pastusa if you can find them (any floury + waxy mix works)",
+   "2 corn cobs, cut in rounds",
+   "1 onion, 2 spring onions, garlic, salt",
+   "A handful of guascas (dried is fine; no substitute tastes the same)",
+   "Cream, capers and avocado, to serve"
+  ],
+  "ingredients_es": [
+   "1 pechuga de pollo con hueso (o 4 contramuslos)",
+   "1 kg de papas mezcladas: criolla, sabanera y pastusa si las consigues",
+   "2 mazorcas en trozos",
+   "1 cebolla, 2 cebollas largas, ajo, sal",
+   "Un puñado de guascas (secas sirven; nada sabe igual)",
+   "Crema de leche, alcaparras y aguacate, para servir"
+  ],
+  "steps": [
+   "Cover chicken with 2.5 litres of water, onion, spring onion and salt. Simmer 30 minutes; lift the chicken out and shred it.",
+   "Add corn and the floury potatoes first; they dissolve and give the soup its body.",
+   "Add the rest of the potatoes in chunks and cook until just tender, 20 minutes more.",
+   "Return the shredded chicken, add guascas, simmer 5 minutes. The soup should be thick enough to coat a spoon.",
+   "Serve with rice on the side, and let each person add cream, capers and avocado at the table."
+  ],
+  "steps_es": [
+   "Cubre el pollo con 2,5 litros de agua, cebolla, cebolla larga y sal. Cocina 30 minutos; retira el pollo y desméchalo.",
+   "Agrega la mazorca y primero las papas que se deshacen: ellas le dan el cuerpo a la sopa.",
+   "Añade el resto de papas en trozos y cocina hasta que estén tiernas, 20 minutos más.",
+   "Devuelve el pollo desmechado, agrega las guascas y cocina 5 minutos. La sopa debe cubrir la cuchara.",
+   "Sirve con arroz al lado y que cada quien agregue crema, alcaparras y aguacate en la mesa."
+  ],
+  "note": "Guascas is the whole point — a wild herb of the Andean highlands. Without it you have chicken soup; with it, you have Bogotá.",
+  "note_es": "Las guascas son el punto: una hierba silvestre del altiplano andino. Sin ellas es sopa de pollo; con ellas, es Bogotá."
+ },
+ {
+  "slug": "empanadas",
+  "emoji": "🥟",
+  "name": "Empanadas",
+  "name_es": "Empanadas",
+  "region": "Valle del Cauca",
+  "type": "Breakfast & snacks",
+  "type_es": "Desayunos y antojos",
+  "time": "1 h",
+  "servings": 12,
+  "intro": "Crisp corn turnovers with beef and potato, eaten standing up with ají and a squeeze of lime. Street food royalty.",
+  "intro_es": "Empanadas crocantes de maíz con carne y papa, para comer de pie con ají y limón. Realeza de la comida callejera.",
+  "ingredients": [
+   "2 cups precooked cornmeal, 2½ cups warm water, 1 tsp salt, 1 tsp sugar",
+   "300 g ground beef",
+   "2 potatoes, boiled and mashed coarse",
+   "Hogao: onion, tomato, garlic, cumin",
+   "Oil for deep frying",
+   "Lime wedges and ají, to serve"
+  ],
+  "ingredients_es": [
+   "2 tazas de harina de maíz precocida, 2½ de agua tibia, 1 cdta de sal, 1 cdta de azúcar",
+   "300 g de carne molida",
+   "2 papas cocidas y machacadas grueso",
+   "Hogao: cebolla, tomate, ajo, comino",
+   "Aceite para freír",
+   "Limón y ají, para servir"
+  ],
+  "steps": [
+   "Make the dough like arepa dough and rest it under a damp cloth.",
+   "Brown beef with hogao, stir in potato, season well and let the filling cool — hot filling breaks empanadas.",
+   "Roll dough balls between plastic sheets into thin discs. Spoon filling on one half, fold, seal the edge with a fork or a cup rim.",
+   "Fry in hot oil (180°C) in small batches until deep golden and blistered, 4–5 minutes.",
+   "Drain, rest one minute (the filling is lava), serve with lime and ají."
+  ],
+  "steps_es": [
+   "Prepara la masa como la de arepas y déjala reposar bajo un paño húmedo.",
+   "Dora la carne con hogao, mezcla la papa, sazona bien y deja enfriar el relleno: caliente rompe la empanada.",
+   "Aplana bolas de masa entre plásticos hasta discos delgados. Pon relleno en una mitad, dobla y sella el borde con tenedor o el borde de una taza.",
+   "Fríe en aceite caliente (180 °C) en tandas pequeñas hasta dorar profundo, 4–5 minutos.",
+   "Escurre, espera un minuto (el relleno es lava) y sirve con limón y ají."
+  ],
+  "note": "In Cali, empanadas come with a cold lulada and strong opinions about which corner stand makes the best ones.",
+  "note_es": "En Cali las empanadas vienen con lulada fría y opiniones firmes sobre cuál esquina hace las mejores."
+ },
+ {
+  "slug": "patacones",
+  "emoji": "🍌",
+  "name": "Patacones",
+  "name_es": "Patacones",
+  "region": "Costa Caribe",
+  "type": "Breakfast & snacks",
+  "type_es": "Desayunos y antojos",
+  "time": "30 min",
+  "servings": 4,
+  "intro": "Twice-fried green plantain, smashed flat and crisp, salted while hot. The Caribbean's answer to fries — and it wins.",
+  "intro_es": "Plátano verde frito dos veces, aplastado y crocante, con sal en caliente. La respuesta del Caribe a las papas fritas, y gana.",
+  "ingredients": [
+   "2 green (unripe) plantains",
+   "Oil for frying",
+   "Salt",
+   "Garlic water: 1 cup water, 2 crushed garlic cloves, 1 tsp salt (optional, for dipping between fries)",
+   "Hogao, guacamole or suero costeño, to serve"
+  ],
+  "ingredients_es": [
+   "2 plátanos verdes",
+   "Aceite para freír",
+   "Sal",
+   "Agua de ajo: 1 taza de agua, 2 dientes de ajo machacados, 1 cdta de sal (opcional)",
+   "Hogao, guacamole o suero costeño, para servir"
+  ],
+  "steps": [
+   "Peel plantains (cut the ends, slit the skin lengthwise, pry it off) and cut into 3 cm chunks.",
+   "Fry in medium-hot oil until pale gold and soft, about 4 minutes. Drain briefly.",
+   "Smash each chunk flat between two boards or with the base of a glass, to about 5 mm.",
+   "Optional but great: dip quickly in garlic water and shake off the excess.",
+   "Fry again in hotter oil until crisp and golden at the edges, 2 minutes. Salt immediately."
+  ],
+  "steps_es": [
+   "Pela los plátanos (corta las puntas, abre la cáscara a lo largo y despréndela) y corta en trozos de 3 cm.",
+   "Fríe en aceite a fuego medio hasta dorar pálido y ablandar, unos 4 minutos. Escurre un momento.",
+   "Aplasta cada trozo entre dos tablas o con la base de un vaso, hasta unos 5 mm.",
+   "Opcional pero buenísimo: sumerge rápido en agua de ajo y sacude el exceso.",
+   "Fríe de nuevo en aceite más caliente hasta crocante y dorado en los bordes, 2 minutos. Sal de inmediato."
+  ],
+  "note": "Called tostones in some neighbours, patacones at home. The smash is non-negotiable; that is where the crunch is born.",
+  "note_es": "En países vecinos les dicen tostones; en casa, patacones. El aplastado no se negocia: ahí nace lo crocante."
+ },
+ {
+  "slug": "agua-de-panela",
+  "emoji": "🍋",
+  "name": "Agua de panela con limón",
+  "name_es": "Agua de panela con limón",
+  "region": "Nacional",
+  "type": "Drinks",
+  "type_es": "Bebidas",
+  "time": "15 min",
+  "servings": 6,
+  "intro": "Panela — unrefined cane sugar — melted into water with lime. Hot on a cold morning, iced after football. Colombia in a glass.",
+  "intro_es": "Panela derretida en agua con limón. Caliente en mañana fría, fría después del fútbol. Colombia en un vaso.",
+  "ingredients": [
+   "200 g panela, grated or in chunks (dark brown sugar is a fair stand-in)",
+   "1.5 litres water",
+   "Juice of 3 limes, plus wedges",
+   "Ice, if serving cold"
+  ],
+  "ingredients_es": [
+   "200 g de panela rallada o en trozos",
+   "1,5 litros de agua",
+   "Jugo de 3 limones, y cuñas para servir",
+   "Hielo, si va fría"
+  ],
+  "steps": [
+   "Heat water with panela, stirring until fully melted. Do not boil it hard; just dissolve.",
+   "Add lime juice off the heat. Taste: it should be sweet first, bright second.",
+   "Serve hot in mugs, or chill and pour over ice with a lime wedge."
+  ],
+  "steps_es": [
+   "Calienta el agua con la panela revolviendo hasta derretir por completo, sin hervir fuerte.",
+   "Agrega el limón fuera del fuego. Prueba: primero dulce, después brillante.",
+   "Sirve caliente en tazas, o enfría y sirve sobre hielo con una cuña de limón."
+  ],
+  "note": "Panela is cane juice boiled down in small rural mills, trapiches. The drink predates every energy drink by centuries.",
+  "note_es": "La panela es jugo de caña reducido en trapiches rurales. La bebida le lleva siglos a cualquier energizante."
+ }
+]

@@ -1,0 +1,9 @@
+---
+import Base from '../../layouts/Base.astro';
+import Toddlers from '../../components/Toddlers.astro';
+const jsonLd = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Toddlers — tap the animals', inLanguage: 'en',
+  audience: { '@type': 'PeopleAudience', suggestedMinAge: 2 } }];
+---
+<Base lang="en" title="Toddlers — tap the animals | Colombia4real" description="Tap-first animations for ages 2–4: bouncing Colombian animals, flag-colour balloons, a butterfly that follows your finger and peekaboo in the leaves." path="/kids/toddlers/" altPath="/es/ninos/pequenos/" jsonLd={jsonLd}>
+  <Toddlers lang="en" />
+</Base>

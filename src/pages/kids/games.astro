@@ -1,0 +1,9 @@
+---
+import Base from '../../layouts/Base.astro';
+import KidsGames from '../../components/KidsGames.astro';
+const jsonLd = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Colombian games for kids — tejo, rana, map', inLanguage: 'en',
+  audience: { '@type': 'PeopleAudience', suggestedMinAge: 5 } }];
+---
+<Base lang="en" title="Colombian games for kids — tejo, rana, map | Colombia4real" description="Play tejo and rana, put all 32 departments on the map and put each animal in its department. Real Colombian games for ages 5–11." path="/kids/games/" altPath="/es/ninos/juegos/" jsonLd={jsonLd}>
+  <KidsGames lang="en" />
+</Base>

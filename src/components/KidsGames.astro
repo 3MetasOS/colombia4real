@@ -1,0 +1,90 @@
+---
+import { pick, type Lang } from '../i18n';
+import departments from '../../data/departments.json';
+import animals from '../../data/animals.json';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const es = lang === 'es';
+const strings = es ? {
+  tejoScore: 'Puntos', throws: 'Lanzamientos', bocin: '¡MECHA! ¡Al bocín! +100', ring: '¡Buen tiro! +', miss: 'Casi… apunta al círculo rojo del centro.', done: 'Fin del juego. Puntos:', again: 'Jugar otra vez',
+  ranaScore: 'Puntos', tokens: 'Fichas', frog: '¡A la boca de la rana! +100', hole: '¡Entró! +', ranaMiss: 'Rebotó. Busca los huecos dorados.', ranaDone: 'Fin del juego. Puntos:',
+  mapProgress: 'Departamentos ubicados', mapPick: 'Elige un departamento y toca su lugar en el mapa.', mapRight: '¡Correcto! Capital:', mapWrong: 'Ahí no. Ese lugar es de otro departamento; sigue buscando.', mapDone: '¡Mapa completo! Los 32 departamentos de Colombia.',
+  animalQ: '¿En qué departamento vive?', animalRight: '¡Correcto!', animalWrong: 'Ahí no vive. Vive en:', next: 'Siguiente animal', round: 'Animal', animalDone: 'Fin. Aciertos:', of: 'de',
+} : {
+  tejoScore: 'Score', throws: 'Throws', bocin: 'MECHA! Right on the bocín! +100', ring: 'Good throw! +', miss: 'Close… aim for the red circle in the middle.', done: 'Game over. Score:', again: 'Play again',
+  ranaScore: 'Score', tokens: 'Tokens', frog: "Into the frog's mouth! +100", hole: 'In! +', ranaMiss: 'It bounced off. Look for the golden holes.', ranaDone: 'Game over. Score:',
+  mapProgress: 'Departments placed', mapPick: 'Pick a department, then tap its place on the map.', mapRight: 'Correct! Capital:', mapWrong: 'Not there. That spot belongs to another department — keep looking.', mapDone: 'Map complete! All 32 departments of Colombia.',
+  animalQ: 'Which department does it live in?', animalRight: 'Correct!', animalWrong: 'It does not live there. It lives in:', next: 'Next animal', round: 'Animal', animalDone: 'Done. Correct:', of: 'of',
+};
+const animalClient = animals.map((a) => ({
+  emoji: a.emoji, name: pick(lang, a, 'name'), fact: pick(lang, a, 'fact'), departments: a.departments,
+}));
+const deptNames = departments.map((d) => d.name);
+---
+<section class="page-hero">
+  <p class="kicker">{es ? '5 a 11 años' : 'Ages 5–11'}</p>
+  <h1>{es ? 'Juegos colombianos' : 'Colombian games'}</h1>
+  <p class="sub">{es ? 'Tejo, rana, el mapa y los animales: los juegos de las tardes colombianas, en tu pantalla.' : 'Tejo, rana, the map and the animals: the games of Colombian afternoons, on your screen.'}</p>
+</section>
+
+<section class="game" id="tejo">
+  <h2>🎯 Tejo</h2>
+  <p class="sub">{es
+    ? 'El tejo es el deporte nacional: se lanza un disco de metal a una caja de arcilla buscando el bocín, el círculo rojo con mechas que explotan. Aquí: toca donde quieres lanzar. Cinco lanzamientos.'
+    : 'Tejo is the national sport: you throw a metal disc at a clay box, aiming for the bocín, the red circle with little gunpowder packets that bang. Here: tap where you want to throw. Five throws.'}</p>
+  <div class="hud"><span>{strings.tejoScore}: <span id="tejo-score">0</span></span><span>{strings.throws}: <span id="tejo-left">5</span></span></div>
+  <div class="tejo-field" id="tejo-field" role="button" tabindex="0" aria-label={es ? 'Campo de tejo: toca para lanzar' : 'Tejo field: tap to throw'}>
+    <div class="tejo-target"><div class="tejo-bocin">🧨</div></div>
+  </div>
+  <p class="feedback" id="tejo-feedback" aria-live="polite"></p>
+  <button class="btn ghost" id="tejo-again" type="button" hidden>{strings.again}</button>
+</section>
+
+<section class="game" id="rana">
+  <h2>🐸 {es ? 'La rana' : 'Rana (the frog game)'}</h2>
+  <p class="sub">{es
+    ? 'Se lanzan fichas de metal a una mesa con huecos; el premio mayor es la boca de la rana de bronce. Toca donde quieres lanzar la ficha. Seis fichas.'
+    : 'You toss metal tokens at a table of holes; the jackpot is the mouth of the bronze frog. Tap where you want to toss. Six tokens.'}</p>
+  <div class="hud"><span>{strings.ranaScore}: <span id="rana-score">0</span></span><span>{strings.tokens}: <span id="rana-left">6</span></span></div>
+  <div class="rana-board" id="rana-board" role="button" tabindex="0" aria-label={es ? 'Mesa de rana: toca para lanzar' : 'Rana board: tap to toss'}>
+    <div class="rana-frog" aria-hidden="true">🐸</div>
+  </div>
+  <p class="feedback" id="rana-feedback" aria-live="polite"></p>
+  <button class="btn ghost" id="rana-again" type="button" hidden>{strings.again}</button>
+</section>
+
+<section class="game" id="mapa">
+  <h2>🗺️ {es ? 'Pon el departamento en el mapa' : 'Put the department on the map'}</h2>
+  <p class="sub">{es
+    ? 'Colombia tiene 32 departamentos. Este es un mapa esquemático de fichas: cada ficha guarda el lugar aproximado de un departamento. Elige un nombre y toca su ficha.'
+    : 'Colombia has 32 departments. This is a schematic tile map: each tile holds the approximate place of one department. Pick a name, then tap its tile.'}</p>
+  <div class="hud"><span>{strings.mapProgress}: <span id="map-count">0</span> / 32</span></div>
+  <div class="map-wrap">
+    <div class="dept-map" id="dept-map" role="group" aria-label={es ? 'Mapa esquemático de Colombia' : 'Schematic map of Colombia'}>
+      {departments.map((d) => (
+        <button class="dept-tile" type="button" data-dept={d.name} data-capital={d.capital}
+          style={`grid-column:${d.x + 1};grid-row:${d.y + 1}`}
+          aria-label={es ? 'Ficha del mapa' : 'Map tile'}>?</button>
+      ))}
+    </div>
+    <div>
+      <div class="chip-bank" id="dept-bank"></div>
+      <p class="feedback" id="map-feedback" aria-live="polite">{strings.mapPick}</p>
+    </div>
+  </div>
+</section>
+
+<section class="game" id="animal-game">
+  <h2>🦜 {es ? 'Pon el animal en su departamento' : 'Put the animal in its department'}</h2>
+  <div class="hud"><span>{strings.round} <span id="animal-round">1</span> / 8</span><span>{strings.tejoScore}: <span id="animal-score">0</span></span></div>
+  <div id="animal-card" style="font-size:4.5rem;line-height:1" aria-hidden="true"></div>
+  <h3 id="animal-name"></h3>
+  <p class="sub">{strings.animalQ}</p>
+  <div class="animal-opts" id="animal-opts"></div>
+  <p class="feedback" id="animal-feedback" aria-live="polite"></p>
+  <button class="btn" id="animal-next" type="button" hidden>{strings.next}</button>
+  <button class="btn ghost" id="animal-again" type="button" hidden>{strings.again}</button>
+</section>
+
+<script type="application/json" id="games-data" set:html={JSON.stringify({ strings, animals: animalClient, deptNames })} />
+<script>import '../scripts/games.ts';</script>

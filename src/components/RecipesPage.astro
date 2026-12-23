@@ -1,0 +1,46 @@
+---
+import { pick, type Lang } from '../i18n';
+import recipes from '../../data/recipes.json';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const es = lang === 'es';
+const types = ['All', ...new Set(recipes.map((r) => r.type))];
+---
+<section class="page-hero">
+  <p class="kicker">{es ? 'La cocina de verdad' : 'The real kitchen'}</p>
+  <h1>{es ? 'Recetas colombianas' : 'Colombian recipes'}</h1>
+  <p class="sub">{es
+    ? 'Arepas, bandeja paisa, ajiaco, empanadas: la Colombia que se come en casa, escrita en nuestras palabras. Cada receta trae su región y su historia corta.'
+    : 'Arepas, bandeja paisa, ajiaco, empanadas: the Colombia cooked at home, written in our own words. Every recipe carries its region and a short story.'}</p>
+  <div class="chips" role="group" aria-label={es ? 'Filtrar recetas' : 'Filter recipes'}
+       data-filter-group="recipes" data-count-id="recipe-count"
+       data-count-template={`{n} ${es ? 'de' : 'of'} ${recipes.length} ${es ? 'recetas' : 'recipes'}`}>
+    {types.map((ty, i) => (
+      <button class="chip" type="button" data-filter={ty} aria-pressed={i === 0 ? 'true' : 'false'}>
+        {es && ty !== 'All' ? recipes.find((r) => r.type === ty)?.type_es : (es && ty === 'All' ? 'Todas' : ty)}
+        <span class="n">{ty === 'All' ? recipes.length : recipes.filter((r) => r.type === ty).length}</span>
+      </button>
+    ))}
+  </div>
+  <p class="count" id="recipe-count" aria-live="polite">{recipes.length} {es ? 'de' : 'of'} {recipes.length} {es ? 'recetas' : 'recipes'}</p>
+</section>
+<div class="recipe-grid">
+  {recipes.map((r) => (
+    <article class="recipe" id={r.slug} data-filter-item data-group="recipes" data-category={r.type}>
+      <div class="big" aria-hidden="true">{r.emoji}</div>
+      <h2>{pick(lang, r, 'name')}</h2>
+      <p class="meta">{r.region} · {pick(lang, r, 'type')} · ⏱ {r.time} · {es ? 'para' : 'serves'} {r.servings}</p>
+      <p>{pick(lang, r, 'intro')}</p>
+      <h3>{es ? 'Ingredientes' : 'Ingredients'}</h3>
+      <ul>{(es ? r.ingredients_es : r.ingredients).map((i) => <li>{i}</li>)}</ul>
+      <h3>{es ? 'Preparación' : 'Method'}</h3>
+      <ol>{(es ? r.steps_es : r.steps).map((s) => <li>{s}</li>)}</ol>
+      <p class="note">{pick(lang, r, 'note')}</p>
+    </article>
+  ))}
+</div>
+<p class="sub" style="margin-top:2rem">{es
+  ? '¿Tu abuela lo hace distinto? Perfecto: esa es la receta que queremos. Aporta la tuya en GitHub, en tus palabras.'
+  : "Your grandmother does it differently? Perfect — that is the recipe we want. Contribute yours on GitHub, in your own words."}
+  {' '}<a href="https://github.com/3MetasOS/colombia4real" target="_blank" rel="noopener">GitHub</a></p>
+<script>import '../scripts/site.ts';</script>

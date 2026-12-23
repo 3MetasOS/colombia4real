@@ -1,0 +1,9 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Teens from '../../../components/Teens.astro';
+const jsonLd = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Sube el Alto de Letras — juego de bicicleta', inLanguage: 'es',
+  audience: { '@type': 'PeopleAudience', suggestedMinAge: 12 } }];
+---
+<Base lang="es" title="Sube el Alto de Letras — juego de bicicleta | Colombia4real" description="Pedalea el Alto de Letras (80 km hasta 3.679 m), el Alto de la Línea o el Alto de Patios. Platos, pendiente, energía y una mariposa amarilla de escolta." path="/es/ninos/bicicleta/" altPath="/kids/bike/" jsonLd={jsonLd}>
+  <Teens lang="es" />
+</Base>

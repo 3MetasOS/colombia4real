@@ -1,0 +1,9 @@
+---
+import Base from '../../layouts/Base.astro';
+import KidsHub from '../../components/KidsHub.astro';
+const jsonLd = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Colombia for kids — games by age', inLanguage: 'en',
+  audience: { '@type': 'PeopleAudience', suggestedMinAge: 12 } }];
+---
+<Base lang="en" title="Colombia for kids — games by age | Colombia4real" description="Toddlers, kids and teenagers: Colombian games and animations by age. Tejo, rana, the department map, animals and the Alto de Letras bike climb." path="/kids/" altPath="/es/ninos/" jsonLd={jsonLd}>
+  <KidsHub lang="en" />
+</Base>

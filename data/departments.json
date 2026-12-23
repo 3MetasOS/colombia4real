@@ -1,0 +1,194 @@
+[
+ {
+  "name": "Amazonas",
+  "capital": "Leticia",
+  "x": 6,
+  "y": 10
+ },
+ {
+  "name": "Antioquia",
+  "capital": "Medellín",
+  "x": 2,
+  "y": 4
+ },
+ {
+  "name": "Arauca",
+  "capital": "Arauca",
+  "x": 7,
+  "y": 4
+ },
+ {
+  "name": "Atlántico",
+  "capital": "Barranquilla",
+  "x": 3,
+  "y": 1
+ },
+ {
+  "name": "Bolívar",
+  "capital": "Cartagena",
+  "x": 3,
+  "y": 2
+ },
+ {
+  "name": "Boyacá",
+  "capital": "Tunja",
+  "x": 5,
+  "y": 5
+ },
+ {
+  "name": "Caldas",
+  "capital": "Manizales",
+  "x": 3,
+  "y": 5
+ },
+ {
+  "name": "Caquetá",
+  "capital": "Florencia",
+  "x": 4,
+  "y": 8
+ },
+ {
+  "name": "Casanare",
+  "capital": "Yopal",
+  "x": 6,
+  "y": 5
+ },
+ {
+  "name": "Cauca",
+  "capital": "Popayán",
+  "x": 2,
+  "y": 7
+ },
+ {
+  "name": "Cesar",
+  "capital": "Valledupar",
+  "x": 5,
+  "y": 2
+ },
+ {
+  "name": "Chocó",
+  "capital": "Quibdó",
+  "x": 1,
+  "y": 4
+ },
+ {
+  "name": "Córdoba",
+  "capital": "Montería",
+  "x": 2,
+  "y": 2
+ },
+ {
+  "name": "Cundinamarca",
+  "capital": "Bogotá",
+  "x": 4,
+  "y": 6
+ },
+ {
+  "name": "Guainía",
+  "capital": "Inírida",
+  "x": 8,
+  "y": 7
+ },
+ {
+  "name": "Guaviare",
+  "capital": "San José del Guaviare",
+  "x": 6,
+  "y": 7
+ },
+ {
+  "name": "Huila",
+  "capital": "Neiva",
+  "x": 3,
+  "y": 7
+ },
+ {
+  "name": "La Guajira",
+  "capital": "Riohacha",
+  "x": 6,
+  "y": 0
+ },
+ {
+  "name": "Magdalena",
+  "capital": "Santa Marta",
+  "x": 4,
+  "y": 1
+ },
+ {
+  "name": "Meta",
+  "capital": "Villavicencio",
+  "x": 5,
+  "y": 6
+ },
+ {
+  "name": "Nariño",
+  "capital": "Pasto",
+  "x": 1,
+  "y": 8
+ },
+ {
+  "name": "Norte de Santander",
+  "capital": "Cúcuta",
+  "x": 6,
+  "y": 3
+ },
+ {
+  "name": "Putumayo",
+  "capital": "Mocoa",
+  "x": 3,
+  "y": 9
+ },
+ {
+  "name": "Quindío",
+  "capital": "Armenia",
+  "x": 2,
+  "y": 6
+ },
+ {
+  "name": "Risaralda",
+  "capital": "Pereira",
+  "x": 2,
+  "y": 5
+ },
+ {
+  "name": "San Andrés y Providencia",
+  "capital": "San Andrés",
+  "x": 0,
+  "y": 0
+ },
+ {
+  "name": "Santander",
+  "capital": "Bucaramanga",
+  "x": 5,
+  "y": 4
+ },
+ {
+  "name": "Sucre",
+  "capital": "Sincelejo",
+  "x": 2,
+  "y": 3
+ },
+ {
+  "name": "Tolima",
+  "capital": "Ibagué",
+  "x": 3,
+  "y": 6
+ },
+ {
+  "name": "Valle del Cauca",
+  "capital": "Cali",
+  "x": 1,
+  "y": 6
+ },
+ {
+  "name": "Vaupés",
+  "capital": "Mitú",
+  "x": 7,
+  "y": 8
+ },
+ {
+  "name": "Vichada",
+  "capital": "Puerto Carreño",
+  "x": 8,
+  "y": 5
+ }
+]

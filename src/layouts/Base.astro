@@ -23,11 +23,15 @@ const enPath = lang === 'en' ? path : altPath;
 const esPath = lang === 'es' ? path : altPath;
 const home = homePath(lang);
 const nav = [
-  ['#frases', t(lang, 'navPhrases')], ['#regiones', t(lang, 'navRegions')],
-  ['#stickers', 'Stickers'], ['#people', t(lang, 'navPeople')],
-  ['#facts', t(lang, 'navFacts')], ['#gallery', t(lang, 'navGallery')],
-  ['#corrections', t(lang, 'navCorrections')], ['#replies', t(lang, 'navReplies')],
+  ['#frases', t(lang, 'navPhrases')],
+  ['#people', t(lang, 'navPeople')],
+  ['#gallery', t(lang, 'navGallery')],
+  ['#corrections', t(lang, 'navCorrections')],
+  ['#replies', t(lang, 'navReplies')],
 ];
+const pageNav: [string, string][] = lang === 'es'
+  ? [['/es/recetas/', 'Recetas'], ['/es/animales/', 'Animales'], ['/es/ninos/', 'Niños'], ['/es/comparte/', 'Comparte']]
+  : [['/recipes/', 'Recipes'], ['/animals/', 'Animals'], ['/kids/', 'Kids'], ['/share/', 'Share']];
 ---
 <!doctype html>
 <html lang={lang}>
@@ -68,6 +72,7 @@ const nav = [
     <a class="brand" href={home} aria-label="Colombia4real — home">Colombia<span>4real</span></a>
     <nav aria-label={lang === 'es' ? 'Secciones' : 'Sections'}>
       {nav.map(([href, label]) => <a href={home + href}>{label}</a>)}
+      {pageNav.map(([href, label]) => <a href={href}>{label}</a>)}
     </nav>
     <a class="lang-toggle" href={altPath} hreflang={lang === 'en' ? 'es' : 'en'}
        aria-label={lang === 'en' ? 'EN | ES — Cambiar a español' : 'EN | ES — Switch to English'}>
@@ -87,6 +92,12 @@ const nav = [
       <a href={lang === 'es' ? '/es/privacidad/' : '/privacy/'}>{lang === 'es' ? 'Privacidad' : 'Privacy'}</a>
       {' · '}
       <a href={lang === 'es' ? '/es/terminos/' : '/terms/'}>{lang === 'es' ? 'Términos' : 'Terms'}</a>
+      {' · '}
+      <a href={lang === 'es' ? '/es/recetas/' : '/recipes/'}>{lang === 'es' ? 'Recetas' : 'Recipes'}</a>
+      {' · '}
+      <a href={lang === 'es' ? '/es/animales/' : '/animals/'}>{lang === 'es' ? 'Animales' : 'Animals'}</a>
+      {' · '}
+      <a href={lang === 'es' ? '/es/ninos/' : '/kids/'}>{lang === 'es' ? 'Niños' : 'Kids'}</a>
     </nav>
     <p class="fine">{t(lang, 'footerFine')}</p>
     <p class="fine">

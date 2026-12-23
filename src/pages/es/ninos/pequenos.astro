@@ -1,0 +1,9 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Toddlers from '../../../components/Toddlers.astro';
+const jsonLd = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Pequeños — toca los animales', inLanguage: 'es',
+  audience: { '@type': 'PeopleAudience', suggestedMinAge: 2 } }];
+---
+<Base lang="es" title="Pequeños — toca los animales | Colombia4real" description="Animaciones para tocar, de 2 a 4 años: animales colombianos que saltan, globos de la bandera, una mariposa que sigue tu dedo y escondidas en las hojas." path="/es/ninos/pequenos/" altPath="/kids/toddlers/" jsonLd={jsonLd}>
+  <Toddlers lang="es" />
+</Base>

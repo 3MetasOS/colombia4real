@@ -25,7 +25,9 @@ fact, correction, turnaround). Fill what you know; we format it.
 **Sin código:** abre un issue con una plantilla. Llena lo que sepas;
 nosotros lo formateamos.
 
-**Pull request:** content lives in `data/*.json`. Add your entry following
+**Pull request:** content lives in `data/*.json` (phrases, people, facts,
+corrections, replies, gallery, recipes, animals, departments). Recipes must
+be in your own words; animal facts need a checkable source. Add your entry following
 the existing shape, in English and Spanish (`*_es` fields), then run
 `python3 tools/make_stickers.py` to regenerate stickers. The site is Astro:
 `npm install`, `npm run dev` to preview, `npm run build` to verify.

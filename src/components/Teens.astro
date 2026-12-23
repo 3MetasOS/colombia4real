@@ -1,0 +1,62 @@
+---
+import type { Lang } from '../i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const es = lang === 'es';
+const climbs = [
+  { id: 'letras', name: 'Alto de Letras', from: es ? 'Mariquita, Tolima' : 'Mariquita, Tolima', km: 80, start: 490, summit: 3679,
+    blurb: es ? 'Unos 80 km desde Mariquita hasta 3.679 m: de las subidas pavimentadas continuas más largas del mundo. Calor tropical abajo, páramo arriba.'
+             : 'About 80 km from Mariquita to 3,679 m: among the longest continuous paved climbs on Earth. Tropical heat below, páramo above.' },
+  { id: 'linea', name: 'Alto de la Línea', from: es ? 'Calarcá, Quindío' : 'Calarcá, Quindío', km: 21.7, start: 1530, summit: 3265,
+    blurb: es ? '21,7 km al 7,6 % promedio desde Calarcá hasta 3.265 m, entre Quindío y Tolima. Corto comparado con Letras; amable, nunca.'
+             : '21.7 km at 7.6% average from Calarcá to 3,265 m, between Quindío and Tolima. Short next to Letras; kind, never.' },
+  { id: 'patios', name: 'Alto de Patios', from: es ? 'Bogotá' : 'Bogotá', km: 5.9, start: 2653, summit: 3014,
+    blurb: es ? '5,9 km y unos 367 m de subida hasta pasar los 3.000 m: la subida de cada domingo bogotano, de las más rodadas del mundo.'
+             : '5.9 km and about 367 m of climbing past 3,000 m: Bogotá’s every-Sunday climb, among the most-ridden in the world.' },
+];
+const strings = es ? {
+  pedal: '¡Pedalea!', gear: 'Plato', distance: 'Distancia', altitude: 'Altitud', gradient: 'Pendiente', speed: 'Velocidad', stamina: 'Energía',
+  start: 'Elige tu subida y pedalea con el botón, la barra espaciadora o tocando la pantalla. Cambia el plato: plato grande corre más y cansa más.',
+  finish: '¡CIMA! Llegaste a', time: 'Tiempo', again: 'Otra subida', summit: 'cima',
+} : {
+  pedal: 'Pedal!', gear: 'Gear', distance: 'Distance', altitude: 'Altitude', gradient: 'Gradient', speed: 'Speed', stamina: 'Stamina',
+  start: 'Pick your climb and pedal with the button, the space bar or by tapping the screen. Shift gears: a bigger gear is faster and hungrier.',
+  finish: 'SUMMIT! You reached', time: 'Time', again: 'Ride again', summit: 'summit',
+};
+---
+<section class="page-hero">
+  <p class="kicker">{es ? '12 años en adelante' : 'Ages 12+'}</p>
+  <h1>{es ? 'Sube la montaña en bici' : 'Ride the mountain'}</h1>
+  <p class="sub">{es
+    ? 'Colombia produce escaladores porque Colombia es escalada. Tres puertos legendarios, con sus números reales. El juego comprime el tiempo; las piernas, no tanto.'
+    : 'Colombia produces climbers because Colombia is climbing. Three legendary passes, with their real numbers. The game compresses time; your legs, less so.'}</p>
+</section>
+
+<section class="game bike-wrap" id="bike">
+  <div class="climb-select" role="group" aria-label={es ? 'Elige la subida' : 'Choose the climb'}>
+    {climbs.map((c, i) => (
+      <button class="chip" type="button" data-climb={c.id} aria-pressed={i === 0 ? 'true' : 'false'}>{c.name} · {c.km} km</button>
+    ))}
+  </div>
+  <p class="sub" id="climb-blurb">{climbs[0].blurb}</p>
+  <div class="hud">
+    <span>{strings.distance}: <span id="bike-km">0.0</span> / <span id="bike-total">{climbs[0].km}</span> km</span>
+    <span>{strings.altitude}: <span id="bike-alt">{climbs[0].start}</span> m</span>
+    <span>{strings.gradient}: <span id="bike-grad">0</span>%</span>
+    <span>{strings.speed}: <span id="bike-speed">0</span> km/h</span>
+    <span>{strings.gear}: <span id="bike-gear">2</span></span>
+  </div>
+  <canvas id="bike-canvas" width="960" height="420" role="img"
+    aria-label={es ? 'Juego de bicicleta subiendo una montaña colombiana' : 'Bike game climbing a Colombian mountain'}></canvas>
+  <div class="bike-controls">
+    <button class="btn" id="pedal" type="button">🚴 {strings.pedal}</button>
+    <button class="btn ghost" id="gear-down" type="button" aria-label={es ? 'Bajar plato' : 'Gear down'}>− {strings.gear}</button>
+    <button class="btn ghost" id="gear-up" type="button" aria-label={es ? 'Subir plato' : 'Gear up'}>+ {strings.gear}</button>
+    <div class="stamina" role="img" aria-label={strings.stamina}><i id="stamina-bar"></i></div>
+    <button class="btn ghost" id="bike-again" type="button" hidden>{strings.again}</button>
+  </div>
+  <p class="feedback" id="bike-feedback" aria-live="polite">{strings.start}</p>
+</section>
+
+<script type="application/json" id="bike-data" set:html={JSON.stringify({ climbs, strings })} />
+<script>import '../scripts/bike.ts';</script>

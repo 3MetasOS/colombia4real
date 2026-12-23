@@ -1,0 +1,9 @@
+---
+import Base from '../../../layouts/Base.astro';
+import KidsGames from '../../../components/KidsGames.astro';
+const jsonLd = [{ '@context': 'https://schema.org', '@type': 'WebPage', name: 'Juegos colombianos para niños — tejo, rana, mapa', inLanguage: 'es',
+  audience: { '@type': 'PeopleAudience', suggestedMinAge: 5 } }];
+---
+<Base lang="es" title="Juegos colombianos para niños — tejo, rana, mapa | Colombia4real" description="Juega tejo y rana, ubica los 32 departamentos en el mapa y pon cada animal en su departamento. Juegos colombianos de verdad, de 5 a 11 años." path="/es/ninos/juegos/" altPath="/kids/games/" jsonLd={jsonLd}>
+  <KidsGames lang="es" />
+</Base>

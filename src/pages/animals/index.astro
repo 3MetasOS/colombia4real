@@ -1,0 +1,8 @@
+---
+import Base from '../../layouts/Base.astro';
+import AnimalsPage from '../../components/AnimalsPage.astro';
+const jsonLd = [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Animals of Colombia — birds, butterflies and frogs', inLanguage: 'en' }];
+---
+<Base lang="en" title="Animals of Colombia — birds, butterflies and frogs | Colombia4real" description="Twelve Colombian animals: Andean condor, blue morpho, golden poison frog and more, with habitat, departments and the story behind each one." path="/animals/" altPath="/es/animales/" jsonLd={jsonLd}>
+  <AnimalsPage lang="en" />
+</Base>

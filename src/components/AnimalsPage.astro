@@ -1,0 +1,43 @@
+---
+import { pick, type Lang } from '../i18n';
+import animals from '../../data/animals.json';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const es = lang === 'es';
+const cats = ['All', 'Birds', 'Butterflies', 'Frogs'];
+const catEs: Record<string, string> = { All: 'Todos', Birds: 'Aves', Butterflies: 'Mariposas', Frogs: 'Ranas' };
+const kidsPath = es ? '/es/ninos/juegos/' : '/kids/games/';
+---
+<section class="page-hero">
+  <p class="kicker">{es ? 'El país más biodiverso por metro cuadrado' : 'The most biodiverse country per square metre'}</p>
+  <h1>{es ? 'Animales de Colombia' : 'Animals of Colombia'}</h1>
+  <p class="sub">{es
+    ? 'Colombia tiene más especies de aves que cualquier país, unas 3.640 mariposas y ranas de todos los colores. Aquí van doce embajadores, con su casa y su dato.'
+    : 'Colombia has more bird species than any country, some 3,640 butterflies and frogs in every colour. Here are twelve ambassadors, with their home and their story.'}</p>
+  <div class="chips" role="group" aria-label={es ? 'Filtrar animales' : 'Filter animals'}
+       data-filter-group="animals" data-count-id="animal-count"
+       data-count-template={`{n} ${es ? 'de' : 'of'} ${animals.length} ${es ? 'animales' : 'animals'}`}>
+    {cats.map((c, i) => (
+      <button class="chip" type="button" data-filter={c} aria-pressed={i === 0 ? 'true' : 'false'}>
+        {es ? catEs[c] : c} <span class="n">{c === 'All' ? animals.length : animals.filter((a) => a.category === c).length}</span>
+      </button>
+    ))}
+  </div>
+  <p class="count" id="animal-count" aria-live="polite">{animals.length} {es ? 'de' : 'of'} {animals.length} {es ? 'animales' : 'animals'}</p>
+</section>
+<div class="animal-grid">
+  {animals.map((a) => (
+    <article class="animal" id={a.slug} data-filter-item data-group="animals" data-category={a.category}>
+      <div class="big" aria-hidden="true">{a.emoji}</div>
+      <h2>{pick(lang, a, 'name')}</h2>
+      <p class="sci">{a.sci}</p>
+      <p class="meta">{es ? catEs[a.category] : a.category} · {pick(lang, a, 'habitat')}</p>
+      <p><strong>{es ? 'Departamentos:' : 'Departments:'}</strong> {a.departments.join(', ')}</p>
+      <p>{pick(lang, a, 'fact')}</p>
+      <p class="status">{pick(lang, a, 'status')}</p>
+    </article>
+  ))}
+</div>
+<p class="sub" style="margin-top:2rem">{es ? '¿Ya los conoces? Pon cada animal en su departamento en el juego de niños.' : 'Know them now? Put each animal in its department in the kids game.'}
+  {' '}<a href={kidsPath + '#animal-game'}>{es ? 'Jugar' : 'Play'}</a></p>
+<script>import '../scripts/site.ts';</script>

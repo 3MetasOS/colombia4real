@@ -1,0 +1,36 @@
+---
+import type { Lang } from '../i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const es = lang === 'es';
+const base = es ? '/es/ninos/' : '/kids/';
+const cards = es ? [
+  ['🧸', 'Pequeños', '2 a 4 años', 'Toca animales, revienta globos de la bandera y sigue a la mariposa amarilla. Sin perder, sin prisa.', base + 'pequenos/'],
+  ['🎯', 'Niños', '5 a 11 años', 'Tejo, rana, el mapa de departamentos y cada animal en su casa. Juegos colombianos de verdad.', base + 'juegos/'],
+  ['🚴', 'Jóvenes', '12 años en adelante', 'Sube en bicicleta el Alto de Letras, La Línea o Patios. Pedalea, cambia el plato y llega a la cima.', base + 'bicicleta/'],
+] : [
+  ['🧸', 'Toddlers', 'Ages 2–4', 'Tap animals, pop flag-colour balloons and follow the yellow butterfly. No losing, no hurry.', base + 'toddlers/'],
+  ['🎯', 'Kids', 'Ages 5–11', 'Tejo, rana, the department map and every animal in its home. Real Colombian games.', base + 'games/'],
+  ['🚴', 'Teenagers', 'Ages 12+', 'Ride Alto de Letras, La Línea or Patios by bike. Pedal, shift gears and reach the summit.', base + 'bike/'],
+];
+---
+<section class="page-hero">
+  <p class="kicker">{es ? 'Para la próxima generación' : 'For the next generation'}</p>
+  <h1>{es ? 'Colombia para niños' : 'Colombia for kids'}</h1>
+  <p class="sub">{es
+    ? 'La Colombia de verdad también se juega. Animaciones para los más pequeños, juegos tradicionales para niños y las montañas legendarias del ciclismo para jóvenes. Sin anuncios, sin cuentas, sin compras.'
+    : 'The real Colombia is also something you play. Animations for the littlest ones, traditional games for kids, and the legendary cycling mountains for teenagers. No ads, no accounts, no purchases.'}</p>
+  <div class="age-grid">
+    {cards.map(([big, title, age, body, href]) => (
+      <a class="age-card" href={href}>
+        <div class="big" aria-hidden="true">{big}</div>
+        <p class="kicker">{age}</p>
+        <h2>{title}</h2>
+        <p>{body}</p>
+      </a>
+    ))}
+  </div>
+  <p class="sub" style="margin-top:2rem">{es
+    ? 'Nota para padres: todo corre en el navegador, nada se guarda ni se envía. Los juegos enseñan geografía, animales y tradiciones colombianas.'
+    : 'A note for parents: everything runs in the browser, nothing is stored or sent. The games teach Colombian geography, animals and traditions.'}</p>
+</section>
