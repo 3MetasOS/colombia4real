@@ -178,5 +178,15 @@
   "title": "Altitude is the weather",
   "title_es": "La altura es el clima",
   "fact_es": "Cerca del ecuador, Colombia no tiene estaciones: tiene pisos. Bogotá está a 2.640 m con clima de suéter todo el año, mientras la Costa Caribe es caliente cada día. Los colombianos eligen su clima eligiendo su altura."
+ },
+ {
+  "category": "Culture & places",
+  "fact": "Colombia has two Nobel Prizes: Literature in 1982 for Gabriel García Márquez, and Peace in 2016 for President Juan Manuel Santos, honoured for his efforts to end more than 50 years of civil war. Few Latin American countries hold both a literature and a peace Nobel.",
+  "icon": "🏅",
+  "source": "https://www.nobelprize.org/prizes/peace/2016/press-release/",
+  "sourceLabel": "Nobel Prize: Peace Prize 2016 press release",
+  "title": "Two Nobel Prizes",
+  "title_es": "Dos premios Nobel",
+  "fact_es": "Colombia tiene dos premios Nobel: Literatura en 1982 para Gabriel García Márquez y Paz en 2016 para el presidente Juan Manuel Santos, reconocido por sus esfuerzos para terminar más de 50 años de guerra civil. Pocos países latinoamericanos tienen un Nobel de literatura y uno de paz."
  }
 ]

@@ -34,8 +34,8 @@ const repliesClient = replies.map((r) => ({
   funny: pick(lang, r, 'funny'), fact: pick(lang, r, 'fact'),
 }));
 const generic = lang === 'es'
-  ? { slug: 'generic', funny: 'Buena pregunta. Respuesta corta: Colombia es un país de cincuenta millones de personas, no un set de película.', fact: 'Tiene capitales andinas, costas caribe y pacífica, la Amazonía, un Nobel de Literatura y frases para cada ocasión: empieza con ¿qué más?' }
-  : { slug: 'generic', funny: 'Great question. Short answer: Colombia is a country of fifty million people, not a movie set.', fact: 'It has Andean capitals, Caribbean and Pacific coasts, the Amazon, a Nobel Prize in literature, and phrases for every occasion — start with ¿qué más?' };
+  ? { slug: 'generic', funny: 'Buena pregunta. Respuesta corta: Colombia es un país de cincuenta millones de personas, no un set de película.', fact: 'Tiene capitales andinas, costas caribe y pacífica, la Amazonía, premios Nobel de Literatura y de Paz, y frases para cada ocasión: empieza con ¿qué más?' }
+  : { slug: 'generic', funny: 'Great question. Short answer: Colombia is a country of fifty million people, not a movie set.', fact: 'It has Andean capitals, Caribbean and Pacific coasts, the Amazon, Nobel Prizes in literature and peace, and phrases for every occasion — start with ¿qué más?' };
 const playerStrings = {
   copied: t(lang, 'copied'), step0: t(lang, 'step0'), step1: t(lang, 'step1'),
   step2: t(lang, 'step2'), step3: t(lang, 'step3'), step4: t(lang, 'step4'),
