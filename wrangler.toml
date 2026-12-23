@@ -1,8 +1,11 @@
-# Cloudflare Pages — Astro static site.
-# Dashboard: Workers & Pages > Create > Pages > Connect to Git >
-# 3MetasOS/colombia4real, framework preset Astro (or None),
-# build command: npm run build
-# build output directory: dist
+# Cloudflare — Astro static site (Workers static assets / Pages).
+# Dashboard: Workers & Pages > Create > Connect to Git >
+# 3MetasOS/colombia4real, build command: npm run build,
+# deploy command: npx wrangler deploy
 name = "colombia4real"
-pages_build_output_dir = "dist"
 compatibility_date = "2026-12-23"
+
+[assets]
+directory = "./dist"
+not_found_handling = "404-page"
+html_handling = "auto-trailing-slash"
