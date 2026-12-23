@@ -32,6 +32,14 @@ const nav = [
 const pageNav: [string, string][] = lang === 'es'
   ? [['/es/recetas/', 'Recetas'], ['/es/animales/', 'Animales'], ['/es/ninos/', 'Niños'], ['/es/comparte/', 'Comparte'], ['/es/apoya/', 'Apoya ☕'], ['/es/anuncia/', 'Anuncia']]
   : [['/recipes/', 'Recipes'], ['/animals/', 'Animals'], ['/kids/', 'Kids'], ['/share/', 'Share'], ['/support/', 'Support ☕'], ['/advertise/', 'Advertise']];
+const menuGroups: [string, [string,string][]][] = lang === 'es'
+  ? [['Explora', [[home+'#frases','Frases'],[home+'#people','Gente'],[home+'#gallery','Galería'],['/es/recetas/','Recetas'],['/es/animales/','Animales'],['/es/ninos/','Niños']]],
+     ['Respóndeles', [[home+'#corrections','¡No jodas!'],[home+'#replies','Say it back'],['/es/comparte/','Comparte']]],
+     ['Súmate', [['/es/apoya/','Apoya ☕'],['/es/anuncia/','Anuncia'],['/es/manifiesto/','Manifiesto']]]]
+  : [['Explore', [[home+'#frases','Frases'],[home+'#people','People'],[home+'#gallery','Gallery'],['/recipes/','Recipes'],['/animals/','Animals'],['/kids/','Kids']]],
+     ['Say it back', [[home+'#corrections','¡No jodas!'],[home+'#replies','Say it back'],['/share/','Share']]],
+     ['Join in', [['/support/','Support ☕'],['/advertise/','Advertise'],['/manifesto/','Manifesto']]]];
+let menuIndex = 0;
 ---
 <!doctype html>
 <html lang={lang}>
@@ -75,7 +83,7 @@ const pageNav: [string, string][] = lang === 'es'
          aria-label={lang === 'en' ? 'EN | ES — Cambiar a español' : 'EN | ES — Switch to English'}>
         🌐 <strong style={lang === 'en' ? 'font-weight:900' : 'font-weight:400'}>EN</strong><span>|</span><strong style={lang === 'es' ? 'font-weight:900' : 'font-weight:400'}>ES</strong>
       </a>
-      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"
+      <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-haspopup="dialog"
         aria-label={lang === 'es' ? 'Abrir menú' : 'Open menu'}>
         <span class="menu-bars" aria-hidden="true"><i></i><i></i><i></i></span>
         <span class="menu-label">{lang === 'es' ? 'Menú' : 'Menu'}</span>
@@ -86,32 +94,74 @@ const pageNav: [string, string][] = lang === 'es'
       {pageNav.map(([href, label]) => <a href={href}>{label}</a>)}
     </nav>
   </header>
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label={lang === 'es' ? 'Menú' : 'Menu'} hidden>
+    <div class="mm-flag" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="mm-head">
+      <a class="mm-brand" href={home}>Colombia<span>4real</span></a>
+      <button class="mm-close" id="menu-close" type="button" aria-label={lang === 'es' ? 'Cerrar menú' : 'Close menu'}>
+        <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg>
+      </button>
+    </div>
+    <nav class="mm-nav" aria-label={lang === 'es' ? 'Secciones' : 'Sections'}>
+      {menuGroups.map(([group, links]) => (
+        <div class="mm-group">
+          <p class="mm-group-label">{group}</p>
+          {links.map(([href, label]) => (
+            <a class="mm-link" style={`--i:${menuIndex++}`} href={href}><span>{label}</span>
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+            </a>
+          ))}
+        </div>
+      ))}
+    </nav>
+    <div class="mm-foot">
+      <a class="mm-lang" href={altPath} hreflang={lang === 'en' ? 'es' : 'en'}
+         aria-label={lang === 'en' ? 'Cambiar a español' : 'Switch to English'}>
+        <span class={lang === 'en' ? 'on' : ''}>English</span><span class={lang === 'es' ? 'on' : ''}>Español</span>
+      </a>
+      <p>{lang === 'es' ? 'No la serie. El país y su gente buena.' : 'Not the series. The country. Its good people.'}</p>
+    </div>
+  </div>
   <noscript><style>.menu-btn{display:none!important}.site-nav{display:flex!important}</style></noscript>
   <script is:inline>
     (() => {
       const btn = document.getElementById('menu-btn');
-      const nav = document.getElementById('site-nav');
-      if (!btn || !nav) return;
-      const setOpen = (open, focus) => {
-        nav.classList.toggle('open', open);
+      const menu = document.getElementById('mobile-menu');
+      const closeBtn = document.getElementById('menu-close');
+      if (!btn || !menu) return;
+      let open = false;
+      const focusables = () => [...menu.querySelectorAll('a[href],button')];
+      const setOpen = (next, focus) => {
+        open = next;
         btn.setAttribute('aria-expanded', String(open));
         btn.setAttribute('aria-label', open
           ? (document.documentElement.lang === 'es' ? 'Cerrar menú' : 'Close menu')
           : (document.documentElement.lang === 'es' ? 'Abrir menú' : 'Open menu'));
-        if (focus === 'first') nav.querySelector('a')?.focus();
-        if (focus === 'btn') btn.focus();
+        document.body.classList.toggle('menu-open', open);
+        if (open) {
+          menu.hidden = false;
+          requestAnimationFrame(() => requestAnimationFrame(() => menu.classList.add('open')));
+          if (focus !== 'none') closeBtn?.focus();
+        } else {
+          menu.classList.remove('open');
+          setTimeout(() => { if (!open) menu.hidden = true; }, 380);
+          if (focus === 'btn') btn.focus();
+        }
       };
-      btn.addEventListener('click', () => {
-        const open = !nav.classList.contains('open');
-        setOpen(open, open ? 'first' : 'btn');
-      });
-      nav.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
+      btn.addEventListener('click', () => setOpen(!open));
+      closeBtn?.addEventListener('click', () => setOpen(false, 'btn'));
+      menu.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false, 'none'); });
       document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && nav.classList.contains('open')) setOpen(false, 'btn');
+        if (!open) return;
+        if (e.key === 'Escape') setOpen(false, 'btn');
+        if (e.key === 'Tab') {
+          const f = focusables(); if (!f.length) return;
+          const first = f[0], last = f[f.length - 1];
+          if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        }
       });
-      document.addEventListener('click', (e) => {
-        if (nav.classList.contains('open') && !e.target.closest('.top')) setOpen(false);
-      });
+      matchMedia('(min-width:861px)').addEventListener?.('change', (e) => { if (e.matches && open) setOpen(false, 'none'); });
     })();
   </script>
   <main id="main">
