@@ -1,0 +1,40 @@
+name: Gallery image or video / Imagen o video para la galería
+description: A real Colombian image, free of rights problems, with its original source
+labels: [content, gallery]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Rights rule:** if we cannot check the original source and the rights
+        to use it, we will not publish it. No exceptions. See CONTENT_RULES.md.
+  - type: input
+    id: title
+    attributes: {label: "Title / Título", placeholder: "Wax palms in the Cocora Valley"}
+    validations: {required: true}
+  - type: input
+    id: place
+    attributes: {label: "Where exactly? / ¿Dónde exactamente?", placeholder: "Salento, Quindío"}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: "Original source URL / URL de la fuente original", description: "The original page (e.g. Wikimedia Commons file page), not a repost or search result."}
+    validations: {required: true}
+  - type: input
+    id: author
+    attributes: {label: "Author / Autor"}
+    validations: {required: true}
+  - type: dropdown
+    id: license
+    attributes:
+      label: "Licence / Licencia"
+      options: [My own work — I grant CC BY-SA 4.0, Public domain, CC0, CC BY, CC BY-SA]
+    validations: {required: true}
+  - type: checkboxes
+    id: attestation
+    attributes:
+      label: "Attestation / Declaración"
+      options:
+        - label: "I checked the original source and this content is free to use under the licence above. / Verifiqué la fuente original y este contenido es libre bajo la licencia indicada."
+          required: true
+        - label: "No identifiable private people without consent, and no identifiable minors. / Sin personas privadas identificables sin consentimiento, ni menores identificables."
+          required: true

@@ -18,4 +18,5 @@ body:
     validations: {required: true}
   - type: input
     id: source
-    attributes: {label: "Source / Fuente", description: "A link that backs the claim. Required for facts and corrections."}
+    attributes: {label: "Source / Fuente", description: "The original source that backs the claim. Required for facts and corrections — unverifiable claims are not published."}
+    validations: {required: true}

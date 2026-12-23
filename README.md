@@ -80,7 +80,10 @@ Public repo: the **whole site** is open source — content, code, design,
 translations, new sections. People contribute by issue (templates for
 phrases, facts, people, corrections, turnarounds, and site/code/design)
 or pull request against any file in the repo.
-See `CONTRIBUTING.md`. Dual licence: code MIT, content CC BY-SA 4.0.
+See `CONTRIBUTING.md` and `CONTENT_RULES.md`: maintainers decide what
+publishes, all content must be free of rights problems, and anything whose
+original source and rights cannot be checked is not published — no
+exceptions. Dual licence: code MIT, content CC BY-SA 4.0.
 Contributors are credited on the site and in `CONTRIBUTORS.md`, generated
 from GitHub by `tools/update_contributors.py`; we check the repo
 periodically for new issues and PRs.

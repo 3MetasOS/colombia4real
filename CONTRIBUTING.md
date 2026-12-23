@@ -11,6 +11,13 @@ abierto**, no solo los dichos. Contribuye contenido (frases, gente, datos,
 correcciones, respuestas, imágenes), código, diseño, accesibilidad,
 traducciones (francés sigue) o una sección nueva completa.
 
+## Read the rules first / Lee las reglas primero
+
+[CONTENT_RULES.md](CONTENT_RULES.md) governs all content, including images.
+The short version: **we decide what publishes, all content must be free of
+rights problems, and if we cannot check the original source and the rights
+to use it, we will not publish it — no exceptions.**
+
 ## Two ways in / Dos caminos
 
 **No code needed:** open an issue with one of the templates (phrase, person,
@@ -26,6 +33,8 @@ siguiendo el formato existente, en inglés y español (campos `*_es`), y corre
 `python3 tools/make_stickers.py`.
 
 ## Editorial rules / Reglas editoriales
+
+Full text in [CONTENT_RULES.md](CONTENT_RULES.md). Summary:
 
 - Real Colombia, no narco glorification. Victims and everyday Colombians first.
 - Facts and corrections carry a source. Exaggerations get corrected in the
