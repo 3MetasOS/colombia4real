@@ -195,3 +195,37 @@ player.addEventListener('click', e => { if (e.target === player) player.hidden =
 
 const params = new URLSearchParams(location.search);
 if (params.get('q')) later(() => playAnimation(params.get('q'), params.get('r')), 600);
+
+/* Iconic people by category */
+const peopleGrid = document.getElementById('people-grid');
+const peopleChips = document.getElementById('people-chips');
+const peopleCount = document.getElementById('people-count');
+let category = 'All';
+const categories = ['All', ...new Set(PEOPLE.map(p => p.category))];
+function renderPeople() {
+  const list = PEOPLE.filter(p => category === 'All' || p.category === category);
+  peopleGrid.replaceChildren(...list.map(p => {
+    const el = document.createElement('article');
+    el.className = 'person';
+    el.innerHTML = `<div class="icon" aria-hidden="true">${p.icon}</div>
+      <h3>${p.name}</h3><p class="from">${p.category} · ${p.from}</p>
+      <p class="why">${p.why}</p><p class="fact">${p.fact}</p>`;
+    return el;
+  }));
+  peopleCount.textContent = `${list.length} of ${PEOPLE.length} people${category === 'All' ? '' : ' · ' + category}`;
+}
+for (const c of categories) {
+  const n = c === 'All' ? PEOPLE.length : PEOPLE.filter(p => p.category === c).length;
+  const b = document.createElement('button');
+  b.className = 'chip'; b.type = 'button';
+  b.setAttribute('aria-pressed', c === category ? 'true' : 'false');
+  b.innerHTML = `${c} <span class="n">${n}</span>`;
+  b.onclick = () => {
+    category = c;
+    peopleChips.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', 'false'));
+    b.setAttribute('aria-pressed', 'true');
+    renderPeople();
+  };
+  peopleChips.appendChild(b);
+}
+renderPeople();

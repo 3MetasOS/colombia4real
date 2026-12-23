@@ -22,10 +22,13 @@ itself.
    - a register note (who it is safe to say it to),
    - a sticker for WhatsApp (512×512 WebP) and iMessage (618×618 PNG).
 2. **Stickers** — the whole pack as a zip, plus per-phrase downloads.
-3. **That's not Colombia** — correcting movies and TV series that talk trash
+3. **Iconic people, by category** — literature, music, science & space,
+   sport, art & film, business & tech, courage & society. The Colombia the
+   narco series never show, with where each person is from.
+4. **That's not Colombia** — correcting movies and TV series that talk trash
    about Colombia: what they show, what's wrong, what's true, and a source.
    Includes a "got it right" slot, because the counterexample matters.
-4. **Say it back** — quick turnarounds for ignorant or racist comments about
+5. **Say it back** — quick turnarounds for ignorant or racist comments about
    Colombia ("Are you Pablo Escobar's cousin?", "Do you live in trees?",
    "Do you guys have buildings?"). Each card: what they say, a funny reply, a
    firmer reply for when it should land, the real fact, and the French version
