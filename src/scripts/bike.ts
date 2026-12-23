@@ -65,6 +65,7 @@ window.addEventListener('keydown', (e) => {
 
 function draw() {
   const W = canvas.width; const H = canvas.height;
+  const k = Math.max(0.75, Math.min(1.8, H / 420));
   const alt = altitudeAt(dist);
   const p = dist / climb.km;
   /* Sky shifts with altitude: tropical blue -> páramo pale */
@@ -73,7 +74,7 @@ function draw() {
   sky.addColorStop(1, alt > 3000 ? '#F4EFE2' : '#FDEBC8');
   ctx.fillStyle = sky; ctx.fillRect(0, 0, W, H);
   /* Sun + distant cordillera layers (parallax by distance) */
-  ctx.fillStyle = '#F5B301'; ctx.beginPath(); ctx.arc(W - 110, 70, 34, 0, Math.PI * 2); ctx.fill();
+  ctx.fillStyle = '#F5B301'; ctx.beginPath(); ctx.arc(W - 110 * k, 70 * k, 34 * k, 0, Math.PI * 2); ctx.fill();
   const layer = (base: number, amp: number, color: string, par: number) => {
     ctx.fillStyle = color; ctx.beginPath(); ctx.moveTo(0, H);
     for (let x = 0; x <= W; x += 16) {
@@ -82,43 +83,51 @@ function draw() {
     }
     ctx.lineTo(W, H); ctx.closePath(); ctx.fill();
   };
-  layer(300, 130, alt > 3000 ? '#9DB3A8' : '#5E8F6E', 0.25);
-  layer(345, 95, alt > 3000 ? '#7E968A' : '#3E6B4F', 0.55);
+  layer(H * 0.714, 130 * k, alt > 3000 ? '#9DB3A8' : '#5E8F6E', 0.25);
+  layer(H * 0.821, 95 * k, alt > 3000 ? '#7E968A' : '#3E6B4F', 0.55);
   /* Road: slope follows current gradient */
   const grad = gradientAt(dist);
   const slope = Math.min(0.34, grad * 0.026);
-  const roadY = (x: number) => H - 66 - (x - W * 0.34) * slope;
-  ctx.strokeStyle = '#3A362F'; ctx.lineWidth = 30; ctx.lineCap = 'round';
+  const roadY = (x: number) => H - 66 * k - (x - W * 0.34) * slope;
+  ctx.strokeStyle = '#3A362F'; ctx.lineWidth = 30 * k; ctx.lineCap = 'round';
   ctx.beginPath(); ctx.moveTo(-20, roadY(-20)); ctx.lineTo(W + 20, roadY(W + 20)); ctx.stroke();
-  ctx.strokeStyle = '#FFF8EC'; ctx.lineWidth = 4; ctx.setLineDash([26, 30]);
-  ctx.lineDashOffset = -dist * 1400;
+  ctx.strokeStyle = '#FFF8EC'; ctx.lineWidth = 4 * k; ctx.setLineDash([26 * k, 30 * k]);
+  ctx.lineDashOffset = dist * 1400;
   ctx.beginPath(); ctx.moveTo(-20, roadY(-20)); ctx.lineTo(W + 20, roadY(W + 20)); ctx.stroke();
   ctx.setLineDash([]);
   /* Vegetation by altitude: palms -> coffee -> frailejones */
-  ctx.font = '34px serif'; ctx.textAlign = 'center';
+  ctx.font = `${34 * k}px serif`; ctx.textAlign = 'center';
   const veg = alt < 1600 ? '🌴' : alt < 2600 ? '🌿' : '🌾';
   for (let i = 0; i < 6; i++) {
     const x = ((i * 190 - (dist * 1400) % 190) + W) % (W + 80) - 40;
-    ctx.fillText(veg, x, roadY(x) - 18);
+    ctx.fillText(veg, x, roadY(x) - 18 * k);
   }
   /* Km markers + summit sign near the end */
-  ctx.font = 'bold 17px system-ui'; ctx.fillStyle = '#1C1A17';
+  ctx.font = `bold ${17 * k}px system-ui`; ctx.fillStyle = '#1C1A17';
   const kmMark = Math.floor(dist);
   ctx.fillText(`km ${kmMark}`, 70, roadY(70) - 34);
   if (p > 0.94) {
     const x = W * 0.34 + (climb.km - dist) * 2600;
-    ctx.font = '44px serif'; ctx.fillText('🏁', Math.min(x, W - 60), roadY(Math.min(x, W - 60)) - 40);
+    ctx.font = `${44 * k}px serif`; ctx.fillText('🏁', Math.min(x, W - 60), roadY(Math.min(x, W - 60)) - 40);
   }
   /* Rider */
-  const rx = W * 0.34; const ry = roadY(rx) - 8;
+  const rx = W * 0.34 + pedalPulse * 12 * k; const ry = roadY(rx) - 8 * k;
+  if (speed > 4 && !reduced) {
+    ctx.strokeStyle = 'rgba(28,26,23,.35)'; ctx.lineWidth = 3 * k; ctx.lineCap = 'round';
+    for (let i = 0; i < 3; i++) {
+      const ly = ry - (18 + i * 20) * k;
+      const len = (26 + speed * 2.2 + i * 12) * k;
+      ctx.beginPath(); ctx.moveTo(rx - 52 * k, ly); ctx.lineTo(rx - 52 * k - len, ly); ctx.stroke();
+    }
+  }
   ctx.save(); ctx.translate(rx, ry); ctx.rotate(-Math.atan(slope) * 0.7);
-  ctx.font = '64px serif';
+  ctx.font = `${64 * k}px serif`;
   const bob = reduced ? 0 : Math.sin(wheel * 2) * 3 * Math.min(1, speed / 14);
   ctx.fillText('🚴', 0, bob);
   ctx.restore();
   /* Yellow butterfly escort */
   if (!reduced) {
-    ctx.font = '26px serif';
+    ctx.font = `${26 * k}px serif`;
     ctx.fillText('🦋', rx + 74 + Math.sin(performance.now() / 420) * 16, ry - 84 + Math.cos(performance.now() / 330) * 12);
   }
 }
@@ -155,4 +164,19 @@ gsap.ticker.add(() => {
   ($('stamina-bar') as HTMLElement).style.background = stamina < 25 ? '#C0392B' : '#00755A';
   draw();
 });
+function fitCanvas() {
+  const section = document.getElementById('bike');
+  if (section?.classList.contains('fs-active')) {
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    const w = Math.round(canvas.clientWidth * dpr);
+    const h = Math.round(canvas.clientHeight * dpr);
+    if (w > 0 && h > 0 && (canvas.width !== w || canvas.height !== h)) { canvas.width = w; canvas.height = h; }
+  } else if (canvas.width !== 960 || canvas.height !== 420) {
+    canvas.width = 960; canvas.height = 420;
+  }
+  draw();
+}
+window.addEventListener('resize', fitCanvas);
+window.addEventListener('orientationchange', () => setTimeout(fitCanvas, 120));
+document.addEventListener('game-fs-change', () => requestAnimationFrame(fitCanvas));
 reset(climb);
