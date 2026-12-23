@@ -4,10 +4,10 @@ Tone: no debate, no confrontation. An invitation to look again.
 Replace colombia4real.com if the final domain differs.
 
 ## Short (X, WhatsApp status, comments)
-I invite you to know Colombia 4real — not the series, the country. 🇨🇴🦋 colombia4real.com
+I invite you to know Colombia 4real — not the series — the country and its good people. 🇨🇴🦋 colombia4real.com
 
 ## Gentle reply to a stereotype comment (the main one)
-No debate from me 🙂 I just invite you to know Colombia 4real — not the series, the country. Phrases, people, recipes, animals and the stories movies get wrong. Take a look and tell me what surprised you: colombia4real.com
+No debate from me 🙂 I just invite you to know Colombia 4real — not the series — the country and its good people. Phrases, people, recipes, animals and the stories movies get wrong. Take a look and tell me what surprised you: colombia4real.com
 
 ## Medium (Facebook, LinkedIn, Instagram caption)
 The world met Colombia through a cartel. Meet the country. 🇨🇴
@@ -44,16 +44,16 @@ No la serie, el país: cómo hablamos, la gente, la comida, las mariposas y lo q
 Parserito, sin debatir 🙂 te invito a conocer Colombia de verdad, no la de la serie: colombia4real.com
 
 ## English — keeping the parcero
-Parserito, parserita — that's how we say "my friend" back home. I invite you to know Colombia for real: not the series, the country. colombia4real.com 🦋
+Parserito, parserita — that's how we say "my friend" back home. I invite you to know Colombia for real: not the series — the country and its good people. colombia4real.com 🦋
 
 ## Spanish — versión parserito (él)
-Parserito, te invito a conocer Colombia de verdad. 🇨🇴🦋 No la serie, el país. Sin debatir, solo mira y me cuentas qué te sorprendió: colombia4real.com
+Parserito, te invito a conocer Colombia de verdad. 🇨🇴🦋 No la serie. El país y su gente buena. Sin debatir, solo mira y me cuentas qué te sorprendió: colombia4real.com
 
 ## Spanish — versión parserita (ella)
-Parserita, te invito a conocer Colombia de verdad. 🇨🇴🦋 No la serie, el país. Sin debatir, solo mira y me cuentas qué te sorprendió: colombia4real.com
+Parserita, te invito a conocer Colombia de verdad. 🇨🇴🦋 No la serie. El país y su gente buena. Sin debatir, solo mira y me cuentas qué te sorprendió: colombia4real.com
 
 ## English — parserito version (the main one)
-Parserito, I invite you to know Colombia 4real. 🇨🇴🦋 Not the series, the country. No debate, just take a look and tell me what surprised you: colombia4real.com
+Parserito, I invite you to know Colombia 4real. 🇨🇴🦋 Not the series. The country. Its good people. No debate, just take a look and tell me what surprised you: colombia4real.com
 
 ## English — parserita version
-Parserita, I invite you to know Colombia 4real. 🇨🇴🦋 Not the series, the country. No debate, just take a look and tell me what surprised you: colombia4real.com
+Parserita, I invite you to know Colombia 4real. 🇨🇴🦋 Not the series. The country. Its good people. No debate, just take a look and tell me what surprised you: colombia4real.com

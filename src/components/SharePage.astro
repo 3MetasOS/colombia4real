@@ -4,18 +4,18 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const es = lang === 'es';
 const variants = es ? [
-  ['Versión parserito (él)', 'Parserito, te invito a conocer Colombia de verdad. 🇨🇴🦋 No la serie, el país. Sin debatir, solo mira y me cuentas qué te sorprendió: colombia4real.com'],
-  ['Versión parserita (ella)', 'Parserita, te invito a conocer Colombia de verdad. 🇨🇴🦋 No la serie, el país. Sin debatir, solo mira y me cuentas qué te sorprendió: colombia4real.com'],
+  ['Versión parserito (él)', 'Parserito, te invito a conocer Colombia de verdad. 🇨🇴🦋 No la serie. El país y su gente buena. Sin debatir, solo mira y me cuentas qué te sorprendió: colombia4real.com'],
+  ['Versión parserita (ella)', 'Parserita, te invito a conocer Colombia de verdad. 🇨🇴🦋 No la serie. El país y su gente buena. Sin debatir, solo mira y me cuentas qué te sorprendió: colombia4real.com'],
   ['La principal, con cariño (ambos)', 'Parserito, parserita: te invito a conocer Colombia de verdad. 🇨🇴🦋\nNo la serie, el país: cómo hablamos, la gente, la comida, las mariposas y lo que las películas cuentan mal. Sin debatir, solo mira y me cuentas qué te sorprendió: colombia4real.com'],
   ['Respuesta amable a un comentario', 'Parserito, sin debatir 🙂 te invito a conocer Colombia de verdad, no la de la serie: colombia4real.com'],
   ['Corto', 'Te invito a conocer Colombia 4real: no la serie, el país. 🇨🇴🦋 colombia4real.com'],
   ['Medio, para redes', 'El mundo conoció a Colombia por un cartel. Conoce el país. 🇨🇴\nTe invito a conocer Colombia 4real: cómo hablamos de verdad, la gente que cambió la ciencia y la música, la comida, las aves y mariposas, y las escenas de películas que nunca pasaron aquí.\nSin discutir, solo una invitación a mirar de nuevo: colombia4real.com\n#Colombia4real #Colombia'],
 ] : [
-  ['Parserito version (the main one)', 'Parserito, I invite you to know Colombia 4real. 🇨🇴🦋 Not the series, the country. No debate, just take a look and tell me what surprised you: colombia4real.com'],
-  ['Parserita version', 'Parserita, I invite you to know Colombia 4real. 🇨🇴🦋 Not the series, the country. No debate, just take a look and tell me what surprised you: colombia4real.com'],
+  ['Parserito version (the main one)', 'Parserito, I invite you to know Colombia 4real. 🇨🇴🦋 Not the series. The country. Its good people. No debate, just take a look and tell me what surprised you: colombia4real.com'],
+  ['Parserita version', 'Parserita, I invite you to know Colombia 4real. 🇨🇴🦋 Not the series. The country. Its good people. No debate, just take a look and tell me what surprised you: colombia4real.com'],
   ['Keeping the parcero (both)', 'Parserito, parserita — that\'s how we say "my friend" back home. I invite you to know Colombia for real: not the series, the country. colombia4real.com 🦋'],
-  ['Gentle reply to a stereotype comment', 'No debate from me 🙂 I just invite you to know Colombia 4real — not the series, the country. Phrases, people, recipes, animals and the stories movies get wrong. Take a look and tell me what surprised you: colombia4real.com'],
-  ['Short', 'I invite you to know Colombia 4real — not the series, the country. 🇨🇴🦋 colombia4real.com'],
+  ['Gentle reply to a stereotype comment', 'No debate from me 🙂 I just invite you to know Colombia 4real — not the series — the country and its good people. Phrases, people, recipes, animals and the stories movies get wrong. Take a look and tell me what surprised you: colombia4real.com'],
+  ['Short', 'I invite you to know Colombia 4real — not the series — the country and its good people. 🇨🇴🦋 colombia4real.com'],
   ['For someone who watched Narcos', 'If Narcos is your picture of Colombia, I get it — that\'s what the world was shown. I invite you to know Colombia 4real, the country behind the series: colombia4real.com'],
   ['WhatsApp / DM to a friend', 'Hey! We made something I think you\'ll like: Colombia 4real — the real country, not the series. Phrases with stickers, recipes, games for kids, and the movie errors explained. Have a look: colombia4real.com 🦋'],
   ['Medium, for social posts', 'The world met Colombia through a cartel. Meet the country. 🇨🇴\nI invite you to know Colombia 4real: how we actually talk, the people who changed science and music, the food, the birds and butterflies, and the movie scenes that never happened here.\nNo argument, just an invitation to look again: colombia4real.com\n#Colombia4real #Colombia #KnowColombia'],
@@ -49,7 +49,7 @@ const assets = es ? [
 ];
 ---
 <section class="page-hero">
-  <p class="kicker">{es ? 'Sin debatir, invitando' : 'No debate, just an invitation'}</p>
+  <p class="kicker">{es ? 'No la serie. El país y su gente buena.' : 'Not the series. The country. Its good people.'}</p>
   <h1>{es ? 'Comparte Colombia de verdad' : 'Share Colombia 4real'}</h1>
   <p class="sub">{es
     ? 'Cuando alguien repita el estereotipo, no pelees: invítalo a mirar de nuevo. Copia un texto, manda el sticker, deja que el país hable.'
