@@ -7,7 +7,7 @@ For forty years, screens abroad have told one Colombian story. Colombia4real
 tells the rest: the country as Colombians live it, region by region, phrase by
 phrase — and corrects the screen's version, with receipts.
 
-A 3Metas side project. Static site, no framework, no build step for the page
+An open-source project (3MetasOS). Static site, no framework, no build step for the page
 itself. Fully bilingual EN/ES (🌐 toggle in the header, choice remembered):
 English is the front door because many readers will be English speakers,
 Spanish is home. Every content entry carries its Spanish fields (`*_es`)
@@ -33,10 +33,15 @@ next to the English in the same JSON file.
    the Bogotá Bag, LASIK's Bogotá roots, Metrocable as mass transit, nature
    records. Claims are checked before they go in; exaggerations are corrected
    in the entry itself.
-5. **That's not Colombia** — correcting movies and TV series that talk trash
+5. **Gallery** — open-licence photos and video of the real Colombia from
+   Wikimedia Commons (CC BY / CC BY-SA / public domain), stored at 1280px in
+   `gallery/` with author, licence and source in `data/gallery.json`, ready
+   to download and share with the credit line. Refresh or extend with
+   `tools/fetch_gallery.py`.
+6. **That's not Colombia** — correcting movies and TV series that talk trash
    about Colombia: what they show, what's wrong, what's true, and a source.
    Includes a "got it right" slot, because the counterexample matters.
-6. **Say it back** — quick turnarounds for ignorant or racist comments about
+7. **Say it back** — quick turnarounds for ignorant or racist comments about
    Colombia ("Are you Pablo Escobar's cousin?", "Do you live in trees?",
    "Do you guys have buildings?"). Each card: what they say, a funny reply, a
    firmer reply for when it should land, the real fact, and the French version

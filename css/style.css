@@ -248,3 +248,18 @@ footer .fine{color:var(--muted);font-size:.92rem;max-width:44rem}
   text-decoration:none;color:var(--ink);font-weight:700}
 .contrib img{border-radius:50%}
 .btn.ghost{background:transparent;color:var(--ink)}
+
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.2rem}
+@media(max-width:420px){.gallery-grid{grid-template-columns:1fr}}
+.gitem{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.gitem figure{margin:0;aspect-ratio:4/3;overflow:hidden;background:#E9E2D2}
+.gitem img{width:100%;height:100%;object-fit:cover;display:block}
+.gitem .body{padding:1rem 1.15rem 1.15rem}
+.gitem h3{margin:0 0 .15rem;font-size:1.15rem}
+.gitem .place{color:var(--red);font-weight:800;font-size:.78rem;text-transform:uppercase;letter-spacing:.07em;margin:0 0 .5rem}
+.gitem .credit{color:var(--muted);font-size:.85rem;margin:0 0 .8rem}
+.gitem .actions{display:flex;flex-wrap:wrap;gap:.5rem}
+.gitem .actions a,.gitem .actions button{border:2px solid var(--ink);border-radius:999px;
+  padding:.32rem .85rem;font:inherit;font-weight:700;font-size:.88rem;cursor:pointer;
+  background:transparent;color:var(--ink);text-decoration:none}
+.gitem .actions a:first-child{background:var(--yellow)}

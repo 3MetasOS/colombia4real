@@ -1,6 +1,6 @@
 # Cloudflare Pages — static site, no build step.
 # Dashboard: Workers & Pages > Create > Pages > Connect to Git >
-# 3Metas/colombia4real, framework preset None, build command empty,
+# 3MetasOS/colombia4real, framework preset None, build command empty,
 # build output directory: /
 name = "colombia4real"
 pages_build_output_dir = "."

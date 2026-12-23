@@ -6,7 +6,7 @@ and js/contributors.js (loaded by the site). Run periodically:
 Requires the gh CLI, authenticated."""
 import json, subprocess, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-REPO = "3Metas/colombia4real"
+REPO = "3MetasOS/colombia4real"
 def gh(path):
     out = subprocess.run(["gh", "api", "--paginate", path],
                          capture_output=True, text=True, check=True).stdout

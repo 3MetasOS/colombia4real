@@ -1,7 +1,7 @@
 /* EN/ES — English is the front door, Spanish is home */
 let lang = localStorage.getItem('c4r-lang') || 'en';
 const I18N = {
-en:{navPhrases:'Frases',navRegions:'Regiones',navPeople:'People',navFacts:'You never knew',navCorrections:"That's not Colombia",navReplies:'Say it back',
+en:{navPhrases:'Frases',navRegions:'Regiones',navPeople:'People',navFacts:'You never knew',navGallery:'Gallery',navCorrections:"That's not Colombia",navReplies:'Say it back',
 heroKicker:'Colombia, in its own words',heroBrowse:'Browse the phrases',heroReplay:'Replay the horse',heroBubble:'¡La puerta! ¿Salió a caballo o qué?',
 heroLede:"Said to anyone who leaves the door wide open — as if they rode out on horseback and couldn't close it behind them. This site exists because the world met Colombia through narco series and movies. Here is the real country instead: its phrases, its regions, its humour — each with a short animation, an English and French twin, and a sticker for your chats.",
 missionKicker:'Why Colombia4real',missionTitle:'The world met Colombia through a cartel. Meet the country.',
@@ -18,18 +18,21 @@ stickersIm:'<strong>iMessage</strong><p>Save a PNG to Photos, touch and hold the
 stickersPack:'<strong>The whole pack</strong><p><a href="stickers/colombia4real-stickers.zip" download>Download all stickers (.zip)</a> — both formats, plus the pack icon.</p>',
 peopleKicker:'The real Colombia',peopleTitle:'Iconic people, by category',peopleSub:"The Colombia the narco series never show: Nobel laureates and NASA engineers, Olympic champions and emoji designers, editors who died for the truth and singers who filled stadiums. Filter by category.",
 factsKicker:'You never knew',factsTitle:'Fun facts & trivia',factsSub:"The world's second airline. A pacemaker that rode on a cart. Cable cars as mass transit. Colombia has been quietly inventing and record-breaking for a century — here is the evidence.",factsAnother:'Another one',
+galleryKicker:'Free to share',galleryTitle:'Real Colombia, in pictures',
+gallerySub:'Open-licence photos and video of the real country, from Wikimedia Commons — download them, share them, put them in your presentation, your article, your group chat. Every item shows its author and licence; keep the credit line and you are good.',
+galleryDownload:'Download',galleryVideo:'Watch / download video',galleryCredit:'Copy credit',galleryCopied:'Credit copied',galleryItems:'items',
 corrKicker:"That's not Colombia",corrTitle:'Correcting the screen',corrSub:'Movies and series keep talking trash about Colombia: wrong accents, wrong geography, one story told forever. Here is what they show, what is wrong with it, and what is actually true.',
 repliesKicker:'Say it back',repliesTitle:'Quick turnarounds',repliesSub:'For the uncomfortable moment when someone says the ignorant thing about Colombia — at a party, at work, at passport control. A funny reply to keep it light, a firmer one for when you want it to land, and the real fact if they actually want to learn.',
 genTitle:'Let me Colombia that for you',genBody:'Type what they said. We turn it into a little animation that asks the question for them — and answers it like a Colombian. Send them the link.',genPh:"e.g. Are you Pablo Escobar's cousin?",genPreview:'Preview animation',genCopy:'Copy link',
 contribKicker:'Open source',contribTitle:'Built by Colombians, corrected by everyone',
 contribSub:'Colombia4real is open source. Add a phrase from your region, a fact we missed, a correction with receipts — by issue or pull request on GitHub. Contributors are credited here.',contribBtn:'Contribute on GitHub',
-footerMain:'<strong>Colombia4real</strong> — a 3Metas side project. Colombia, in its own words.',
+footerMain:'<strong>Colombia4real</strong> — an open-source project. Colombia, in its own words.',
 footerFine:'Phrases are collected with love and regional pride. Register notes tell you where a phrase is safe to use; when in doubt, ask a Colombian — we will happily explain for an hour.',
 literally:'Literally',waSticker:'WhatsApp sticker',imSticker:'iMessage sticker',ofPhrases:'of',phrasesWord:'phrases',peopleWord:'people',factsWord:'facts',
 shows:'What they show',wrong:"What's wrong",trueLabel:"What's true",receipt:'Receipt',
 youSay:'You say',land:'If you want it to land',realFact:'The real fact',makeAnim:'Make the animation',
 copied:'Copied: ',step0:'Let me Colombia that for you…',step1:'Step 1: type the question',step2:'Step 2: ask a Colombian',step3:'Was that so hard?',step4:'There you go.',askBtn:'Ask a Colombian',resultFoot:'Colombia, in its own words — ',seeReal:'see the real country'},
-es:{navPhrases:'Frases',navRegions:'Regiones',navPeople:'Gente',navFacts:'No lo sabías',navCorrections:'Eso no es Colombia',navReplies:'Respóndeles',
+es:{navPhrases:'Frases',navRegions:'Regiones',navPeople:'Gente',navFacts:'No lo sabías',navGallery:'Galería',navCorrections:'Eso no es Colombia',navReplies:'Respóndeles',
 heroKicker:'Colombia, en sus propias palabras',heroBrowse:'Ver las frases',heroReplay:'Repetir el caballo',heroBubble:'¡La puerta! ¿Salió a caballo o qué?',
 heroLede:'Se le dice a quien deja la puerta abierta de par en par, como si hubiera salido a caballo y no pudiera cerrarla. Este sitio existe porque el mundo conoció a Colombia por las series y películas de narcos. Aquí está el país de verdad: sus frases, sus regiones, su humor, cada una con una animación corta, su gemelo en inglés y francés, y un sticker para tus chats.',
 missionKicker:'Por qué Colombia4real',missionTitle:'El mundo conoció a Colombia por un cartel. Conoce el país.',
@@ -46,12 +49,15 @@ stickersIm:'<strong>iMessage</strong><p>Guarda un PNG en Fotos, mantén presiona
 stickersPack:'<strong>El paquete completo</strong><p><a href="stickers/colombia4real-stickers.zip" download>Descargar todos los stickers (.zip)</a>: ambos formatos, más el ícono del paquete.</p>',
 peopleKicker:'La Colombia de verdad',peopleTitle:'Gente icónica, por categoría',peopleSub:'La Colombia que las series de narcos nunca muestran: premios Nobel e ingenieras de la NASA, campeonas olímpicas y diseñadoras de emojis, editores que murieron por la verdad y cantantes que llenaron estadios. Filtra por categoría.',
 factsKicker:'No lo sabías',factsTitle:'Datos curiosos y trivia',factsSub:'La segunda aerolínea del mundo. Un marcapasos que iba en un carrito. Cable aéreo como transporte masivo. Colombia lleva un siglo inventando y rompiendo récords en silencio: aquí está la evidencia.',factsAnother:'Otro dato',
+galleryKicker:'Libre para compartir',galleryTitle:'La Colombia real, en imágenes',
+gallerySub:'Fotos y video del país real con licencias abiertas, de Wikimedia Commons: descárgalos, compártelos, úsalos en tu presentación, tu artículo, tu grupo de chat. Cada pieza muestra su autor y su licencia; conserva el crédito y listo.',
+galleryDownload:'Descargar',galleryVideo:'Ver / descargar video',galleryCredit:'Copiar crédito',galleryCopied:'Crédito copiado',galleryItems:'piezas',
 corrKicker:'Eso no es Colombia',corrTitle:'Corrigiendo la pantalla',corrSub:'Las películas y series siguen hablando basura de Colombia: acentos equivocados, geografía equivocada, una sola historia para siempre. Aquí está lo que muestran, lo que está mal y lo que es verdad.',
 repliesKicker:'Respóndeles',repliesTitle:'Respuestas rápidas',repliesSub:'Para el momento incómodo en que alguien dice la ignorancia sobre Colombia: en una fiesta, en el trabajo, en migración. Una respuesta graciosa para mantenerlo ligero, una más firme para cuando quieres que cale, y el dato real si de verdad quieren aprender.',
 genTitle:'Déjame Colombia eso por ti',genBody:'Escribe lo que dijeron. Lo convertimos en una animación que hace la pregunta por ellos y la responde como un colombiano. Envíales el enlace.',genPh:'ej. ¿Eres primo de Pablo Escobar?',genPreview:'Ver la animación',genCopy:'Copiar enlace',
 contribKicker:'Código abierto',contribTitle:'Hecho por colombianos, corregido por todos',
 contribSub:'Colombia4real es código abierto. Agrega una frase de tu región, un dato que nos faltó, una corrección con recibos, por issue o pull request en GitHub. Los colaboradores aparecen aquí.',contribBtn:'Contribuir en GitHub',
-footerMain:'<strong>Colombia4real</strong>: un proyecto paralelo de 3Metas. Colombia, en sus propias palabras.',
+footerMain:'<strong>Colombia4real</strong>: un proyecto de código abierto. Colombia, en sus propias palabras.',
 footerFine:'Las frases se recogen con amor y orgullo regional. Las notas de registro dicen dónde es seguro usar cada una; ante la duda, pregúntale a un colombiano: explicamos felices por una hora.',
 literally:'Literalmente',waSticker:'Sticker WhatsApp',imSticker:'Sticker iMessage',ofPhrases:'de',phrasesWord:'frases',peopleWord:'personas',factsWord:'datos',
 shows:'Lo que muestran',wrong:'Lo que está mal',trueLabel:'Lo que es verdad',receipt:'Recibo',
@@ -60,7 +66,7 @@ copied:'Copiado: ',step0:'Déjame Colombia eso por ti…',step1:'Paso 1: escribe
 };
 const T = k => I18N[lang][k] || I18N.en[k] || k;
 const pick = (o, f) => (lang === 'es' && o[f + '_es']) ? o[f + '_es'] : o[f];
-const CAT_ES = {'Literature':'Literatura','Music':'Música','Science & space':'Ciencia y espacio','Sport':'Deporte','Art & film':'Arte y cine','Business & tech':'Negocios y tecnología','Courage & society':'Valor y sociedad','Inventions & medicine':'Inventos y medicina','Firsts':'Primeros','Nature records':'Récords de naturaleza','Culture & places':'Cultura y lugares','All':'Todo','Todas':'Todas'};
+const CAT_ES = {'Literature':'Literatura','Music':'Música','Science & space':'Ciencia y espacio','Sport':'Deporte','Art & film':'Arte y cine','Business & tech':'Negocios y tecnología','Courage & society':'Valor y sociedad','Inventions & medicine':'Inventos y medicina','Firsts':'Primeros','Nature records':'Récords de naturaleza','Culture & places':'Cultura y lugares','Cities':'Ciudades','Places':'Lugares','Nature':'Naturaleza','Culture':'Cultura','All':'Todo','Todas':'Todas'};
 const TONE_ES = {'Family teasing':'Burla familiar','Street wisdom':'Sabiduría callejera','Everyday':'De todos los días','Greeting':'Saludo','Slang':'Jerga','Slang — friends only':'Jerga: solo amigos','Warm and polite':'Cálido y cortés','Exclamation':'Exclamación','Affectionate teasing':'Burla cariñosa'};
 const catLabel = c => lang === 'es' ? (CAT_ES[c] || c) : c;
 const toneLabel = c => lang === 'es' ? (TONE_ES[c] || c) : c;
@@ -360,7 +366,7 @@ function setLang(next) {
   lang = next;
   localStorage.setItem('c4r-lang', lang);
   applyStatic();
-  render(); renderPeople(); renderFacts();
+  render(); renderPeople(); renderFacts(); renderGallery();
   document.querySelectorAll('.correction').forEach((el,i)=>{const c=CORRECTIONS[i];const dds=el.querySelectorAll('dd');const dts=el.querySelectorAll('dt');
     dts[0].textContent=T('shows');dts[1].textContent=T('wrong');dts[2].textContent=T('trueLabel');
     dds[0].textContent=pick(c,'shows');dds[1].textContent=pick(c,'wrong');dds[2].textContent=pick(c,'true');});
@@ -391,3 +397,48 @@ document.getElementById('contrib-row').replaceChildren(...CONTRIBUTORS.map(c => 
   a.innerHTML = `<img src="${c.avatar}" alt="" width="40" height="40" loading="lazy"><span>@${c.login}</span>`;
   return a;
 }));
+
+/* Free-content gallery (Wikimedia Commons, open licences) */
+const galleryGrid = document.getElementById('gallery-grid');
+const galleryChips = document.getElementById('gallery-chips');
+const galleryCount = document.getElementById('gallery-count');
+let galleryCat = 'All';
+function renderGallery() {
+  const list = GALLERY.filter(g => galleryCat === 'All' || g.category === galleryCat);
+  galleryGrid.replaceChildren(...list.map(g => {
+    const el = document.createElement('article');
+    el.className = 'gitem';
+    const credit = `${pick(g,'title')} — ${g.author}, ${g.license}, via Wikimedia Commons`;
+    el.innerHTML = `<figure><img src="${g.file}" alt="${pick(g,'title')}" loading="lazy"></figure>
+      <div class="body"><h3>${g.video ? '▶ ' : ''}${pick(g,'title')}</h3>
+      <p class="place">${catLabel(g.category)} · ${g.place}</p>
+      <p class="credit">${g.author} · <a href="${g.licenseUrl}" target="_blank" rel="noopener">${g.license}</a> · <a href="${g.source}" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+      <div class="actions">
+        ${g.video ? `<a href="${g.video}" target="_blank" rel="noopener">${T('galleryVideo')}</a>` : `<a href="${g.file}" download>${T('galleryDownload')}</a>`}
+        <button type="button">${T('galleryCredit')}</button>
+      </div></div>`;
+    const btn = el.querySelector('button');
+    btn.onclick = async () => {
+      try { await navigator.clipboard.writeText(credit); btn.textContent = T('galleryCopied'); }
+      catch { btn.textContent = credit; }
+      setTimeout(() => { btn.textContent = T('galleryCredit'); }, 2200);
+    };
+    return el;
+  }));
+  galleryCount.textContent = `${list.length} ${T('ofPhrases')} ${GALLERY.length} ${T('galleryItems')}${galleryCat === 'All' ? '' : ' · ' + catLabel(galleryCat)}`;
+}
+for (const c of ['All', ...new Set(GALLERY.map(g => g.category))]) {
+  const n = c === 'All' ? GALLERY.length : GALLERY.filter(g => g.category === c).length;
+  const b = document.createElement('button');
+  b.className = 'chip'; b.type = 'button'; b.dataset.raw = c;
+  b.setAttribute('aria-pressed', c === galleryCat ? 'true' : 'false');
+  b.innerHTML = `${catLabel(c)} <span class="n">${n}</span>`;
+  b.onclick = () => {
+    galleryCat = c;
+    galleryChips.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', 'false'));
+    b.setAttribute('aria-pressed', 'true');
+    renderGallery();
+  };
+  galleryChips.appendChild(b);
+}
+renderGallery();
