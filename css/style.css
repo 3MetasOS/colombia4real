@@ -241,3 +241,10 @@ footer .fine{color:var(--muted);font-size:.92rem;max-width:44rem}
   padding:.38rem .9rem;font:inherit;font-weight:700;cursor:pointer;color:var(--ink);
   display:flex;gap:.35rem;align-items:center}
 .lang-toggle:hover{background:var(--yellow)}
+
+.contrib-row{display:flex;flex-wrap:wrap;gap:.7rem;margin:1rem 0 1.4rem}
+.contrib{display:flex;align-items:center;gap:.55rem;background:var(--card);
+  border:1px solid var(--line);border-radius:999px;padding:.35rem 1rem .35rem .4rem;
+  text-decoration:none;color:var(--ink);font-weight:700}
+.contrib img{border-radius:50%}
+.btn.ghost{background:transparent;color:var(--ink)}

@@ -1,0 +1,28 @@
+name: New phrase / Nueva frase
+description: A Colombian saying, with its region
+labels: [content, phrase]
+body:
+  - type: input
+    id: phrase
+    attributes: {label: "Phrase / Frase", placeholder: "¿Salió a caballo?"}
+    validations: {required: true}
+  - type: input
+    id: region
+    attributes: {label: "Region / Región", placeholder: "Paisa, Bogotá, Costa Caribe, Valle, Santander, Llanos, Pacífico, Boyacá, Nacional…"}
+    validations: {required: true}
+  - type: textarea
+    id: use
+    attributes: {label: "When do you say it? / ¿Cuándo se dice?"}
+    validations: {required: true}
+  - type: input
+    id: example
+    attributes: {label: "Example sentence / Ejemplo"}
+  - type: input
+    id: en
+    attributes: {label: "Closest English expression / Gemelo en inglés"}
+  - type: input
+    id: fr
+    attributes: {label: "Closest French expression / Gemelo en francés"}
+  - type: input
+    id: register
+    attributes: {label: "Register / Registro", placeholder: "Family, everyday, slang — friends only…"}

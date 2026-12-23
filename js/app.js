@@ -21,6 +21,8 @@ factsKicker:'You never knew',factsTitle:'Fun facts & trivia',factsSub:"The world
 corrKicker:"That's not Colombia",corrTitle:'Correcting the screen',corrSub:'Movies and series keep talking trash about Colombia: wrong accents, wrong geography, one story told forever. Here is what they show, what is wrong with it, and what is actually true.',
 repliesKicker:'Say it back',repliesTitle:'Quick turnarounds',repliesSub:'For the uncomfortable moment when someone says the ignorant thing about Colombia — at a party, at work, at passport control. A funny reply to keep it light, a firmer one for when you want it to land, and the real fact if they actually want to learn.',
 genTitle:'Let me Colombia that for you',genBody:'Type what they said. We turn it into a little animation that asks the question for them — and answers it like a Colombian. Send them the link.',genPh:"e.g. Are you Pablo Escobar's cousin?",genPreview:'Preview animation',genCopy:'Copy link',
+contribKicker:'Open source',contribTitle:'Built by Colombians, corrected by everyone',
+contribSub:'Colombia4real is open source. Add a phrase from your region, a fact we missed, a correction with receipts — by issue or pull request on GitHub. Contributors are credited here.',contribBtn:'Contribute on GitHub',
 footerMain:'<strong>Colombia4real</strong> — a 3Metas side project. Colombia, in its own words.',
 footerFine:'Phrases are collected with love and regional pride. Register notes tell you where a phrase is safe to use; when in doubt, ask a Colombian — we will happily explain for an hour.',
 literally:'Literally',waSticker:'WhatsApp sticker',imSticker:'iMessage sticker',ofPhrases:'of',phrasesWord:'phrases',peopleWord:'people',factsWord:'facts',
@@ -47,6 +49,8 @@ factsKicker:'No lo sabías',factsTitle:'Datos curiosos y trivia',factsSub:'La se
 corrKicker:'Eso no es Colombia',corrTitle:'Corrigiendo la pantalla',corrSub:'Las películas y series siguen hablando basura de Colombia: acentos equivocados, geografía equivocada, una sola historia para siempre. Aquí está lo que muestran, lo que está mal y lo que es verdad.',
 repliesKicker:'Respóndeles',repliesTitle:'Respuestas rápidas',repliesSub:'Para el momento incómodo en que alguien dice la ignorancia sobre Colombia: en una fiesta, en el trabajo, en migración. Una respuesta graciosa para mantenerlo ligero, una más firme para cuando quieres que cale, y el dato real si de verdad quieren aprender.',
 genTitle:'Déjame Colombia eso por ti',genBody:'Escribe lo que dijeron. Lo convertimos en una animación que hace la pregunta por ellos y la responde como un colombiano. Envíales el enlace.',genPh:'ej. ¿Eres primo de Pablo Escobar?',genPreview:'Ver la animación',genCopy:'Copiar enlace',
+contribKicker:'Código abierto',contribTitle:'Hecho por colombianos, corregido por todos',
+contribSub:'Colombia4real es código abierto. Agrega una frase de tu región, un dato que nos faltó, una corrección con recibos, por issue o pull request en GitHub. Los colaboradores aparecen aquí.',contribBtn:'Contribuir en GitHub',
 footerMain:'<strong>Colombia4real</strong>: un proyecto paralelo de 3Metas. Colombia, en sus propias palabras.',
 footerFine:'Las frases se recogen con amor y orgullo regional. Las notas de registro dicen dónde es seguro usar cada una; ante la duda, pregúntale a un colombiano: explicamos felices por una hora.',
 literally:'Literalmente',waSticker:'Sticker WhatsApp',imSticker:'Sticker iMessage',ofPhrases:'de',phrasesWord:'frases',peopleWord:'personas',factsWord:'datos',
@@ -378,3 +382,12 @@ function setLang(next) {
 document.getElementById('lang-toggle').onclick = () => setLang(lang === 'en' ? 'es' : 'en');
 applyStatic();
 if (lang === 'es') setLang('es');
+
+
+/* Contributors (generated from GitHub) */
+document.getElementById('contrib-row').replaceChildren(...CONTRIBUTORS.map(c => {
+  const a = document.createElement('a');
+  a.className = 'contrib'; a.href = c.url; a.target = '_blank'; a.rel = 'noopener';
+  a.innerHTML = `<img src="${c.avatar}" alt="" width="40" height="40" loading="lazy"><span>@${c.login}</span>`;
+  return a;
+}));

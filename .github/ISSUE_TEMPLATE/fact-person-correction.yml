@@ -1,0 +1,21 @@
+name: Fact, person, correction or turnaround
+description: Fun fact, iconic person, screen correction, or quick turnaround
+labels: [content]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "What is it? / ¿Qué es?"
+      options: [Fun fact / Dato curioso, Iconic person / Persona icónica, Screen correction / Corrección de pantalla, Quick turnaround / Respuesta rápida]
+    validations: {required: true}
+  - type: input
+    id: title
+    attributes: {label: "Title / Título"}
+    validations: {required: true}
+  - type: textarea
+    id: body
+    attributes: {label: "The content / El contenido", description: "The fact, why the person is iconic, what the screen got wrong, or the comment and your reply."}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: "Source / Fuente", description: "A link that backs the claim. Required for facts and corrections."}

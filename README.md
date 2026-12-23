@@ -69,6 +69,15 @@ next to the English in the same JSON file.
 - Preview locally: `python3 -m http.server` in this folder, or open
   `index.html` directly.
 
+## Open source / contributions
+
+Public repo: people add content by issue (templates for phrases, facts,
+people, corrections, turnarounds) or pull request against `data/*.json`.
+See `CONTRIBUTING.md`. Dual licence: code MIT, content CC BY-SA 4.0.
+Contributors are credited on the site and in `CONTRIBUTORS.md`, generated
+from GitHub by `tools/update_contributors.py`; we check the repo
+periodically for new issues and PRs.
+
 ## Roadmap (proposals, not commitments)
 
 - One page per region (`/frases/paisa/`, `/frases/costa-caribe/`, …) as each
