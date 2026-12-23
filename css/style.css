@@ -228,3 +228,11 @@ footer .fine{color:var(--muted);font-size:.92rem;max-width:44rem}
 .person .from{color:var(--red);font-weight:800;font-size:.82rem;text-transform:uppercase;letter-spacing:.07em;margin:0 0 .6rem}
 .person .why{margin:0 0 .6rem}
 .person .fact{color:var(--muted);margin:0;font-size:.94rem}
+
+.fact-spotlight{background:var(--blue);color:#fff;border-radius:28px;
+  padding:clamp(1.4rem,3.5vw,2.4rem);margin:1.4rem 0 1rem;min-height:180px}
+.fact-spotlight .icon{font-size:3rem;line-height:1}
+.fact-spotlight h3{margin:.5rem 0 .4rem;font-size:clamp(1.6rem,3.5vw,2.3rem);letter-spacing:-.02em}
+.fact-spotlight p{max-width:46rem;color:#E4EDFB;margin:0}
+.fact-spotlight .cat{text-transform:uppercase;letter-spacing:.12em;font-weight:800;font-size:.75rem;color:var(--yellow)}
+.person .src{margin:.7rem 0 0;font-size:.88rem}

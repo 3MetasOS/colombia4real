@@ -14,6 +14,7 @@ PHRASES = json.loads((ROOT / "data/phrases.json").read_text())
 CORRECTIONS = json.loads((ROOT / "data/corrections.json").read_text())
 REPLIES = json.loads((ROOT / "data/replies.json").read_text())
 PEOPLE = json.loads((ROOT / "data/people.json").read_text())
+FACTS = json.loads((ROOT / "data/facts.json").read_text())
 BOLD = "/usr/share/fonts/truetype/noto/NotoSans-Black.ttf"
 EMOJI = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
 S = 618  # master canvas = iMessage large size; WhatsApp scales down
@@ -119,8 +120,9 @@ def main():
         f"const PHRASES = {json.dumps(PHRASES, ensure_ascii=False, indent=1)};\n"
         f"const CORRECTIONS = {json.dumps(CORRECTIONS, ensure_ascii=False, indent=1)};\n"
         f"const REPLIES = {json.dumps(REPLIES, ensure_ascii=False, indent=1)};\n"
-        f"const PEOPLE = {json.dumps(PEOPLE, ensure_ascii=False, indent=1)};\n")
-    print(f"{len(PHRASES)} phrases, {len(CORRECTIONS)} corrections, {len(REPLIES)} replies, {len(PEOPLE)} people")
+        f"const PEOPLE = {json.dumps(PEOPLE, ensure_ascii=False, indent=1)};\n"
+        f"const FACTS = {json.dumps(FACTS, ensure_ascii=False, indent=1)};\n")
+    print(f"{len(PHRASES)} phrases, {len(CORRECTIONS)} corrections, {len(REPLIES)} replies, {len(PEOPLE)} people, {len(FACTS)} facts")
     if problems:
         raise SystemExit(f"OVER SIZE LIMIT: {problems}")
 

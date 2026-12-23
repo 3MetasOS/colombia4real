@@ -229,3 +229,47 @@ for (const c of categories) {
   peopleChips.appendChild(b);
 }
 renderPeople();
+
+/* Fun facts & trivia */
+const factGrid = document.getElementById('fact-grid');
+const factChips = document.getElementById('fact-chips');
+const factCount = document.getElementById('fact-count');
+const spotlight = document.getElementById('fact-spotlight');
+let factCat = 'All', spotIdx = -1;
+function showSpotlight() {
+  let i;
+  do { i = Math.floor(Math.random() * FACTS.length); } while (i === spotIdx && FACTS.length > 1);
+  spotIdx = i;
+  const f = FACTS[i];
+  spotlight.innerHTML = `<div class="icon" aria-hidden="true">${f.icon}</div>
+    <p class="cat">${f.category}</p><h3>${f.title}</h3><p>${f.fact}</p>`;
+}
+document.getElementById('fact-shuffle').onclick = showSpotlight;
+showSpotlight();
+function renderFacts() {
+  const list = FACTS.filter(f => factCat === 'All' || f.category === factCat);
+  factGrid.replaceChildren(...list.map(f => {
+    const el = document.createElement('article');
+    el.className = 'person';
+    el.innerHTML = `<div class="icon" aria-hidden="true">${f.icon}</div>
+      <h3>${f.title}</h3><p class="from">${f.category}</p><p class="why">${f.fact}</p>
+      ${f.source ? `<p class="src">Receipt: <a href="${f.source}" target="_blank" rel="noopener">${f.sourceLabel}</a></p>` : ''}`;
+    return el;
+  }));
+  factCount.textContent = `${list.length} of ${FACTS.length} facts${factCat === 'All' ? '' : ' · ' + factCat}`;
+}
+for (const c of ['All', ...new Set(FACTS.map(f => f.category))]) {
+  const n = c === 'All' ? FACTS.length : FACTS.filter(f => f.category === c).length;
+  const b = document.createElement('button');
+  b.className = 'chip'; b.type = 'button';
+  b.setAttribute('aria-pressed', c === factCat ? 'true' : 'false');
+  b.innerHTML = `${c} <span class="n">${n}</span>`;
+  b.onclick = () => {
+    factCat = c;
+    factChips.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', 'false'));
+    b.setAttribute('aria-pressed', 'true');
+    renderFacts();
+  };
+  factChips.appendChild(b);
+}
+renderFacts();
